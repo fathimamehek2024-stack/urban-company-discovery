@@ -1,0 +1,26 @@
+{
+  "id": "play_store_b3107ca0-b8f5-4383-9a24-bb6c9847b12c",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "fine",
+    "rebook_status": "unknown",
+    "rebook_window": "within_90_days",
+    "next_need_mentioned": "chimney cleaning",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "excellent service and quick completion",
+    "diversion_signal": "no",
+    "theme_ids": [],
+    "severity": 1,
+    "confidence": "high",
+    "quote": "excellent service done by operator. service finished in 30 minutes."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "play_store_3eb147d1-0e99-411d-9822-1de110d50923",
+  "prompt_version": "extract_v4",
+  "model": "openai/gpt-oss-20b",
+  "validation_failures": [
+    "CONTRADICTION: relevant='no' but theme_ids=['T3_pricing_perception', 'T4_technician_trust'], booking_quality='problem'"
+  ],
+  "extraction": {
+    "relevant": "no",
+    "category": "AC servicing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "overpriced, substandard parts, technician untrustworthy",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T3_pricing_perception",
+      "T4_technician_trust"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Finally i insisted him to check capacitor he checked n changed with substandard capacitor"
+  }
+}

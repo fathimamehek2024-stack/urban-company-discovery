@@ -1,0 +1,29 @@
+{
+  "id": "play_store_eb82c766-4e41-44a0-96cd-a0db298c5e84",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "AC servicing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "poor service and alleged fraud; AC service failed after 30 days",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T3_pricing_perception",
+      "T4_technician_trust"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Fraud company and Poor Sevice Poor AC service done which worked for 30 days only and now they are claiming to pay again."
+  }
+}

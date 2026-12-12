@@ -1,0 +1,28 @@
+{
+  "id": "app_store_14824601700",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "unresponsive support and lack of human assistance",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T6_unresponsive_support"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "The Help section sends you to an AI chatbot that clearly isn't trained for real problems."
+  }
+}

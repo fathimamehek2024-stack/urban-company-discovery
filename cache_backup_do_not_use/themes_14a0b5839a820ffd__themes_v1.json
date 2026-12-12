@@ -1,0 +1,70 @@
+{
+  "prompt_version": "themes_v1",
+  "model": "openai/gpt-oss-120b",
+  "themes": [
+    {
+      "theme_name": "Geographic availability constraints",
+      "one_line_definition": "Customers cannot book because Urban Company is not offered in their city or region.",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "play_store_5e849bf4-4a01-4d24-b9ed-d339837a2bf4",
+        "play_store_5b001ea9-8478-4e8e-9eab-2c300814914f"
+      ]
+    },
+    {
+      "theme_name": "Service reliability and professionalism issues",
+      "one_line_definition": "Frequent cancellations, no‑shows, or unprofessional behavior cause customers to abandon the booking process.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_74ec6d43-c297-458e-ba49-3f8f63699768",
+        "play_store_717035f6-ca2b-42a9-887d-5375c64117b9"
+      ]
+    },
+    {
+      "theme_name": "Inadequate customer support",
+      "one_line_definition": "Slow or absent support (e.g., SOS delays, unresolved complaints) discourages repeat usage.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_6ce0ea38-034d-41b0-a979-f43cc5cca8b2",
+        "play_store_51c2a051-6fda-4160-b9ef-f7d0b2da2830"
+      ]
+    },
+    {
+      "theme_name": "Pricing and discount dissatisfaction",
+      "one_line_definition": "Perceived high prices or lack of usable coupons push customers toward cheaper alternatives.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_69023b06-5717-42cb-a7f5-c2320cbfe992",
+        "play_store_5b6a31e8-3ca9-45ed-a2d4-4efaaa88aa15"
+      ]
+    },
+    {
+      "theme_name": "Lack of service awareness",
+      "one_line_definition": "Customers are unaware of specific services or providers available on the platform.",
+      "metric_tree_node": "N2",
+      "example_record_ids": [
+        "play_store_fa169f22-cc4c-4c10-a8b9-ae141a7039cc",
+        "play_store_5a747648-b915-40e1-afc8-4c763fe9dbd1"
+      ]
+    },
+    {
+      "theme_name": "Booking friction and slot scarcity",
+      "one_line_definition": "Difficulty finding suitable slots or frequent forced cancellations hampers completion of bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_ab022b02-6b61-4bdc-967f-3c7ca8e094d5",
+        "play_store_8c70f8d1-6e9f-4b4b-a2fb-8e30c5514148"
+      ]
+    },
+    {
+      "theme_name": "Positive experience drives repeat intent",
+      "one_line_definition": "High satisfaction with professional, timely, and cost‑effective services encourages customers to book again.",
+      "metric_tree_node": "unclear",
+      "example_record_ids": [
+        "play_store_1c82eeb7-9e0f-495e-8e74-bf3ddb0f2a33",
+        "play_store_6cb16f17-1a96-44a3-b7a7-c4b9386ca3be",
+        "play_store_cc3f1ecd-8a18-4ed3-bad4-95c0cd531726"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "play_store_d2330d28-3f94-43c4-9f80-f4bc83c8caf0",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "late reschedule call and unreachable help line",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T6_unresponsive_support"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "At night 12:15 I got a call from UC saying that the booking has to be rescheduled or cancelled! Is is the time to call a customer?! And that is too that I can not connect with in the Help line number!"
+  }
+}

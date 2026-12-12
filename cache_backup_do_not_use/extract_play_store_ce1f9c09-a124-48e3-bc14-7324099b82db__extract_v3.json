@@ -1,0 +1,28 @@
+{
+  "id": "play_store_ce1f9c09-a124-48e3-bc14-7324099b82db",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "no professional assigned, forced cancellation with penalty",
+    "diversion_signal": "yes",
+    "theme_ids": [
+      "T8_professional_noshow"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "No service professional is assigned even after 12hrs and they are insisting me to cancel the booking and pay the penalties of 50 ,which is clearly not my issue"
+  }
+}

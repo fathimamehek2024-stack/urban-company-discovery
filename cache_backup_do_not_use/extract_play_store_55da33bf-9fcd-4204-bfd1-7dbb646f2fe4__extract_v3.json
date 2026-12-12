@@ -1,0 +1,26 @@
+{
+  "id": "play_store_55da33bf-9fcd-4204-bfd1-7dbb646f2fe4",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "AC servicing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "rebooked",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "cooling issue not resolved after multiple bookings",
+    "diversion_signal": "not_stated",
+    "theme_ids": [],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "cooling problem, booking and paid rupee 3500 few days same cooling issue and re-booking problem not solved 4 time booking but problem not solved"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "play_store_ab0b0ae8-4f9f-4ccd-83b8-47d4cce45b32",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "deep cleaning",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "did_not_rebook",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "refund",
+    "reason_stated": "unprofessional service: incomplete cleaning, no equipment, no mask",
+    "diversion_signal": "yes",
+    "theme_ids": [
+      "T4_technician_trust",
+      "T5_turns_to_alternative"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "The professional did not clean anything did not use mashine for intense cleaning, Left the job in between and told he is getting late"
+  }
+}

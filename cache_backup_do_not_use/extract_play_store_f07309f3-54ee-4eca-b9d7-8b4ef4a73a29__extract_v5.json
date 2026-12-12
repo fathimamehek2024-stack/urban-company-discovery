@@ -1,0 +1,28 @@
+{
+  "id": "play_store_f07309f3-54ee-4eca-b9d7-8b4ef4a73a29",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "AC servicing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "did_not_rebook",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "technician repeatedly rescheduled and cancelled citing COVID, causing inconvenience",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T8_professional_noshow"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "I got a call from the a/c technician he asked me to reschedule the appointment for an early time, and it was as per his convenience when i told him its not possible he calls me after sometime and tells me that there is a Corona positive in your building and i will not come"
+  }
+}

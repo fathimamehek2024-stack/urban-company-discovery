@@ -1,0 +1,35 @@
+{
+  "dataset_version": "v1.0.0",
+  "total_rows": 2332,
+  "total_excluded": 360,
+  "total_relevant_for_extraction": 1972,
+  "by_exclusion_reason": {
+    "duplicate": 1,
+    "too_short": 351,
+    "spam": 8,
+    "off_topic": 0,
+    "none": 1972
+  },
+  "by_source": {
+    "play_store": {
+      "before": 2000,
+      "after": 1646,
+      "excluded": 354
+    },
+    "kaggle_reviews": {
+      "before": 216,
+      "after": 215,
+      "excluded": 1
+    },
+    "reddit": {
+      "before": 66,
+      "after": 66,
+      "excluded": 0
+    },
+    "app_store": {
+      "before": 50,
+      "after": 45,
+      "excluded": 5
+    }
+  }
+}

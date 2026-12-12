@@ -1,0 +1,29 @@
+{
+  "id": "app_store_14811772838",
+  "prompt_version": "extract_v4",
+  "model": "openai/gpt-oss-20b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "deep cleaning",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "refund",
+    "reason_stated": "unethical service and damaged tiles",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T4_technician_trust",
+      "T9_refund_warranty_clarity"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Unethical service. The cleaning person spilled over excess cleaning acid over the bathroom tiles and damaged tiles."
+  }
+}

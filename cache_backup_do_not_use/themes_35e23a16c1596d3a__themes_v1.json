@@ -1,0 +1,36 @@
+{
+  "prompt_version": "themes_v1",
+  "model": "openai/gpt-oss-120b",
+  "themes": [
+    {
+      "theme_name": "Geographic coverage gaps",
+      "one_line_definition": "Customers cannot book because Urban Company does not operate in their city or suburb.",
+      "metric_tree_node": "N2",
+      "example_record_ids": [
+        "play_store_22e1a636-33af-4da9-bc9a-f6cb9b9c7cb0",
+        "play_store_150b15c2-e1b5-4dc4-92fe-e79b5e840707",
+        "play_store_daf6a092-6d2d-4b7d-a9e6-ff06e40684a0"
+      ]
+    },
+    {
+      "theme_name": "Price transparency and overcharging",
+      "one_line_definition": "Customers feel they are charged unfairly or see mismatched rates, leading to distrust.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0173",
+        "play_store_f483399c-b000-4075-85d0-9681375acfa2",
+        "play_store_4e35529e-a20d-43b5-b138-09e0ba6e1f6d"
+      ]
+    },
+    {
+      "theme_name": "Professional reliability and damage",
+      "one_line_definition": "Service professionals arrive late, do not show up, or cause property damage, reducing repeat intent.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_f8e0a9b0-3420-4253-b5de-095bf36fa5b4",
+        "reddit_RED_001",
+        "play_store_c3b09913-31f3-4545-8ea7-ad0f2346c87c"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "play_store_9f2b1792-aade-4f20-a54a-8a7530e8bc61",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "spammy calls and nagging despite asking not to be contacted for promos",
+    "diversion_signal": "yes",
+    "theme_ids": [],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Extremely spammy, kept calling and nagging even though I clearly asked not to be contacted for promos. Deleted account as a result"
+  }
+}

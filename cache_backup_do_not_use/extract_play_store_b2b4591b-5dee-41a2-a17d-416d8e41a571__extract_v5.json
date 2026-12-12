@@ -1,0 +1,29 @@
+{
+  "id": "play_store_b2b4591b-5dee-41a2-a17d-416d8e41a571",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "electrical",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "rude professional and need to supply ladder",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T1_limited_awareness",
+      "T4_technician_trust"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "The guy then checked the fan and switch board, said that the coil was broken, and says that that's all he can do for the money and time limit."
+  }
+}

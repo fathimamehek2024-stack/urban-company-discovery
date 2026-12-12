@@ -1,0 +1,29 @@
+{
+  "id": "play_store_09f9e95c-78f9-45ef-a8ec-1c9b13f4bf3c",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "electrical",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "competitor",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "technician asked for money",
+    "diversion_signal": "yes",
+    "theme_ids": [
+      "T4_technician_trust",
+      "T5_turns_to_alternative"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "UC guy when came asked me for money"
+  }
+}

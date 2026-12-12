@@ -1,0 +1,28 @@
+{
+  "id": "play_store_2d28327e-d675-4af7-a707-e1b6ab5e1f30",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "deep cleaning",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "service unavailable for marble floors and multiple booking failures",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T8_professional_noshow"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Three bookings messed up in a single day — one didn’t show up, one refused the job, and the other said he couldn’t do it because of the marble floor."
+  }
+}

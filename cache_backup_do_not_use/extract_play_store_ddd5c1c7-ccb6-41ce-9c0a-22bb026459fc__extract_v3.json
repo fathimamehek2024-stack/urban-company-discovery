@@ -1,0 +1,28 @@
+{
+  "id": "play_store_ddd5c1c7-ccb6-41ce-9c0a-22bb026459fc",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "none",
+    "expectation_after_service": "none",
+    "reason_stated": "page not loading",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T7_app_booking_friction"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Your wallpanel service page isn't loading. Tried in different phones. Same issue. Fix it. Screenshot sent in mail."
+  }
+}

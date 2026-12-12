@@ -1,0 +1,28 @@
+{
+  "id": "play_store_74a2e2ce-5337-4b5f-8759-71f70a7c83e1",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "AC servicing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "did_not_rebook",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "lack of service availability in area",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T2_geographic_unavailability"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "they never seem to have executives serving this area"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "play_store_eb5795c3-4f6a-40d9-a7d0-7fab983ced01",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [
+    "CONTRADICTION: relevant='no' but theme_ids=['T4_technician_trust'], booking_quality='problem'"
+  ],
+  "extraction": {
+    "relevant": "no",
+    "category": "plumbing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "warranty_support",
+    "reason_stated": "technical lapse causing flush malfunction",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T4_technician_trust"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "UNFORTUNATELY, THE WAYER TO THE FLUSHOUT IS NOT GETTING FILLED INTHE TANK OF WC, ISTEAD IT FLOWING OUTSDE THE COMMOUD"
+  }
+}

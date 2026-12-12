@@ -1,0 +1,28 @@
+{
+  "id": "play_store_e4b5af60-8c74-47db-88d3-6905b7a798d6",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "salon and beauty",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "terrible UI causing loss of salon package",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T7_app_booking_friction"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "The new UI is terrible. If you thought you were simplifying the UX with this new build, you're terribly mistaken."
+  }
+}

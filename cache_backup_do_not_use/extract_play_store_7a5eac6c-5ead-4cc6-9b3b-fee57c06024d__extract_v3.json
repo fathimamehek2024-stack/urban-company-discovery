@@ -1,0 +1,26 @@
+{
+  "id": "play_store_7a5eac6c-5ead-4cc6-9b3b-fee57c06024d",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "knowledgeable experts on call",
+    "diversion_signal": "not_stated",
+    "theme_ids": [],
+    "severity": 1,
+    "confidence": "high",
+    "quote": "They had knowledgeable experts on call which is more than what one could ask for these days"
+  }
+}

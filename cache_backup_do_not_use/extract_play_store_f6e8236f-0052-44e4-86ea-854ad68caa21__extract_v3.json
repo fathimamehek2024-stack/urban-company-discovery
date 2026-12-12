@@ -1,0 +1,29 @@
+{
+  "id": "play_store_f6e8236f-0052-44e4-86ea-854ad68caa21",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "refund",
+    "reason_stated": "unskilled technician, incomplete job, no refund",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T4_technician_trust",
+      "T9_refund_warranty_clarity"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Bad person was sent, money was taken and job was left incomplete."
+  }
+}

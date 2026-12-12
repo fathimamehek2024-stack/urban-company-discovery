@@ -1,0 +1,36 @@
+{
+  "prompt_version": "themes_v1",
+  "model": "openai/gpt-oss-120b",
+  "themes": [
+    {
+      "theme_name": "Service unavailability in location",
+      "one_line_definition": "Customers cannot find any providers in their city or area, prompting them to look elsewhere.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_bbbc643d-5fde-42d6-bd29-c4bcaaa996ae",
+        "reddit_RED_055",
+        "play_store_64e450e6-77a2-4560-b731-9fef18127ce1"
+      ]
+    },
+    {
+      "theme_name": "Professional no-show or cancellation",
+      "one_line_definition": "Booked professionals fail to arrive or bookings are cancelled, eroding trust.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_04c7dd1a-b64e-4a91-99a0-f7fccf74a8e0",
+        "play_store_53e081c2-ea4e-4e22-90b6-3971c07108d4",
+        "play_store_a81f1b24-8a19-4bed-880e-03aea008678e"
+      ]
+    },
+    {
+      "theme_name": "Poor post‑service quality",
+      "one_line_definition": "Delivered services are substandard or incomplete, leading to dissatisfaction.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0160",
+        "kaggle_KAG_0019",
+        "kaggle_KAG_0202"
+      ]
+    }
+  ]
+}

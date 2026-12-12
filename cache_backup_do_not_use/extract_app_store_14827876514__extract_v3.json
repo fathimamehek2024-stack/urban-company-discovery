@@ -1,0 +1,28 @@
+{
+  "id": "app_store_14827876514",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "did_not_rebook",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "high prices and poor customer service",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T3_pricing_perception"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "It’s not worth to pay 300/- for 1 hour"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "play_store_6b998bd2-7279-4c96-a561-99b349cfbc10",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "deep cleaning",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "fine",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "cleaning_good",
+    "diversion_signal": "no",
+    "theme_ids": [],
+    "severity": 1,
+    "confidence": "high",
+    "quote": "come on time n the cleaning is good."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "play_store_de5fa8f6-9c98-4585-95a1-472b3535267f",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "pest control",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "poor service quality, missed visits, faulty equipment, and app payment issues",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T3_pricing_perception",
+      "T6_unresponsive_support",
+      "T7_app_booking_friction",
+      "T8_professional_noshow"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "I prepaid for the service booked, then why was it asking to payment for each service."
+  }
+}

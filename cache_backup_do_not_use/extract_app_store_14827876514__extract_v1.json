@@ -1,0 +1,27 @@
+{
+  "id": "app_store_14827876514",
+  "prompt_version": "extract_v1",
+  "model": "openai/gpt-oss-120b",
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "negative",
+    "rebook_status": "churned_or_refuses",
+    "rebook_window": "never",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "high prices and poor customer service",
+    "diversion_signal": "yes",
+    "theme_ids": [
+      "T3_pricing_perception"
+    ],
+    "severity": "high",
+    "confidence": "high",
+    "quote": "Prices are very very high.... DISAPPOINTED. It’s not worth to pay 300/- for 1 hour ... from now I m deleting"
+  }
+}

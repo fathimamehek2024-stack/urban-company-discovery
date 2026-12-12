@@ -1,0 +1,80 @@
+{
+  "prompt_version": "themes_v1",
+  "model": "openai/gpt-oss-120b",
+  "themes": [
+    {
+      "theme_name": "Price Transparency Issues",
+      "one_line_definition": "Customers encounter higher charges than advertised, eroding trust and discouraging repeat bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_1451aea9-c6f1-4906-abd5-5645b26f5e83"
+      ]
+    },
+    {
+      "theme_name": "Service Quality Deficiencies",
+      "one_line_definition": "Rushed, inattentive, or incomplete service delivery leaves customers dissatisfied.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0031",
+        "kaggle_KAG_0188",
+        "play_store_72833223-b3f7-47ba-b136-1021b7cac6f0"
+      ]
+    },
+    {
+      "theme_name": "Professional Assignment Delays",
+      "one_line_definition": "Long wait times or no professional assigned cause cancellations and loss of confidence.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_24a6647b-63de-4979-bcea-777dabed8838",
+        "play_store_72833223-b3f7-47ba-b136-1021b7cac6f0"
+      ]
+    },
+    {
+      "theme_name": "App and Technical Failures",
+      "one_line_definition": "App glitches, OTP issues, or unexplained cancellations prevent successful booking completion.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_cc456d0c-8508-4483-a365-4409e03f2d97",
+        "play_store_87fa7bcf-a134-4ce7-b8a8-3895c89a7c12"
+      ]
+    },
+    {
+      "theme_name": "Ineffective Customer Support",
+      "one_line_definition": "Slow or absent post‑service assistance leads to unresolved complaints and churn.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0206",
+        "kaggle_KAG_0188",
+        "reddit_RED_066"
+      ]
+    },
+    {
+      "theme_name": "Limited Service Awareness",
+      "one_line_definition": "Customers are unaware of the full range of services or encounter unavailable offerings, reducing repeat intent.",
+      "metric_tree_node": "N2",
+      "example_record_ids": [
+        "play_store_72833223-b3f7-47ba-b136-1021b7cac6f0",
+        "play_store_5c2edd44-57cd-4089-8201-04e6bed1dd87"
+      ]
+    },
+    {
+      "theme_name": "Turn to Alternative Providers",
+      "one_line_definition": "Negative experiences push customers to seek local, family, or competitor solutions.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_5c2edd44-57cd-4089-8201-04e6bed1dd87",
+        "play_store_1a99f312-6f89-48e2-be88-0ac606bfbe15"
+      ]
+    },
+    {
+      "theme_name": "Positive Convenience Drivers",
+      "one_line_definition": "Easy app usage, on‑time service, and helpful staff encourage repeat bookings.",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "play_store_c561ad0f-d0bd-4f88-9e5b-575e25babd1d",
+        "play_store_e21ef00c-1de4-439e-b3e9-115b7db344a1",
+        "play_store_eae7f3e9-029e-4937-9814-7a914b656fee"
+      ]
+    }
+  ]
+}

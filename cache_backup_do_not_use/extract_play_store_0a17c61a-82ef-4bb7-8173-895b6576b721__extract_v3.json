@@ -1,0 +1,26 @@
+{
+  "id": "play_store_0a17c61a-82ef-4bb7-8173-895b6576b721",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "friend",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "celebration_planning",
+    "who_turned_to": "none",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "not_stated",
+    "diversion_signal": "not_stated",
+    "theme_ids": [],
+    "severity": 1,
+    "confidence": "high",
+    "quote": "i was considering hiring celebration planners for my son's very first birthday"
+  }
+}

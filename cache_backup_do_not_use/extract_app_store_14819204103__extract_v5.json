@@ -1,0 +1,26 @@
+{
+  "id": "app_store_14819204103",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "salon and beauty",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "none",
+    "reason_stated": "received wrong facial service",
+    "diversion_signal": "not_stated",
+    "theme_ids": [],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "I booked kanpeki detan facial but she gave me o3 detan"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "frozen_date": "2026-11-28",
+  "version": "1.0",
+  "frozen_by": "project_owner",
+  "source_run": "discover_themes.py, 315-record stratified sample, 94 raw proposals merged to 79, human-collapsed to 9",
+  "version_history": [
+    {
+      "version": "1.0",
+      "date": "2026-11-28",
+      "change": "Initial freeze. Collapsed 79 AI-proposed candidate themes (from candidate_themes.json) into 9 themes by merging near-duplicates and dropping themes that were satisfaction-variants of the same positive-experience cluster rather than distinct problems.",
+      "approved_by": "project_owner"
+    }
+  ],
+  "themes": [
+    {
+      "theme_id": "T1_limited_awareness",
+      "name": "Limited service awareness",
+      "definition": "Customer does not know Urban Company offers the service category they later needed, or does not realize the full range of services available on the app.",
+      "metric_tree_node": "N2",
+      "include_rule": "Record explicitly states not knowing UC offers a service, or expresses surprise on discovering a service category exists.",
+      "exclude_rule": "Do not include general app-discovery complaints unrelated to service-category awareness (e.g. UI complaints).",
+      "fit_score": 5,
+      "fit_reason": "Purely informational gap, fixable with in-app messaging or reminders. No pricing, discount, or professional-side change needed.",
+      "example_record_ids": ["play_store_72833223-b3f7-47ba-b136-1021b7cac6f0", "play_store_5c2edd44-57cd-4089-8201-04e6bed1dd87", "play_store_fa169f22-cc4c-4c10-a8b9-ae141a7039cc"],
+      "collapsed_from": ["Limited Service Awareness"]
+    },
+    {
+      "theme_id": "T2_geographic_unavailability",
+      "name": "Geographic or provider unavailability",
+      "definition": "Customer cannot book because Urban Company does not operate in their city/area, or no provider is available for their location.",
+      "metric_tree_node": "N2_N3",
+      "include_rule": "Record explicitly states the service or app is unavailable in their city, suburb, or area.",
+      "exclude_rule": "Do not include general slot-scarcity complaints where the service IS available but a specific time slot isn't (see T7).",
+      "fit_score": 1,
+      "fit_reason": "Structural coverage gap. Cannot be fixed from the customer side or by a customer-facing feature; requires business expansion, which is out of scope.",
+      "example_record_ids": ["play_store_5e849bf4-4a01-4d24-b9ed-d339837a2bf4", "play_store_5b001ea9-8478-4e8e-9eab-2c300814914f", "play_store_bbbc643d-5fde-42d6-bd29-c4bcaaa996ae"],
+      "collapsed_from": ["Geographic availability constraints", "Geographic coverage gaps", "Service unavailability in location", "Limited provider availability in area"]
+    },
+    {
+      "theme_id": "T3_pricing_perception",
+      "name": "Pricing and hidden-fee perception",
+      "definition": "Customer perceives Urban Company as expensive relative to local alternatives, or encounters unexpected/hidden charges that reduce trust.",
+      "metric_tree_node": "N3",
+      "include_rule": "Record explicitly compares price to alternatives, states surprise at charges, or calls out hidden/extra fees.",
+      "exclude_rule": "Do not include general dissatisfaction with service quality that happens to mention a price in passing with no comparison or complaint about the price itself.",
+      "fit_score": 1,
+      "fit_reason": "OUT OF SCOPE by project constraint: cannot change pricing, discounts, or coupons. Documented as real and frequent evidence, but explicitly not addressable by this MVP.",
+      "example_record_ids": ["kaggle_KAG_0141", "play_store_708523cd-f0ba-413f-a88b-52c1cb0bd529", "play_store_27e791c6-52f7-4bfd-83a6-ba8a2841b6af"],
+      "collapsed_from": ["Hidden extra charges and cheating", "High pricing relative to alternatives", "Perceived high price but acceptable service", "Perceived high price or hidden fees", "Perceived high pricing versus market rates", "Price Increases & Hidden Fees", "Pricing Perception and Hidden Discounts", "Pricing and discount dissatisfaction", "Unclear pricing and hidden fees"]
+    },
+    {
+      "theme_id": "T4_technician_trust",
+      "name": "Technician trust and quality concerns",
+      "definition": "Customer perceives the assigned professional as unskilled, fraudulent, or untrustworthy, or describes property damage or deliberate scams.",
+      "metric_tree_node": "N3_N4",
+      "include_rule": "Record explicitly describes technician skill, honesty, or conduct as the source of dissatisfaction.",
+      "exclude_rule": "Do not include no-show or scheduling complaints with no stated quality/trust issue (see T8).",
+      "fit_score": 1,
+      "fit_reason": "OUT OF SCOPE by project constraint: cannot change how professionals are managed, trained, or vetted. Documented as real and frequent evidence for context only.",
+      "example_record_ids": ["kaggle_KAG_0147", "kaggle_KAG_0074", "play_store_76708951-a5b4-4836-a9c0-b96c4ff22e8a"],
+      "collapsed_from": ["Technician fraud and trust breach", "Technician trust & quality concerns", "Unskilled professionals erode trust", "Technician damage and incompetence", "Incompetent service execution", "Unprofessional or Inexperienced Service Providers"]
+    },
+    {
+      "theme_id": "T5_turns_to_alternative",
+      "name": "Turns to a local or known alternative",
+      "definition": "Customer explicitly describes switching to, or already preferring, a local provider, neighbour, family contact, or named competitor instead of rebooking UC.",
+      "metric_tree_node": "N3",
+      "include_rule": "Record explicitly names an alternative (a competitor, a local provider, a personal contact) as what they used or would use instead.",
+      "exclude_rule": "Do not include records that only complain about UC without naming what they did instead.",
+      "fit_score": 3,
+      "fit_reason": "Cannot stop the switch itself, but the reason behind it (often a trust or awareness gap already captured in T1/T4) can be partly addressed from the customer side with better information or follow-up.",
+      "example_record_ids": ["play_store_5c2edd44-57cd-4089-8201-04e6bed1dd87", "play_store_1a99f312-6f89-48e2-be88-0ac606bfbe15", "kaggle_KAG_0027"],
+      "collapsed_from": ["Turn to Alternative Providers"],
+      "note": "This theme is the clearest direct evidence for the who_turned_to field and the diversion_signal bias-handling mechanism in the architecture."
+    },
+    {
+      "theme_id": "T6_unresponsive_support",
+      "name": "Unresponsive or unhelpful post-service support",
+      "definition": "Customer cannot reach customer support, or support fails to resolve an issue, after the service is complete.",
+      "metric_tree_node": "N4",
+      "include_rule": "Record explicitly describes contacting or trying to contact support and not getting a useful response.",
+      "exclude_rule": "Do not include complaints about the professional's own conduct (see T4) unless the complaint is specifically about the support channel/team.",
+      "fit_score": 5,
+      "fit_reason": "Directly addressable with customer-facing improvements: clearer support access, status visibility, or self-serve resolution options. No pricing or professional-management change required.",
+      "example_record_ids": ["play_store_64babc15-c394-4529-9a95-f69df5c41384", "play_store_c56b34d1-b4fe-4db3-9082-2f66363bd7fd", "kaggle_KAG_0206"],
+      "collapsed_from": ["Unresponsive or rude customer support", "Ineffective Customer Support", "Lack of customer support and communication", "Lack of reachable customer service", "Poor post-booking support discourages return", "Poor communication and support"]
+    },
+    {
+      "theme_id": "T7_app_booking_friction",
+      "name": "App or booking technical friction",
+      "definition": "Technical issues in the app (crashes, glitches, slot scarcity, account/payment errors, auto-cancellations) prevent a booking from completing.",
+      "metric_tree_node": "N4",
+      "include_rule": "Record explicitly describes a technical/app problem (not a human/professional issue) that blocked or complicated completing a booking.",
+      "exclude_rule": "Do not include complaints where the professional was the cause of the delay or cancellation (see T8).",
+      "fit_score": 5,
+      "fit_reason": "Directly addressable via product/engineering fixes to the app itself. Fully within customer-side constraints.",
+      "example_record_ids": ["play_store_96023abe-0d2a-42e0-a40a-d021104353f1", "play_store_cc456d0c-8508-4483-a365-4409e03f2d97", "play_store_dfd38673-41ce-45a8-90c4-0a1fa283a8bb"],
+      "collapsed_from": ["App and Platform Usability Problems", "App and Technical Failures", "App and booking reliability failures", "App stability and payment glitches", "App usability and notification failures", "App account issues (credits, address)", "Booking flow breakdown blocks repeat", "Booking friction and slot scarcity", "Scheduling and slot scarcity", "Limited Availability & Slot Scarcity", "Auto-cancelled bookings & no follow-up"]
+    },
+    {
+      "theme_id": "T8_professional_noshow",
+      "name": "Professional no-show or last-minute cancellation",
+      "definition": "A booked professional fails to arrive, arrives very late, or the booking is cancelled at the last moment, independent of app/technical issues.",
+      "metric_tree_node": "N4",
+      "include_rule": "Record explicitly states the professional did not show up, arrived very late, or the booking was cancelled close to the scheduled time.",
+      "exclude_rule": "Do not include records where the cause is clearly stated as an app glitch (see T7) or where the complaint is only about technician skill once service began (see T4).",
+      "fit_score": 3,
+      "fit_reason": "Partly out of scope (professional-side scheduling/management), but the customer-facing half is addressable: better real-time status visibility, proactive notice, and rebooking support when a no-show happens.",
+      "example_record_ids": ["play_store_ce1f9c09-a124-48e3-bc14-7324099b82db", "play_store_04c7dd1a-b64e-4a91-99a0-f7fccf74a8e0", "play_store_507be402-8473-492e-bc6e-168dc36652f8"],
+      "collapsed_from": ["Delayed professional assignment", "Last-minute cancellations after acceptance", "Professional no-show or cancellation", "Provider no-show or late arrival", "Perceived Scam and Ghosting Experiences", "Unreliable professional arrival or cancellations"]
+    },
+    {
+      "theme_id": "T9_refund_warranty_clarity",
+      "name": "Refund or warranty process confusion",
+      "definition": "Customer is unclear about refund status, warranty coverage, or receives no update on a pending refund or warranty claim.",
+      "metric_tree_node": "N4_N2",
+      "include_rule": "Record explicitly mentions a refund, warranty, or guarantee process and expresses confusion or lack of a status update.",
+      "exclude_rule": "Do not include general pricing complaints with no refund/warranty context (see T3).",
+      "fit_score": 4,
+      "fit_reason": "Addressable via clearer in-app status communication and self-serve information, without touching pricing or professional management.",
+      "example_record_ids": ["play_store_365efba3-1827-4720-985c-d2e0c2cf643f", "play_store_57a11755-5b40-4120-abef-a6600fdcdcea", "play_store_df8e740f-f9ca-4f98-a609-e75bcd330b3a"],
+      "collapsed_from": ["Warranty and post-service support confusion", "Refund and cancellation handling issues", "Refund delays and missing support", "Advance payment without service"]
+    }
+  ],
+  "excluded_as_out_of_node_scope": {
+    "note": "This cluster appeared 9+ times across the 79 raw proposals but describes WHY customers are satisfied, not why they don't return. Kept as a comparator for Fit=5 themes, not scored as an opportunity.",
+    "cluster_name": "Positive experience drives repeat intent",
+    "example_record_ids": ["play_store_1c82eeb7-9e0f-495e-8e74-bf3ddb0f2a33", "play_store_6308df54-5557-40ad-ac41-532e13823e9e"]
+  },
+  "known_gap": {
+    "node": "N1",
+    "finding": "Zero of the 79 raw theme proposals mapped cleanly to N1 (need arises but customer doesn't notice / connect it to UC). This is expected evidence of Bias 2 (silent non-returners leave no trace) rather than evidence that N1 doesn't matter. Public complaint-driven text cannot surface a 'nothing went wrong, I just never thought of it again' story. This gap is the primary justification for prioritizing N1-focused questions in the user interview guide."
+  }
+}

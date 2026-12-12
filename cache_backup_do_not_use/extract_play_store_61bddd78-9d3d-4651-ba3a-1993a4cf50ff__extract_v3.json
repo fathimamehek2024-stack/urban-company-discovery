@@ -1,0 +1,26 @@
+{
+  "id": "play_store_61bddd78-9d3d-4651-ba3a-1993a4cf50ff",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "fine",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "satisfied with service quality",
+    "diversion_signal": "no",
+    "theme_ids": [],
+    "severity": 1,
+    "confidence": "high",
+    "quote": "I use urban clap for so many thing from.beauty service to ac repair and I have always been so happt with the services."
+  }
+}

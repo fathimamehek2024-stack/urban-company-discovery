@@ -1,0 +1,31 @@
+{
+  "id": "play_store_174c44cf-fcb6-4857-92d6-97293f6be3e7",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "refund",
+    "reason_stated": "no-show and unresponsive support with extra charge",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T8_professional_noshow",
+      "T6_unresponsive_support",
+      "T7_app_booking_friction",
+      "T3_pricing_perception"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "booked a service, the person did not come, called 3 times no response, clicked help and saying he is unavailable and asked me to reschedule after clicking app is not working"
+  }
+}

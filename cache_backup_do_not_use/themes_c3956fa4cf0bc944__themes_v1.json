@@ -1,0 +1,73 @@
+{
+  "prompt_version": "themes_v1",
+  "model": "openai/gpt-oss-120b",
+  "themes": [
+    {
+      "theme_name": "Last‑Minute Cancellations & Rescheduling",
+      "one_line_definition": "Customers experience frequent last‑minute changes or cancellations, causing frustration and abandonment before service completion.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_a4c32330-e5d2-41a7-9bde-4b72facba00e",
+        "play_store_597e7864-5866-4e42-84b7-e3036aa37477",
+        "play_store_93fb2a47-98db-4356-8c29-475f165d1cb8"
+      ]
+    },
+    {
+      "theme_name": "Technician Incompetence & Property Damage",
+      "one_line_definition": "Poor workmanship or damage to customer property erodes trust and discourages repeat bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0113",
+        "kaggle_KAG_0046",
+        "kaggle_KAG_0067"
+      ]
+    },
+    {
+      "theme_name": "Insufficient Service Awareness",
+      "one_line_definition": "Customers cannot find or understand specific service options, leading to missed opportunities.",
+      "metric_tree_node": "N2",
+      "example_record_ids": [
+        "play_store_b8135f8f-4ce9-4b99-8d55-8e7c42f62ad9",
+        "play_store_ddd5c1c7-ccb6-41ce-9c0a-22bb026459fc"
+      ]
+    },
+    {
+      "theme_name": "Limited Availability & Slot Scarcity",
+      "one_line_definition": "Inability to secure a convenient time slot prevents customers from completing bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_e1d96e71-319e-4acc-9ef8-67b4b8a9af87",
+        "play_store_77b022dd-23e8-4fbe-ae77-699c3386dff6"
+      ]
+    },
+    {
+      "theme_name": "Unresponsive Customer Support",
+      "one_line_definition": "Difficulty reaching support or receiving resolutions leads to dissatisfaction and loss of repeat intent.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_dd4fc05a-9d30-49f8-8a10-5309cf9a7c25",
+        "play_store_77b022dd-23e8-4fbe-ae77-699c3386dff6",
+        "play_store_92025af1-b4ba-4175-97c8-11a1a1ce1f85"
+      ]
+    },
+    {
+      "theme_name": "Pricing & Discount Discrepancies",
+      "one_line_definition": "Unexpected price changes or perceived overcharging reduce confidence in repeat purchases.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_b51665a6-b068-4f62-b257-dafef05d44c3",
+        "play_store_ce2177d4-df61-422b-8426-93e84584fa86"
+      ]
+    },
+    {
+      "theme_name": "Positive Professional Experiences",
+      "one_line_definition": "Consistently good service and skilled professionals encourage customers to book again.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_7d651672-72a8-46bf-aa44-2dedfbed319b",
+        "reddit_RED_006",
+        "play_store_9e087a7b-70c0-4532-b99a-4dc7c7312fec"
+      ]
+    }
+  ]
+}

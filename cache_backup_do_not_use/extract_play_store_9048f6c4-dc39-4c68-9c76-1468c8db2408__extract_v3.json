@@ -1,0 +1,29 @@
+{
+  "id": "play_store_9048f6c4-dc39-4c68-9c76-1468c8db2408",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "electrical",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "payment not confirmed and no service delivered",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T7_app_booking_friction",
+      "T9_refund_warranty_clarity"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "I did not get any confirmation from Urban Clap for the amount paid even after paying the amount in paytm."
+  }
+}

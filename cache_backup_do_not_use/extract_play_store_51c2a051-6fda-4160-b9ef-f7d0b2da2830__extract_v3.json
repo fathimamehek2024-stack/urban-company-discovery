@@ -1,0 +1,30 @@
+{
+  "id": "play_store_51c2a051-6fda-4160-b9ef-f7d0b2da2830",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "refund",
+    "reason_stated": "service cancelled without permission and payment taken, no resolution from support",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T6_unresponsive_support",
+      "T8_professional_noshow",
+      "T9_refund_warranty_clarity"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "they have cancelled the service without my permission, also they have taken their initial payment of Rs. 500 from us without providing any services."
+  }
+}

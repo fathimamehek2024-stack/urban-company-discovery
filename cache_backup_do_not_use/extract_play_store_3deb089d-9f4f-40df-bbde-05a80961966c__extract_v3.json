@@ -1,0 +1,31 @@
+{
+  "id": "play_store_3deb089d-9f4f-40df-bbde-05a80961966c",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [
+    "booking_quality=None",
+    "rebook_status=None",
+    "rebook_window=None",
+    "severity=None"
+  ],
+  "extraction": {
+    "relevant": "not_stated",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "not_stated",
+    "diversion_signal": "not_stated",
+    "theme_ids": [],
+    "severity": "not_stated",
+    "confidence": "not_stated",
+    "quote": "not_stated"
+  }
+}

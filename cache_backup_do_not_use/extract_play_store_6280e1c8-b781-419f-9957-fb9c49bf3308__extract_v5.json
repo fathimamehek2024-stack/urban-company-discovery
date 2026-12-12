@@ -1,0 +1,29 @@
+{
+  "id": "play_store_6280e1c8-b781-419f-9957-fb9c49bf3308",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "electrical",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "did_not_rebook",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "improper installation and overcharging",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T3_pricing_perception",
+      "T4_technician_trust"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Tube light not installed properly and charged 100, TV stand fitted to wall inclined to right. 30min 300 charged but output zero."
+  }
+}

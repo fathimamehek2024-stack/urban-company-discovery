@@ -1,0 +1,29 @@
+{
+  "id": "play_store_e59779f9-95ba-4c7a-b473-f856ace4a4af",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "AC servicing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "service not done because commercial area not supported and app lacks proper categories",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T1_limited_awareness",
+      "T2_geographic_unavailability"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Very disappointed with service not done, i booked AC technician for AC repair and service and i paid the full amount."
+  }
+}

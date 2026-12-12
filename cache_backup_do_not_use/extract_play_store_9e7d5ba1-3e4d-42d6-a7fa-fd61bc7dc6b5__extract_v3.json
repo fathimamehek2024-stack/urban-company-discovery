@@ -1,0 +1,28 @@
+{
+  "id": "play_store_9e7d5ba1-3e4d-42d6-a7fa-fd61bc7dc6b5",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "overcharging for minor issues",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T3_pricing_perception"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Choti choti baat ke liye paise kaat lete hai bohot paise wale hum bas hun inke liye hi kama rahe hai 3 baar in log ne mere paise kaate hai chor hai urbanclap"
+  }
+}

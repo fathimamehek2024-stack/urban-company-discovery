@@ -1,0 +1,26 @@
+{
+  "id": "play_store_9be6c9c8-3e92-4b22-8ae6-b4348349e60d",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "fine",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "well trained professional and service",
+    "diversion_signal": "no",
+    "theme_ids": [],
+    "severity": 1,
+    "confidence": "high",
+    "quote": "well trained profetional and service by UC."
+  }
+}

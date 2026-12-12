@@ -1,0 +1,28 @@
+{
+  "id": "play_store_987e5eb4-7647-4a89-bbe9-37dc2b69357e",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "amount debited from account",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T7_app_booking_friction"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "I am trying to book a carpenter and booked but I got an amount debited from my account"
+  }
+}

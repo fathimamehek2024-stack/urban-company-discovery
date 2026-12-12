@@ -1,0 +1,30 @@
+{
+  "id": "play_store_e4fc66f4-4fd5-43bd-8a6c-a1c2b0a0b762",
+  "prompt_version": "extract_v4",
+  "model": "openai/gpt-oss-20b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "poor app and technician lacking tools, no call center",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T4_technician_trust",
+      "T6_unresponsive_support",
+      "T7_app_booking_friction"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Pathetic app, technition not having proper tools and they dont have call center also."
+  }
+}

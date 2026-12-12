@@ -1,0 +1,29 @@
+{
+  "id": "play_store_1cd0d8f2-f20b-4d02-97d6-ae4b6fd946cd",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "did_not_rebook",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "unskilled professional damaged gadgets and company took no responsibility",
+    "diversion_signal": "yes",
+    "theme_ids": [
+      "T4_technician_trust",
+      "T6_unresponsive_support"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Unskill professonal damage your gagets and company not take any resposiblity so kindly not book any service by this app"
+  }
+}

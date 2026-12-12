@@ -1,0 +1,28 @@
+{
+  "id": "play_store_bf9a25f3-f0c8-45cd-aec6-435ec4e6de0e",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "low quality of items used (sheets and cream)",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T4_technician_trust"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "I am quite happy with professionals but quality of few items like sheets used in bed has become low. The quantity of cream used is also less"
+  }
+}

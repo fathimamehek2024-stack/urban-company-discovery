@@ -1,0 +1,26 @@
+{
+  "id": "app_store_14828428497",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "couple",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "fine",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "car wash",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "convenient and excellent service",
+    "diversion_signal": "no",
+    "theme_ids": [],
+    "severity": 1,
+    "confidence": "high",
+    "quote": "Very convenient and excellent service"
+  }
+}

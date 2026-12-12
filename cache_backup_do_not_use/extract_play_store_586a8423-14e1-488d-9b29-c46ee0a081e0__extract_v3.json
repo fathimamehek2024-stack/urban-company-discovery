@@ -1,0 +1,28 @@
+{
+  "id": "play_store_586a8423-14e1-488d-9b29-c46ee0a081e0",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "did_not_rebook",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "local_provider",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "pathetic turnaround time and inattentive owners",
+    "diversion_signal": "yes",
+    "theme_ids": [
+      "T5_turns_to_alternative"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Only prompt you to pay first but services and turn around time is pathetic."
+  }
+}

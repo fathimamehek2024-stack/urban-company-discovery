@@ -1,0 +1,26 @@
+{
+  "id": "play_store_9d604e59-22d9-4471-a105-33dce2534618",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "single",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "saved time on chores",
+    "diversion_signal": "no",
+    "theme_ids": [],
+    "severity": 1,
+    "confidence": "high",
+    "quote": "Great for someone like myself who just started living without family. Would have taken me alot longer to have these chores done."
+  }
+}

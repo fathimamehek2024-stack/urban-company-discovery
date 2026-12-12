@@ -1,0 +1,30 @@
+{
+  "id": "play_store_b8143e63-0fdc-4e5a-aaf5-b09036aef861",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "refund",
+    "reason_stated": "Charged cancellation fee despite technician no-show and lack of human support",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T3_pricing_perception",
+      "T8_professional_noshow",
+      "T6_unresponsive_support"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Wrongly charged cancellation fees of Rs. 100. Booking was for 4 pm, then cancelled at 4:14 pm due to technician not reached."
+  }
+}

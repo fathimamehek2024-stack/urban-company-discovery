@@ -1,0 +1,28 @@
+{
+  "id": "play_store_a0904ebe-f095-493d-b5e3-cb95483b143f",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "Bhiwadi",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "none",
+    "reason_stated": "service not available in Bhiwadi",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T2_geographic_unavailability"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Please start your services at Bhiwadi Rajasthan we all waiting for it"
+  }
+}

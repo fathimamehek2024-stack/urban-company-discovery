@@ -1,0 +1,28 @@
+{
+  "id": "play_store_45d744d4-99a0-4d78-8506-34633e0ea61d",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "inability to lodge a complaint and unresponsive customer support",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T6_unresponsive_support"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "The customer care number does not work"
+  }
+}

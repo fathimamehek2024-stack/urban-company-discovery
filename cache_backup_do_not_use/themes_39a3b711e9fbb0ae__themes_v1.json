@@ -1,0 +1,36 @@
+{
+  "prompt_version": "themes_v1",
+  "model": "openai/gpt-oss-120b",
+  "themes": [
+    {
+      "theme_name": "Price Increases & Hidden Fees",
+      "one_line_definition": "Customers perceive rising prices and undisclosed charges, prompting them to look for cheaper alternatives.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "app_store_14819013371",
+        "play_store_59a73d13-8082-4e96-a70b-632cc4280774",
+        "play_store_96241b3e-73f3-423d-8cef-246a3b05f9e3"
+      ]
+    },
+    {
+      "theme_name": "Slot Scarcity & Scheduling Issues",
+      "one_line_definition": "Inability to secure convenient time slots or frequent rescheduling leads customers to abandon the booking process.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_d0fb3fbc-4e80-4280-b6c4-0b269ad64700",
+        "kaggle_KAG_0017",
+        "play_store_d4a96251-1b1b-43cf-a94e-e08fe28beb3d"
+      ]
+    },
+    {
+      "theme_name": "Unprofessional or Inexperienced Service Providers",
+      "one_line_definition": "Poor workmanship, unprofessional behavior, or lack of expertise erodes trust and discourages repeat bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_334cf47c-4deb-414a-bad5-238b0c7ab21e",
+        "play_store_fcff5abb-4841-4d7d-b294-6b81f7091764",
+        "play_store_c26d00be-b00a-4f0e-9b17-7bf2b3b9dd74"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "app_store_14815474618",
+  "prompt_version": "extract_v4",
+  "model": "openai/gpt-oss-20b",
+  "validation_failures": [
+    "CONTRADICTION: relevant='no' but booking_quality='problem'"
+  ],
+  "extraction": {
+    "relevant": "no",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "fake information",
+    "diversion_signal": "no",
+    "theme_ids": [],
+    "severity": 2,
+    "confidence": "low",
+    "quote": "Worest service ever. Providing worest service and fake information"
+  }
+}

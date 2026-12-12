@@ -1,0 +1,85 @@
+{
+  "prompt_version": "themes_v1",
+  "model": "openai/gpt-oss-120b",
+  "themes": [
+    {
+      "theme_name": "Advance payment without service",
+      "one_line_definition": "Customers pay upfront but receive no service, eroding trust",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0191",
+        "play_store_89ce6194-2806-444c-b3ed-16333c37dc02",
+        "app_store_14811769997"
+      ]
+    },
+    {
+      "theme_name": "Provider no-show or late arrival",
+      "one_line_definition": "Booked professionals fail to arrive or arrive late, causing cancellations",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_507be402-8473-492e-bc6e-168dc36652f8",
+        "play_store_0d3e3185-c3cc-4886-b749-cdeacace306c",
+        "play_store_b067d4e0-ac00-48e2-83d2-b6337e8ee5c2"
+      ]
+    },
+    {
+      "theme_name": "Poor service quality and unmet expectations",
+      "one_line_definition": "Delivered work is substandard or deviates from quoted expectations",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "kaggle_KAG_0191",
+        "play_store_8d65b2d3-c28c-4b85-8851-48ebce33b8d5",
+        "play_store_e4a4400c-37a1-4849-bc49-c18d61dce764"
+      ]
+    },
+    {
+      "theme_name": "Scheduling and slot scarcity",
+      "one_line_definition": "Customers cannot secure available time slots despite repeated attempts",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_0d3e3185-c3cc-4886-b749-cdeacace306c",
+        "play_store_219acd2d-f5a7-4895-b6ac-f8c7c5dfa108",
+        "play_store_25a8182c-ec27-4d7c-bf1a-cb6d5ce22cf2"
+      ]
+    },
+    {
+      "theme_name": "App account issues (credits, address)",
+      "one_line_definition": "Problems with credits, referral codes, or incorrect address data hinder booking",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_bd96dac8-8564-4e84-8ba6-f102a1864134",
+        "play_store_20dfd501-bb15-4c84-a580-97527d6f205e",
+        "play_store_25a8182c-ec27-4d7c-bf1a-cb6d5ce22cf2"
+      ]
+    },
+    {
+      "theme_name": "Perceived high price but acceptable service",
+      "one_line_definition": "Customers view pricing as high yet consider the service satisfactory",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_1d814f75-c77f-4c6a-ac77-9b1bff9dc648",
+        "play_store_5f41e3b8-e4f6-4d20-9018-403e95198488"
+      ]
+    },
+    {
+      "theme_name": "Positive overall satisfaction encouraging repeat",
+      "one_line_definition": "High satisfaction leads customers to intend future bookings",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "kaggle_KAG_0155",
+        "play_store_4135ea1d-9907-4ebe-b5bd-d1795305c153",
+        "play_store_5f41e3b8-e4f6-4d20-9018-403e95198488"
+      ]
+    },
+    {
+      "theme_name": "Lack of customer support and communication",
+      "one_line_definition": "Inadequate support channels leave issues unresolved and discourage repeats",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0140",
+        "play_store_b067d4e0-ac00-48e2-83d2-b6337e8ee5c2",
+        "play_store_9b0e840a-fa88-4cb3-9bf9-2c3980ceeb99"
+      ]
+    }
+  ]
+}

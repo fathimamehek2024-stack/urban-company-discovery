@@ -1,0 +1,28 @@
+{
+  "id": "play_store_217d6f94-8235-41bc-980e-e2c8256d5e05",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "deep cleaning",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "damage to kitchen items and extra cost",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T4_technician_trust"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Kitchen trollies and glass shelves are damaged."
+  }
+}

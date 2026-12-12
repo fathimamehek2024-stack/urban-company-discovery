@@ -1,0 +1,29 @@
+{
+  "id": "play_store_9bd67996-514a-4219-985f-4470812906c6",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "did_not_rebook",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "warranty_support",
+    "reason_stated": "unprofessional service and warranty denial",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T6_unresponsive_support",
+      "T9_refund_warranty_clarity"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Once they say they will send the professionals to do the repair work under warranty period and then make you wait for months and then say this is not covered in warranty."
+  }
+}

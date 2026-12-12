@@ -1,0 +1,28 @@
+{
+  "id": "play_store_1980fdcf-4235-4b6d-b4e2-3e0e8f15823f",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "salon and beauty",
+    "city": "Indore",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "did_not_rebook",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "none",
+    "reason_stated": "service not available in area",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T2_geographic_unavailability"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "What's the meaning of having membership if your all services are not provided in every area of the city."
+  }
+}

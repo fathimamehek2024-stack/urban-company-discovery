@@ -1,0 +1,26 @@
+{
+  "id": "play_store_19ec479d-503d-4ad2-b7d0-f0219a3fb801",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "salon and beauty",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "good and economical service with good experts",
+    "diversion_signal": "not_stated",
+    "theme_ids": [],
+    "severity": 1,
+    "confidence": "high",
+    "quote": "Beauty parlour services are good n economical"
+  }
+}

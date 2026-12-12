@@ -1,0 +1,26 @@
+{
+  "id": "app_store_14812333344",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "service cancelled after 5‑minute wait, provider didn't wait",
+    "diversion_signal": "no",
+    "theme_ids": [],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Cancelled the service. You guys arrived early and stared calling me , when i told server to wait 5 minutes cancelled the service within just 5 minutes."
+  }
+}

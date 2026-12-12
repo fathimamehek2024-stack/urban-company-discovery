@@ -1,0 +1,28 @@
+{
+  "id": "play_store_dfde65d0-a714-4849-9e50-eacdac416d28",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "professionals cancel bookings without control",
+    "diversion_signal": "yes",
+    "theme_ids": [
+      "T8_professional_noshow"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Service professionals of UC cancel booking on their terms and wills and there is no control of UC."
+  }
+}

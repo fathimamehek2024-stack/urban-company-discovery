@@ -1,0 +1,28 @@
+{
+  "id": "play_store_198ae8b4-b19e-4c51-b06c-77e859ac1c17",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "late arrival and denial of fault",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T8_professional_noshow"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "They are always 1 hour late and don't accept their faults."
+  }
+}

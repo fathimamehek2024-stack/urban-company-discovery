@@ -1,0 +1,28 @@
+{
+  "id": "play_store_1cc850cf-4213-463e-85c4-f6a63e1278c3",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "Not able to connect with customer care",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T6_unresponsive_support"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Not abke to connect with customer care"
+  }
+}

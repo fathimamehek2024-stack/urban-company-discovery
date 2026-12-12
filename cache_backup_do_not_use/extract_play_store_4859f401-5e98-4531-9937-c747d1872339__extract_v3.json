@@ -1,0 +1,29 @@
+{
+  "id": "play_store_4859f401-5e98-4531-9937-c747d1872339",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "did_not_rebook",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "competitor",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "no professional available at location",
+    "diversion_signal": "yes",
+    "theme_ids": [
+      "T2_geographic_unavailability",
+      "T5_turns_to_alternative"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "I took urban plus subscription very recently,from that time it is showing no available professional at your location"
+  }
+}

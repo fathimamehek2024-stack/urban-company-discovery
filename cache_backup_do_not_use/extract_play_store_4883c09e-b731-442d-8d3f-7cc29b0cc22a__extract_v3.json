@@ -1,0 +1,31 @@
+{
+  "id": "play_store_4883c09e-b731-442d-8d3f-7cc29b0cc22a",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "unusable app and engineer, perceived fee exploitation",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T3_pricing_perception",
+      "T4_technician_trust",
+      "T6_unresponsive_support",
+      "T7_app_booking_friction"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Very worst service, washing machine yet to replace the spare, or stkeast they should the spare ,the engineer and app both not usable at thier workflow very worst.. uc motive not to clear customer prob, they counting fees and making money with this app and dubakur customer care... I felt bad about one of Indian company be worst like thisss.... Very bad"
+  }
+}

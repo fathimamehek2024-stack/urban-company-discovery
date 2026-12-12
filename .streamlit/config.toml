@@ -1,0 +1,46 @@
+# Urban Company AI Discovery Engine — Unified Design System Theme
+
+[theme]
+base = "light"
+primaryColor = "#0F766E"
+backgroundColor = "#F7F8FA"
+secondaryBackgroundColor = "#FFFFFF"
+codeBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
+linkColor = "#0F766E"
+borderColor = "#E5E7EB"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "10px"
+buttonRadius = "8px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+codeFontSize = "0.85rem"
+codeTextColor = "#0F172A"
+baseFontSize = 15
+baseFontWeight = 400
+headingFontSizes = ["34px", "24px", "19px", "16px", "14px", "13px"]
+headingFontWeights = [700, 700, 700, 600, 600, 600]
+linkUnderline = false
+chartCategoricalColors = ["#0F766E", "#15803D", "#D97706", "#DC2626", "#64748B", "#0D9488", "#334155"]
+
+# Unified semantic status palette
+grayColor = "#64748B"
+blueColor = "#0F766E"
+greenColor = "#15803D"
+redColor = "#DC2626"
+yellowColor = "#D97706"
+orangeColor = "#D97706"
+violetColor = "#0F766E"
+
+dataframeBorderColor = "#E5E7EB"
+dataframeHeaderBackgroundColor = "#F8FAFC"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F8FA"
+codeBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
+borderColor = "#E5E7EB"
+primaryColor = "#0F766E"
+dataframeHeaderBackgroundColor = "#F8FAFC"
+dataframeBorderColor = "#E5E7EB"

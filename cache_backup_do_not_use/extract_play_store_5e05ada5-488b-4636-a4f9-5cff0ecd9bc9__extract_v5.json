@@ -1,0 +1,30 @@
+{
+  "id": "play_store_5e05ada5-488b-4636-a4f9-5cff0ecd9bc9",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "deep cleaning",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "did_not_rebook",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "late arrival and rude professional, unhelpful support, account blocked",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T8_professional_noshow",
+      "T6_unresponsive_support",
+      "T4_technician_trust"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "When I gave true feedback of my experience, I find that UC has blocked my account and I am unable to make any more bookings."
+  }
+}

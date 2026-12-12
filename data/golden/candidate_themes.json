@@ -1,0 +1,886 @@
+{
+  "dataset_version": "v1.0.0",
+  "prompt_version": "themes_v1",
+  "model": "openai/gpt-oss-120b",
+  "random_seed": 42,
+  "total_relevant_records": 1972,
+  "sample_size": 315,
+  "num_batches": 15,
+  "raw_proposal_count": 94,
+  "distinct_theme_count": 79,
+  "themes": [
+    {
+      "theme_name": "Consistently Timely Professional Service",
+      "one_line_definition": "Positive experiences with on‑time, skilled service encourage customers to book again.",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "app_store_14812114432",
+        "play_store_6308df54-5557-40ad-ac41-532e13823e9e",
+        "play_store_2d5fb79f-2a80-4150-bbb6-0da1d30215cb"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Convenient, reliable, and on‑time delivery",
+      "one_line_definition": "Ease of use, punctuality, and reliability make customers likely to reuse the platform.",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "play_store_d8924d78-c714-48f2-a5ec-1039b835cdcf",
+        "play_store_18b27263-1a94-41fb-949e-f4843b5c1c04",
+        "play_store_425147e7-1539-4ac2-b271-0da6af073064"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Geographic availability constraints",
+      "one_line_definition": "Customers cannot book because Urban Company is not offered in their city or region.",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "play_store_5e849bf4-4a01-4d24-b9ed-d339837a2bf4",
+        "play_store_5b001ea9-8478-4e8e-9eab-2c300814914f"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "High service quality drives repeat",
+      "one_line_definition": "Customers who experience punctual, professional, and satisfactory service are likely to book again.",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "app_store_14815119294",
+        "play_store_964590b7-ad25-4f35-8daf-e79cf782b01d",
+        "play_store_5e9da6ab-c196-4303-85e8-4b3e8a8b2bea"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Positive Convenience Drivers",
+      "one_line_definition": "Easy app usage, on‑time service, and helpful staff encourage repeat bookings.",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "play_store_c561ad0f-d0bd-4f88-9e5b-575e25babd1d",
+        "play_store_e21ef00c-1de4-439e-b3e9-115b7db344a1",
+        "play_store_eae7f3e9-029e-4937-9814-7a914b656fee"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Positive overall satisfaction encouraging repeat",
+      "one_line_definition": "High satisfaction leads customers to intend future bookings",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "kaggle_KAG_0155",
+        "play_store_4135ea1d-9907-4ebe-b5bd-d1795305c153",
+        "play_store_5f41e3b8-e4f6-4d20-9018-403e95198488"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Positive professional service driving repeat intent",
+      "one_line_definition": "High‑quality, professional interactions encourage customers to book again.",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "play_store_18446e6e-fc44-493b-b068-3ec834fd4861",
+        "play_store_7ff97fd8-9a6b-4238-8075-49abf13377fc",
+        "play_store_8868718c-2502-4061-8bf3-d3cea4895f08"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Positive quick and professional service",
+      "one_line_definition": "Efficient, courteous professionals meet expectations, encouraging repeat bookings.",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "play_store_01d2981d-81a4-434f-ac0d-ca45a13533b3",
+        "play_store_7ac77595-5550-4fdb-84e3-e7bc36f6871c",
+        "play_store_fdf5fe2d-7d11-47e6-a443-cc47c8c05eb9"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Positive service experiences encourage repeat booking",
+      "one_line_definition": "Satisfied customers highlight good, prompt service, increasing their likelihood to book again.",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "play_store_6e39f2d1-4075-40de-b8af-1c44e7b54dde",
+        "play_store_0e8c2c34-c946-4ab0-9f49-23c34147382d",
+        "app_store_14831722506"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Limited Service Awareness",
+      "one_line_definition": "Customers unaware of the full portfolio of services may not consider repeat bookings for needs they don’t know UC covers.",
+      "metric_tree_node": "N2",
+      "example_record_ids": [
+        "play_store_72833223-b3f7-47ba-b136-1021b7cac6f0",
+        "play_store_5c2edd44-57cd-4089-8201-04e6bed1dd87",
+        "play_store_fa169f22-cc4c-4c10-a8b9-ae141a7039cc",
+        "play_store_5a747648-b915-40e1-afc8-4c763fe9dbd1",
+        "play_store_b8135f8f-4ce9-4b99-8d55-8e7c42f62ad9",
+        "play_store_ddd5c1c7-ccb6-41ce-9c0a-22bb026459fc",
+        "reddit_RED_063",
+        "play_store_0c57f9c8-2e60-40c7-bb09-4e88eca9b161"
+      ],
+      "proposal_count": 4
+    },
+    {
+      "theme_name": "Aggressive marketing and spam communications",
+      "one_line_definition": "Excessive promotional emails and aggressive outreach create annoyance and reduce willingness to re‑engage.",
+      "metric_tree_node": "N2",
+      "example_record_ids": [
+        "play_store_9fa599f2-c3ff-40fd-8f2a-5d3e35a6d983",
+        "play_store_1347400b-4ac7-4e5c-9466-6cef0d82ce6b",
+        "play_store_38e5dfe9-4680-4664-b17a-c9b236cde734"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Geographic coverage gaps",
+      "one_line_definition": "Customers cannot book because Urban Company does not operate in their city or suburb.",
+      "metric_tree_node": "N2",
+      "example_record_ids": [
+        "play_store_22e1a636-33af-4da9-bc9a-f6cb9b9c7cb0",
+        "play_store_150b15c2-e1b5-4dc4-92fe-e79b5e840707",
+        "play_store_daf6a092-6d2d-4b7d-a9e6-ff06e40684a0"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Referral incentive confusion lowers loyalty",
+      "one_line_definition": "Misleading or restrictive referral rewards create disappointment and reduce the likelihood of repeat bookings.",
+      "metric_tree_node": "N2",
+      "example_record_ids": [
+        "kaggle_KAG_0193",
+        "play_store_49b18665-ba60-49e8-939b-eb9d39a3cc06"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Warranty and post‑service support confusion",
+      "one_line_definition": "Customers receive unclear or contradictory information about warranties and have difficulty contacting support, reducing repeat intent.",
+      "metric_tree_node": "N2",
+      "example_record_ids": [
+        "play_store_365efba3-1827-4720-985c-d2e0c2cf643f",
+        "play_store_57a11755-5b40-4120-abef-a6600fdcdcea"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Service unavailability in location",
+      "one_line_definition": "Customers cannot find any providers in their city or area, prompting them to look elsewhere.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_bbbc643d-5fde-42d6-bd29-c4bcaaa996ae",
+        "reddit_RED_055",
+        "play_store_64e450e6-77a2-4560-b731-9fef18127ce1",
+        "play_store_22d86b1f-86cc-4a77-81c7-d11c19cd4695",
+        "play_store_818062fb-e8d0-4f59-a1f3-bbdfb34c4f8d"
+      ],
+      "proposal_count": 2
+    },
+    {
+      "theme_name": "Hidden extra charges and cheating",
+      "one_line_definition": "Customers encounter unexpected fees or dishonest pricing, prompting them to look elsewhere.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "kaggle_KAG_0141",
+        "play_store_708523cd-f0ba-413f-a88b-52c1cb0bd529",
+        "play_store_20e4d541-2210-48a9-a210-2210926b75c4"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "High pricing relative to alternatives",
+      "one_line_definition": "When service costs are noticeably higher than competitors, users switch to cheaper options.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_76d977f4-ad0e-4932-aef5-7948ad41af5b",
+        "play_store_0256c8c4-fd2c-429a-8a8e-5ecae56d30a7"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Limited provider availability in area",
+      "one_line_definition": "Customers cannot find a partner for their location, driving them to alternative sources.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_1347400b-4ac7-4e5c-9466-6cef0d82ce6b",
+        "kaggle_KAG_0106",
+        "play_store_9fa599f2-c3ff-40fd-8f2a-5d3e35a6d983"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Perceived high price but acceptable service",
+      "one_line_definition": "Customers view pricing as high yet consider the service satisfactory",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_1d814f75-c77f-4c6a-ac77-9b1bff9dc648",
+        "play_store_5f41e3b8-e4f6-4d20-9018-403e95198488"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Perceived high price or hidden fees",
+      "one_line_definition": "Customers feel the service is expensive or discover undisclosed charges, reducing repeat intent.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_c3d429c1-e490-4898-83e8-68fd029fd168",
+        "play_store_c630da31-f75a-43a0-a584-ef691d880fd4",
+        "play_store_800a7349-eae3-4bb1-9ad7-1c8c4c8c5921"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Perceived high pricing versus market rates",
+      "one_line_definition": "Customers view Urban Company rates as expensive, prompting them to choose cheaper local alternatives.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_27e791c6-52f7-4bfd-83a6-ba8a2841b6af",
+        "play_store_818062fb-e8d0-4f59-a1f3-bbdfb34c4f8d",
+        "play_store_016fcbf0-1e69-4166-a36c-2e8e3240e1a5"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Poor service quality and unmet expectations",
+      "one_line_definition": "Delivered work is substandard or deviates from quoted expectations",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "kaggle_KAG_0191",
+        "play_store_8d65b2d3-c28c-4b85-8851-48ebce33b8d5",
+        "play_store_e4a4400c-37a1-4849-bc49-c18d61dce764"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Positive Professional Experiences",
+      "one_line_definition": "Consistently good service and skilled professionals encourage customers to book again.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_7d651672-72a8-46bf-aa44-2dedfbed319b",
+        "reddit_RED_006",
+        "play_store_9e087a7b-70c0-4532-b99a-4dc7c7312fec"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Price Increases & Hidden Fees",
+      "one_line_definition": "Customers perceive rising prices and undisclosed charges, prompting them to look for cheaper alternatives.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "app_store_14819013371",
+        "play_store_59a73d13-8082-4e96-a70b-632cc4280774",
+        "play_store_96241b3e-73f3-423d-8cef-246a3b05f9e3"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Pricing Perception and Hidden Discounts",
+      "one_line_definition": "High perceived prices or invisible discounts push customers toward local or cheaper providers.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_29017fc0-a8ea-4414-bd1c-a7ddd44a7436",
+        "play_store_13d01e59-331f-4b57-8e60-65ea7283b43a"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Pricing and discount dissatisfaction",
+      "one_line_definition": "Perceived high prices or lack of usable coupons push customers toward cheaper alternatives.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_69023b06-5717-42cb-a7f5-c2320cbfe992",
+        "play_store_5b6a31e8-3ca9-45ed-a2d4-4efaaa88aa15"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Technician fraud and trust breach",
+      "one_line_definition": "Customers experience deliberate scams by technicians, eroding trust and prompting them to seek alternatives.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "reddit_RED_034",
+        "play_store_57a11755-5b40-4120-abef-a6600fdcdcea"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Technician trust & quality concerns",
+      "one_line_definition": "Customers perceive technicians as untrustworthy or delivering sub‑standard work, prompting them to seek alternatives.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_76708951-a5b4-4836-a9c0-b96c4ff22e8a",
+        "play_store_c630da31-f75a-43a0-a584-ef691d880fd4",
+        "play_store_800a7349-eae3-4bb1-9ad7-1c8c4c8c5921"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Turn to Alternative Providers",
+      "one_line_definition": "Negative experiences push customers to seek local, family, or competitor solutions.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_5c2edd44-57cd-4089-8201-04e6bed1dd87",
+        "play_store_1a99f312-6f89-48e2-be88-0ac606bfbe15"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Unclear pricing and hidden fees",
+      "one_line_definition": "Customers encounter unexpected extra charges or opaque pricing, reducing trust in the platform.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_95a66696-1f98-4c2a-b2df-c3b176fb8038",
+        "app_store_14811553737",
+        "play_store_0abfcebd-2951-4cf8-a4a0-bbfa150460f8"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Unskilled professionals erode trust",
+      "one_line_definition": "Assignments of untrained or unreliable service providers lead customers to seek alternatives.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "kaggle_KAG_0147",
+        "kaggle_KAG_0074",
+        "play_store_260ef1f8-7966-4891-bbfd-82da78ec16b1"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Unresponsive or rude customer support",
+      "one_line_definition": "Customers struggle to get help and encounter rude interactions, leading them to abandon or avoid future bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_64babc15-c394-4529-9a95-f69df5c41384",
+        "play_store_11145dd1-ecd3-4a5d-bf7d-a227d6694da9",
+        "play_store_c56b34d1-b4fe-4db3-9082-2f66363bd7fd",
+        "play_store_f3d5ec21-c050-4b42-b770-fea8107ca0a6",
+        "play_store_becb119c-5f17-4b71-9db2-ee25c7edd864",
+        "play_store_2a0353de-168a-44b4-aaa5-655b3e309341",
+        "play_store_dd4fc05a-9d30-49f8-8a10-5309cf9a7c25",
+        "play_store_77b022dd-23e8-4fbe-ae77-699c3386dff6",
+        "play_store_92025af1-b4ba-4175-97c8-11a1a1ce1f85"
+      ],
+      "proposal_count": 3
+    },
+    {
+      "theme_name": "Delayed professional assignment",
+      "one_line_definition": "Long waits for a professional to be allocated cause customers to cancel or lose confidence.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_ce1f9c09-a124-48e3-bc14-7324099b82db",
+        "play_store_5988e036-20b4-4db4-b54a-27857043ceb5",
+        "play_store_24a6647b-63de-4979-bcea-777dabed8838",
+        "play_store_72833223-b3f7-47ba-b136-1021b7cac6f0"
+      ],
+      "proposal_count": 2
+    },
+    {
+      "theme_name": "Inconsistent service quality and skill",
+      "one_line_definition": "Delivered services fall short of promised standards, causing dissatisfaction and reducing repeat intent.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_9b8a8ac9-48b8-43e9-8827-56244f7b7f43",
+        "play_store_6bf34965-ce86-4e29-b4eb-232e386366fc",
+        "play_store_6e3cd35f-ec55-4e02-8149-547c8664ca13",
+        "play_store_c4e28e88-77b2-4d46-9d67-63c3af4456d0",
+        "kaggle_KAG_0026",
+        "play_store_b134f794-ba71-4861-9cf9-75fa395fa8b0"
+      ],
+      "proposal_count": 2
+    },
+    {
+      "theme_name": "Ineffective Customer Support",
+      "one_line_definition": "Slow or absent support (e.g., SOS delays, unresolved complaints) discourages repeat usage.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0206",
+        "kaggle_KAG_0188",
+        "reddit_RED_066",
+        "play_store_6ce0ea38-034d-41b0-a979-f43cc5cca8b2",
+        "play_store_51c2a051-6fda-4160-b9ef-f7d0b2da2830"
+      ],
+      "proposal_count": 2
+    },
+    {
+      "theme_name": "Lack of customer support and communication",
+      "one_line_definition": "Customers abandon repeat bookings due to unresponsive or rude support and unresolved issues.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0140",
+        "play_store_b067d4e0-ac00-48e2-83d2-b6337e8ee5c2",
+        "play_store_9b0e840a-fa88-4cb3-9bf9-2c3980ceeb99",
+        "play_store_b6f95368-32de-4554-994f-3b1fb1b0de17",
+        "play_store_918b747d-3b2b-48b9-a457-cd0447399237",
+        "kaggle_KAG_0187"
+      ],
+      "proposal_count": 2
+    },
+    {
+      "theme_name": "Last-minute cancellations after acceptance",
+      "one_line_definition": "Customers experience frequent last‑minute changes or cancellations, causing frustration and abandonment before service completion.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_26e10326-873f-4aa5-9d3d-d407b08327a8",
+        "play_store_ce1f9c09-a124-48e3-bc14-7324099b82db",
+        "reddit_RED_046",
+        "play_store_a4c32330-e5d2-41a7-9bde-4b72facba00e",
+        "play_store_597e7864-5866-4e42-84b7-e3036aa37477",
+        "play_store_93fb2a47-98db-4356-8c29-475f165d1cb8"
+      ],
+      "proposal_count": 2
+    },
+    {
+      "theme_name": "Scheduling and slot scarcity",
+      "one_line_definition": "Inability to secure convenient time slots or frequent rescheduling leads customers to abandon the booking process.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_0d3e3185-c3cc-4886-b749-cdeacace306c",
+        "play_store_219acd2d-f5a7-4895-b6ac-f8c7c5dfa108",
+        "play_store_25a8182c-ec27-4d7c-bf1a-cb6d5ce22cf2",
+        "play_store_d0fb3fbc-4e80-4280-b6c4-0b269ad64700",
+        "kaggle_KAG_0017",
+        "play_store_d4a96251-1b1b-43cf-a94e-e08fe28beb3d"
+      ],
+      "proposal_count": 2
+    },
+    {
+      "theme_name": "Service reliability and professionalism issues",
+      "one_line_definition": "Frequent cancellations, no‑shows, or unprofessional behavior cause customers to abandon the booking process.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_74ec6d43-c297-458e-ba49-3f8f63699768",
+        "play_store_717035f6-ca2b-42a9-887d-5375c64117b9",
+        "play_store_33caedcf-21a4-4e3d-9b68-cb4299a886ea",
+        "play_store_61e1c87b-209b-4917-b8fb-02df865c048a"
+      ],
+      "proposal_count": 2
+    },
+    {
+      "theme_name": "Technician damage and incompetence",
+      "one_line_definition": "Poor workmanship or damage to customer property erodes trust and discourages repeat bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0178",
+        "play_store_708523cd-f0ba-413f-a88b-52c1cb0bd529",
+        "play_store_f15e8e63-a59b-4607-9848-d4bcdd0b6a1e",
+        "kaggle_KAG_0113",
+        "kaggle_KAG_0046",
+        "kaggle_KAG_0067"
+      ],
+      "proposal_count": 2
+    },
+    {
+      "theme_name": "Advance payment without service",
+      "one_line_definition": "Customers pay upfront but receive no service, eroding trust",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0191",
+        "play_store_89ce6194-2806-444c-b3ed-16333c37dc02",
+        "app_store_14811769997"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "App account issues (credits, address)",
+      "one_line_definition": "Problems with credits, referral codes, or incorrect address data hinder booking",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_bd96dac8-8564-4e84-8ba6-f102a1864134",
+        "play_store_20dfd501-bb15-4c84-a580-97527d6f205e",
+        "play_store_25a8182c-ec27-4d7c-bf1a-cb6d5ce22cf2"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "App and Platform Usability Problems",
+      "one_line_definition": "Technical glitches (location fetch, UI) cause booking abandonment before completion.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_b286a779-d0c8-4aa1-81d8-4d01c7b5031c",
+        "play_store_5b82cce2-89ff-43ab-91f0-3cf12c8ad5b4"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "App and Technical Failures",
+      "one_line_definition": "App glitches, OTP issues, or unexplained cancellations prevent successful booking completion.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_cc456d0c-8508-4483-a365-4409e03f2d97",
+        "play_store_87fa7bcf-a134-4ce7-b8a8-3895c89a7c12"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "App and booking reliability failures",
+      "one_line_definition": "The platform experiences cancellations, delays, or technical glitches that prevent successful booking completion.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_a01ffdc0-f152-462d-a107-25f14beda170",
+        "play_store_c2f1845a-fc8b-47a9-8303-391e0e448ef3",
+        "play_store_1347400b-4ac7-4e5c-9466-6cef0d82ce6b"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "App stability and payment glitches",
+      "one_line_definition": "Technical failures such as crashes, payment errors, and missing features prevent users from completing bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_96023abe-0d2a-42e0-a40a-d021104353f1",
+        "play_store_d9755c17-39ca-4845-8a79-9765c9231be6"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "App usability and notification failures",
+      "one_line_definition": "The app fails to provide timely updates or proper navigation, leading to missed or abandoned bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_5988e036-20b4-4db4-b54a-27857043ceb5",
+        "play_store_c4b43fa6-9404-4659-bada-747384c2075a"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Auto-cancelled bookings & no follow‑up",
+      "one_line_definition": "Bookings are cancelled by the platform without explanation, leaving customers unable to complete the service.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_44299561-11a9-43f8-bbff-7e2ef35fe0b1",
+        "app_store_14818976405",
+        "play_store_2a0353de-168a-44b4-aaa5-655b3e309341"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Booking flow breakdown blocks repeat",
+      "one_line_definition": "Technical glitches, missing professionals, or inability to edit details cause users to abandon the booking process.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_dfd38673-41ce-45a8-90c4-0a1fa283a8bb",
+        "kaggle_KAG_0214",
+        "play_store_6b665755-3536-4bf7-865e-973ba7ceb83d"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Booking friction and slot scarcity",
+      "one_line_definition": "Difficulty finding suitable slots or frequent forced cancellations hampers completion of bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_ab022b02-6b61-4bdc-967f-3c7ca8e094d5",
+        "play_store_8c70f8d1-6e9f-4b4b-a2fb-8e30c5514148"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Delayed issue resolution & poor after‑service",
+      "one_line_definition": "Long wait times for problem fixes and lack of post‑service follow‑up deter repeat bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0081",
+        "play_store_f3d5ec21-c050-4b42-b770-fea8107ca0a6",
+        "play_store_800a7349-eae3-4bb1-9ad7-1c8c4c8c5921"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Forced rating and unethical partner behavior",
+      "one_line_definition": "Partners pressure customers for high ratings or act threateningly, damaging brand trust.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_269fc2b5-d8d1-4ae8-a2d6-96e1c188e032",
+        "kaggle_KAG_0141",
+        "play_store_10a4acd9-91d4-4225-881d-1d8a1447c137"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Incompetent service execution",
+      "one_line_definition": "Technicians lack the skills to complete the requested repair, leading to failed bookings and dissatisfaction.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_57a11755-5b40-4120-abef-a6600fdcdcea",
+        "play_store_365efba3-1827-4720-985c-d2e0c2cf643f"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Lack of reachable customer service",
+      "one_line_definition": "Absence of a phone number or responsive support channel leaves users frustrated and unlikely to return.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_252082ca-76b8-4dc4-99cf-b1ccaf573392",
+        "play_store_5bfbbcc3-bdc7-45da-8e43-d1e69d67e200"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Language and communication barriers",
+      "one_line_definition": "Mismatched language or poor communication with assigned professionals hampers service delivery.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_c4b43fa6-9404-4659-bada-747384c2075a",
+        "play_store_5988e036-20b4-4db4-b54a-27857043ceb5"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Limited Availability & Slot Scarcity",
+      "one_line_definition": "Inability to secure a convenient time slot prevents customers from completing bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_e1d96e71-319e-4acc-9ef8-67b4b8a9af87",
+        "play_store_77b022dd-23e8-4fbe-ae77-699c3386dff6"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Perceived Scam and Ghosting Experiences",
+      "one_line_definition": "Instances where professionals do not show up or bookings are cancelled without explanation erode repeat intent.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0187",
+        "play_store_918b747d-3b2b-48b9-a457-cd0447399237",
+        "play_store_33caedcf-21a4-4e3d-9b68-cb4299a886ea"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Perceived low quality or incomplete work",
+      "one_line_definition": "Customers receive sub‑par results or feel work is rushed, reducing confidence to re‑order.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "reddit_RED_031",
+        "play_store_ac74a986-ba0d-479c-a790-4a3979ed0a4f"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Poor communication and support",
+      "one_line_definition": "Lack of timely responses from partners or customer care leaves issues unresolved.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0178",
+        "play_store_269fc2b5-d8d1-4ae8-a2d6-96e1c188e032",
+        "play_store_10a4acd9-91d4-4225-881d-1d8a1447c137"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Poor post‑booking support discourages return",
+      "one_line_definition": "Inadequate or unreachable customer care after a booking creates frustration and reduces repeat intent.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_409f2038-443a-4e7a-9d5f-f06055a543a9",
+        "play_store_305a538c-d022-48db-8351-2826f4b2438a",
+        "play_store_b5c5d800-0cc7-48bd-9a13-48fbb2a04068"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Poor post‑service quality",
+      "one_line_definition": "Delivered services are substandard or incomplete, leading to dissatisfaction.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0160",
+        "kaggle_KAG_0019",
+        "kaggle_KAG_0202"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Poor post‑service support and warranty",
+      "one_line_definition": "After service completion, customers receive inadequate warranty handling or unresponsive support.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_4bd28d3a-e151-4524-ba97-c338cd6390ad",
+        "play_store_b9685304-a2e5-47cb-99e7-7bee0022c4ca"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Price Transparency Issues",
+      "one_line_definition": "Customers encounter higher charges than advertised, eroding trust and discouraging repeat bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_1451aea9-c6f1-4906-abd5-5645b26f5e83"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Price transparency and overcharging",
+      "one_line_definition": "Customers feel they are charged unfairly or see mismatched rates, leading to distrust.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0173",
+        "play_store_f483399c-b000-4075-85d0-9681375acfa2",
+        "play_store_4e35529e-a20d-43b5-b138-09e0ba6e1f6d"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Pricing & Discount Discrepancies",
+      "one_line_definition": "Unexpected price changes or perceived overcharging reduce confidence in repeat purchases.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_b51665a6-b068-4f62-b257-dafef05d44c3",
+        "play_store_ce2177d4-df61-422b-8426-93e84584fa86"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Professional no-show or cancellation",
+      "one_line_definition": "Booked professionals fail to arrive or bookings are cancelled, eroding trust.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_04c7dd1a-b64e-4a91-99a0-f7fccf74a8e0",
+        "play_store_53e081c2-ea4e-4e22-90b6-3971c07108d4",
+        "play_store_a81f1b24-8a19-4bed-880e-03aea008678e"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Professional reliability and damage",
+      "one_line_definition": "Service professionals arrive late, do not show up, or cause property damage, reducing repeat intent.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_f8e0a9b0-3420-4253-b5de-095bf36fa5b4",
+        "reddit_RED_001",
+        "play_store_c3b09913-31f3-4545-8ea7-ad0f2346c87c"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Provider no-show or late arrival",
+      "one_line_definition": "Booked professionals fail to arrive or arrive late, causing cancellations",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_507be402-8473-492e-bc6e-168dc36652f8",
+        "play_store_0d3e3185-c3cc-4886-b749-cdeacace306c",
+        "play_store_b067d4e0-ac00-48e2-83d2-b6337e8ee5c2"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Refund and cancellation handling issues",
+      "one_line_definition": "Delays, hidden fees, and poor communication around refunds and cancellations erode trust.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_df8e740f-f9ca-4f98-a609-e75bcd330b3a",
+        "play_store_ebf8bd96-9e34-49ea-8deb-13496a306543",
+        "play_store_d746c2aa-d6d2-4dcf-8f08-7ad156b4e16a"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Refund delays and missing support",
+      "one_line_definition": "Late or absent refunds and inability to reach customer care erode trust and stop repeat bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_c2e63fa5-0e38-4cf2-8324-18181d247d0e",
+        "play_store_ab26e9f6-1242-4bee-9ec3-e9adc46e5b64"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Service Availability Mismatch",
+      "one_line_definition": "Incorrect categorisation (e.g., commercial vs home) leads to cancellations and loss of trust.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_e59779f9-95ba-4c7a-b473-f856ace4a4af"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Service Quality Deficiencies",
+      "one_line_definition": "Rushed, inattentive, or incomplete service delivery leaves customers dissatisfied.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0031",
+        "kaggle_KAG_0188",
+        "play_store_72833223-b3f7-47ba-b136-1021b7cac6f0"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Unprofessional conduct and hidden fees",
+      "one_line_definition": "Service providers behave unprofessionally or demand extra payments, causing customers to cancel or avoid future bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0010",
+        "play_store_57a11755-5b40-4120-abef-a6600fdcdcea"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Unprofessional or Inexperienced Service Providers",
+      "one_line_definition": "Poor workmanship, unprofessional behavior, or lack of expertise erodes trust and discourages repeat bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_334cf47c-4deb-414a-bad5-238b0c7ab21e",
+        "play_store_fcff5abb-4841-4d7d-b294-6b81f7091764",
+        "play_store_c26d00be-b00a-4f0e-9b17-7bf2b3b9dd74"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Unreliable professional arrival or cancellations",
+      "one_line_definition": "Service providers frequently cancel or show up late, causing users to abandon future bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_dfde65d0-a714-4849-9e50-eacdac416d28"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Positive experience drives repeat intent",
+      "one_line_definition": "High satisfaction with professional, timely, and cost‑effective services encourages customers to book again.",
+      "metric_tree_node": "unclear",
+      "example_record_ids": [
+        "play_store_1c82eeb7-9e0f-495e-8e74-bf3ddb0f2a33",
+        "play_store_6cb16f17-1a96-44a3-b7a7-c4b9386ca3be",
+        "play_store_cc3f1ecd-8a18-4ed3-bad4-95c0cd531726",
+        "play_store_004848fe-0d74-4718-8961-29a744192123",
+        "play_store_0c45ccaf-ae83-458b-8a83-4ce4c88091ba",
+        "play_store_d88bbd36-b19f-49dd-a472-556fbdd7cfc7"
+      ],
+      "proposal_count": 2
+    },
+    {
+      "theme_name": "Aggressive review prompts annoy users",
+      "one_line_definition": "Repeated push notifications demanding reviews, especially on DND numbers, generate negative sentiment toward the platform.",
+      "metric_tree_node": "unclear",
+      "example_record_ids": [
+        "play_store_49b18665-ba60-49e8-939b-eb9d39a3cc06",
+        "play_store_73ab113c-eb6d-49f0-bdc0-ba1a273eccb8"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Positive experiences encouraging repeat",
+      "one_line_definition": "Highly satisfied customers cite professionalism, timeliness, and quality as reasons to book again.",
+      "metric_tree_node": "unclear",
+      "example_record_ids": [
+        "play_store_e5a76dc7-d882-47ae-b74f-1ad743114b0b",
+        "play_store_0016f6a7-32f6-4101-ae6d-45904ee5984f"
+      ],
+      "proposal_count": 1
+    },
+    {
+      "theme_name": "Unclear platform rules or policy dissatisfaction",
+      "one_line_definition": "Confusing or unfavorable rules and policies create uncertainty that hampers repeat usage.",
+      "metric_tree_node": "unclear",
+      "example_record_ids": [
+        "play_store_0795adc5-00a4-49af-989a-81588e4b97f7",
+        "play_store_c630da31-f75a-43a0-a584-ef691d880fd4",
+        "play_store_c6aff9c4-612f-4797-8547-63165b4fef15"
+      ],
+      "proposal_count": 1
+    }
+  ]
+}

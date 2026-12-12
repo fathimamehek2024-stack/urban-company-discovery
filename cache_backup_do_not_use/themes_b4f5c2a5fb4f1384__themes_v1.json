@@ -1,0 +1,65 @@
+{
+  "prompt_version": "themes_v1",
+  "model": "openai/gpt-oss-120b",
+  "themes": [
+    {
+      "theme_name": "Unresponsive or rude customer support",
+      "one_line_definition": "Customers struggle to get help and encounter rude interactions, leading them to abandon or avoid future bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_64babc15-c394-4529-9a95-f69df5c41384",
+        "play_store_11145dd1-ecd3-4a5d-bf7d-a227d6694da9",
+        "play_store_c56b34d1-b4fe-4db3-9082-2f66363bd7fd"
+      ]
+    },
+    {
+      "theme_name": "Inconsistent service quality and missed expectations",
+      "one_line_definition": "Delivered services fall short of promised standards, causing dissatisfaction and reducing repeat intent.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_c4e28e88-77b2-4d46-9d67-63c3af4456d0",
+        "kaggle_KAG_0026",
+        "play_store_b134f794-ba71-4861-9cf9-75fa395fa8b0"
+      ]
+    },
+    {
+      "theme_name": "Perceived high pricing versus market rates",
+      "one_line_definition": "Customers view Urban Company rates as expensive, prompting them to choose cheaper local alternatives.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_27e791c6-52f7-4bfd-83a6-ba8a2841b6af",
+        "play_store_818062fb-e8d0-4f59-a1f3-bbdfb34c4f8d",
+        "play_store_016fcbf0-1e69-4166-a36c-2e8e3240e1a5"
+      ]
+    },
+    {
+      "theme_name": "Service unavailability in specific locations",
+      "one_line_definition": "Users cannot find providers in their area, preventing them from completing a booking.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_22d86b1f-86cc-4a77-81c7-d11c19cd4695",
+        "play_store_818062fb-e8d0-4f59-a1f3-bbdfb34c4f8d"
+      ]
+    },
+    {
+      "theme_name": "Refund and cancellation handling issues",
+      "one_line_definition": "Delays, hidden fees, and poor communication around refunds and cancellations erode trust.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_df8e740f-f9ca-4f98-a609-e75bcd330b3a",
+        "play_store_ebf8bd96-9e34-49ea-8deb-13496a306543",
+        "play_store_d746c2aa-d6d2-4dcf-8f08-7ad156b4e16a"
+      ]
+    },
+    {
+      "theme_name": "Positive service experiences encourage repeat booking",
+      "one_line_definition": "Satisfied customers highlight good, prompt service, increasing their likelihood to book again.",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "play_store_6e39f2d1-4075-40de-b8af-1c44e7b54dde",
+        "play_store_0e8c2c34-c946-4ab0-9f49-23c34147382d",
+        "app_store_14831722506"
+      ]
+    }
+  ]
+}

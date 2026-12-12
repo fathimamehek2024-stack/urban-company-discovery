@@ -1,0 +1,26 @@
+{
+  "id": "play_store_24e1d6eb-f9af-468d-a7c0-67d5afd6c190",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "no",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "not_stated",
+    "diversion_signal": "not_stated",
+    "theme_ids": [],
+    "severity": 1,
+    "confidence": "low",
+    "quote": "They claimed falsely that gas level is down and took 3000 horribly cheated"
+  }
+}

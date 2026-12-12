@@ -1,0 +1,28 @@
+{
+  "id": "play_store_d83b2b25-9ba6-42e9-ac48-5a0d463bfbc6",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "AC servicing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "did_not_rebook",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "repeated AC failures after service",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T4_technician_trust"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "worst ever , I booked service of my ac it stopped working 10 times in 2 months worst ever so don't book anything form this company"
+  }
+}

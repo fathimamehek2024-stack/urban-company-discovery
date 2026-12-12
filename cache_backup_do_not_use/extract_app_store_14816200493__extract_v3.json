@@ -1,0 +1,30 @@
+{
+  "id": "app_store_14816200493",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "did_not_rebook",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "local_provider",
+    "expectation_after_service": "refund",
+    "reason_stated": "misleading diagnosis and refusal to refund",
+    "diversion_signal": "yes",
+    "theme_ids": [
+      "T4_technician_trust",
+      "T6_unresponsive_support",
+      "T3_pricing_perception"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "When the technician visited, he claimed that a rat bite had damaged the motherboard and the water inlet pipe, and quoted ₹2,500 for the repair."
+  }
+}

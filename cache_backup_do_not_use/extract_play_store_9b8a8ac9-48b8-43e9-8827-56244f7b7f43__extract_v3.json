@@ -1,0 +1,28 @@
+{
+  "id": "play_store_9b8a8ac9-48b8-43e9-8827-56244f7b7f43",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "deep cleaning",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "inexperienced staff and poor service quality",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T4_technician_trust"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "They hire inexperienced guys to do most of the services."
+  }
+}

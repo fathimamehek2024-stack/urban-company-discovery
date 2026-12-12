@@ -1,0 +1,29 @@
+{
+  "id": "play_store_1c822c47-f58d-44bf-8d95-231e01ec596c",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "salon and beauty",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "beautician late and no response",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T6_unresponsive_support",
+      "T8_professional_noshow"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "When I called up almost 10 times, there is no response."
+  }
+}

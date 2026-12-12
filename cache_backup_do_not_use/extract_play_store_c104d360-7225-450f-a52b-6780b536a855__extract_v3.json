@@ -1,0 +1,29 @@
+{
+  "id": "play_store_c104d360-7225-450f-a52b-6780b536a855",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "AC servicing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "unprofessional service leading to gas leak and unexpected extra charge",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T4_technician_trust",
+      "T3_pricing_perception"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Very Unprofessional, send some new gue for AC servicing now I observed Gas leaking issue after some days of service. Reported same issue to UC, and they are saying now to raise a new service request for gas feeling and service which could cast me around Rs. 3000."
+  }
+}

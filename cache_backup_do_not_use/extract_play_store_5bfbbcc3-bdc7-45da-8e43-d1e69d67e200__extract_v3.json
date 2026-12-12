@@ -1,0 +1,31 @@
+{
+  "id": "play_store_5bfbbcc3-bdc7-45da-8e43-d1e69d67e200",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "local_provider",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "professional no-show and lack of support",
+    "diversion_signal": "yes",
+    "theme_ids": [
+      "T5_turns_to_alternative",
+      "T6_unresponsive_support",
+      "T8_professional_noshow",
+      "T4_technician_trust"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Twice in the year this has happened now where we wait for the service man and at the last moment this person does not shows up."
+  }
+}

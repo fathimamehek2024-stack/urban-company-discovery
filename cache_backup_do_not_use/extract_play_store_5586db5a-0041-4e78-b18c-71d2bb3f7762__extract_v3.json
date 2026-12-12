@@ -1,0 +1,29 @@
+{
+  "id": "play_store_5586db5a-0041-4e78-b18c-71d2bb3f7762",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "rebooked",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "app issues with invoicing and lack of customer care contact details",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T7_app_booking_friction",
+      "T6_unresponsive_support"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Lots of issues with invoicing and app. No customer care contact details available on app."
+  }
+}

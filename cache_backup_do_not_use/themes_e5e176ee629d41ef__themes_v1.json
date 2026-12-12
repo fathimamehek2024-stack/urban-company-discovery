@@ -1,0 +1,72 @@
+{
+  "prompt_version": "themes_v1",
+  "model": "openai/gpt-oss-120b",
+  "themes": [
+    {
+      "theme_name": "Last-minute cancellations after acceptance",
+      "one_line_definition": "Technicians cancel or no-show after confirming a booking, causing wasted time and frustration.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_26e10326-873f-4aa5-9d3d-d407b08327a8",
+        "play_store_ce1f9c09-a124-48e3-bc14-7324099b82db",
+        "reddit_RED_046"
+      ]
+    },
+    {
+      "theme_name": "Inconsistent service quality and skill",
+      "one_line_definition": "Customers receive poor or unskilled work, leading to dissatisfaction and reluctance to re‑book.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_9b8a8ac9-48b8-43e9-8827-56244f7b7f43",
+        "play_store_6bf34965-ce86-4e29-b4eb-232e386366fc",
+        "play_store_6e3cd35f-ec55-4e02-8149-547c8664ca13"
+      ]
+    },
+    {
+      "theme_name": "Unclear pricing and hidden fees",
+      "one_line_definition": "Customers encounter unexpected extra charges or opaque pricing, reducing trust in the platform.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_95a66696-1f98-4c2a-b2df-c3b176fb8038",
+        "app_store_14811553737",
+        "play_store_0abfcebd-2951-4cf8-a4a0-bbfa150460f8"
+      ]
+    },
+    {
+      "theme_name": "Poor post‑service support and warranty",
+      "one_line_definition": "After service completion, customers receive inadequate warranty handling or unresponsive support.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_4bd28d3a-e151-4524-ba97-c338cd6390ad",
+        "play_store_b9685304-a2e5-47cb-99e7-7bee0022c4ca"
+      ]
+    },
+    {
+      "theme_name": "Language and communication barriers",
+      "one_line_definition": "Mismatched language or poor communication with assigned professionals hampers service delivery.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_c4b43fa6-9404-4659-bada-747384c2075a",
+        "play_store_5988e036-20b4-4db4-b54a-27857043ceb5"
+      ]
+    },
+    {
+      "theme_name": "Delayed professional assignment",
+      "one_line_definition": "Long waits for a professional to be allocated cause customers to cancel or lose confidence.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_ce1f9c09-a124-48e3-bc14-7324099b82db",
+        "play_store_5988e036-20b4-4db4-b54a-27857043ceb5"
+      ]
+    },
+    {
+      "theme_name": "App usability and notification failures",
+      "one_line_definition": "The app fails to provide timely updates or proper navigation, leading to missed or abandoned bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_5988e036-20b4-4db4-b54a-27857043ceb5",
+        "play_store_c4b43fa6-9404-4659-bada-747384c2075a"
+      ]
+    }
+  ]
+}

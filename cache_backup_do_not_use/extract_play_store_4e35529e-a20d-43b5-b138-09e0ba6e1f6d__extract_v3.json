@@ -1,0 +1,31 @@
+{
+  "id": "play_store_4e35529e-a20d-43b5-b138-09e0ba6e1f6d",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [
+    "CONTRADICTION: relevant='no' but theme_ids=['T6_unresponsive_support', 'T9_refund_warranty_clarity']"
+  ],
+  "extraction": {
+    "relevant": "no",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "fraud and money stuck in gateway",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T6_unresponsive_support",
+      "T9_refund_warranty_clarity"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Fraud company stealing money from people and saying that it's stuck in the gateway for 17 days"
+  }
+}

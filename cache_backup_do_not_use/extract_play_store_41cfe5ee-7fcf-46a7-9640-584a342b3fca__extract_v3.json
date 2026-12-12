@@ -1,0 +1,29 @@
+{
+  "id": "play_store_41cfe5ee-7fcf-46a7-9640-584a342b3fca",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "AC servicing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "untrained technician and unresponsive customer service",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T4_technician_trust",
+      "T6_unresponsive_support"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Very bad service. No one help you. Ac technician is untrained but when you complaint in customer service no one helps you"
+  }
+}

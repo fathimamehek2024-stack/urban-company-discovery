@@ -1,0 +1,31 @@
+{
+  "id": "play_store_63024cba-f11e-4ae1-bede-db3f6d3961ad",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "refund",
+    "reason_stated": "money blocked and no professional assigned",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T6_unresponsive_support",
+      "T7_app_booking_friction",
+      "T8_professional_noshow",
+      "T9_refund_warranty_clarity"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Very poor services, wastage of time and money, money gets blocked and no professional assigned and when launch a complaint they argue, worst app and services please refrain to use My money is blocked and not returned yet"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "prompt_version": "themes_v1",
+  "model": "openai/gpt-oss-120b",
+  "themes": [
+    {
+      "theme_name": "Technician fraud and trust breach",
+      "one_line_definition": "Customers experience deliberate scams by technicians, eroding trust and prompting them to seek alternatives.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "reddit_RED_034",
+        "play_store_57a11755-5b40-4120-abef-a6600fdcdcea"
+      ]
+    },
+    {
+      "theme_name": "Unprofessional conduct and hidden fees",
+      "one_line_definition": "Service providers behave unprofessionally or demand extra payments, causing customers to cancel or avoid future bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0010",
+        "play_store_57a11755-5b40-4120-abef-a6600fdcdcea"
+      ]
+    },
+    {
+      "theme_name": "Incompetent service execution",
+      "one_line_definition": "Technicians lack the skills to complete the requested repair, leading to failed bookings and dissatisfaction.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_57a11755-5b40-4120-abef-a6600fdcdcea",
+        "play_store_365efba3-1827-4720-985c-d2e0c2cf643f"
+      ]
+    },
+    {
+      "theme_name": "Warranty and post‑service support confusion",
+      "one_line_definition": "Customers receive unclear or contradictory information about warranties and have difficulty contacting support, reducing repeat intent.",
+      "metric_tree_node": "N2",
+      "example_record_ids": [
+        "play_store_365efba3-1827-4720-985c-d2e0c2cf643f",
+        "play_store_57a11755-5b40-4120-abef-a6600fdcdcea"
+      ]
+    },
+    {
+      "theme_name": "Positive experience driving repeat intent",
+      "one_line_definition": "High‑quality, on‑time, and professional service creates satisfaction that encourages future bookings.",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "play_store_004848fe-0d74-4718-8961-29a744192123",
+        "play_store_0c45ccaf-ae83-458b-8a83-4ce4c88091ba",
+        "play_store_d88bbd36-b19f-49dd-a472-556fbdd7cfc7"
+      ]
+    }
+  ]
+}

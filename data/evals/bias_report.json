@@ -1,0 +1,423 @@
+{
+  "extractions_path": "C:\\Users\\fathi\\Desktop\\Urban_Company\\data\\extractions\\extractions.csv",
+  "total_records": 1972,
+  "total_relevant_yes": 1971,
+  "booking_quality_overall": {
+    "fine": {
+      "count": 493,
+      "pct": 25.01
+    },
+    "problem": {
+      "count": 1148,
+      "pct": 58.24
+    },
+    "out_of_metric": {
+      "count": 10,
+      "pct": 0.51
+    },
+    "unclear": {
+      "count": 320,
+      "pct": 16.24
+    }
+  },
+  "booking_quality_by_source": {
+    "app_store": {
+      "total": 44,
+      "distribution": {
+        "fine": {
+          "count": 17,
+          "pct": 38.64
+        },
+        "problem": {
+          "count": 17,
+          "pct": 38.64
+        },
+        "out_of_metric": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "unclear": {
+          "count": 10,
+          "pct": 22.73
+        }
+      }
+    },
+    "kaggle_reviews": {
+      "total": 215,
+      "distribution": {
+        "fine": {
+          "count": 4,
+          "pct": 1.86
+        },
+        "problem": {
+          "count": 205,
+          "pct": 95.35
+        },
+        "out_of_metric": {
+          "count": 1,
+          "pct": 0.47
+        },
+        "unclear": {
+          "count": 5,
+          "pct": 2.33
+        }
+      }
+    },
+    "play_store": {
+      "total": 1646,
+      "distribution": {
+        "fine": {
+          "count": 461,
+          "pct": 28.01
+        },
+        "problem": {
+          "count": 883,
+          "pct": 53.65
+        },
+        "out_of_metric": {
+          "count": 9,
+          "pct": 0.55
+        },
+        "unclear": {
+          "count": 293,
+          "pct": 17.8
+        }
+      }
+    },
+    "reddit": {
+      "total": 66,
+      "distribution": {
+        "fine": {
+          "count": 11,
+          "pct": 16.67
+        },
+        "problem": {
+          "count": 43,
+          "pct": 65.15
+        },
+        "out_of_metric": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "unclear": {
+          "count": 12,
+          "pct": 18.18
+        }
+      }
+    }
+  },
+  "diversion_signal_proxy": {
+    "label": "LOWER BOUND (never a true diversion rate — under-reported in public reviews)",
+    "raw_count": 92,
+    "total_relevant": 1971,
+    "pct_of_relevant_lower_bound": 4.67,
+    "matched_who_turned_to_counts": {
+      "local_provider": 85,
+      "diy": 2,
+      "family_or_neighbour": 1,
+      "offline": 1,
+      "offline_service": 1,
+      "private_technician": 1,
+      "local_vendor": 1
+    }
+  },
+  "rebook_status_overall": {
+    "rebooked": {
+      "count": 16,
+      "pct": 0.81
+    },
+    "did_not_rebook": {
+      "count": 349,
+      "pct": 17.71
+    },
+    "unknown": {
+      "count": 1606,
+      "pct": 81.48
+    }
+  },
+  "rebook_status_by_source": {
+    "app_store": {
+      "total": 44,
+      "distribution": {
+        "rebooked": {
+          "count": 1,
+          "pct": 2.27
+        },
+        "did_not_rebook": {
+          "count": 4,
+          "pct": 9.09
+        },
+        "unknown": {
+          "count": 39,
+          "pct": 88.64
+        }
+      }
+    },
+    "kaggle_reviews": {
+      "total": 215,
+      "distribution": {
+        "rebooked": {
+          "count": 2,
+          "pct": 0.93
+        },
+        "did_not_rebook": {
+          "count": 116,
+          "pct": 53.95
+        },
+        "unknown": {
+          "count": 97,
+          "pct": 45.12
+        }
+      }
+    },
+    "play_store": {
+      "total": 1646,
+      "distribution": {
+        "rebooked": {
+          "count": 9,
+          "pct": 0.55
+        },
+        "did_not_rebook": {
+          "count": 216,
+          "pct": 13.12
+        },
+        "unknown": {
+          "count": 1421,
+          "pct": 86.33
+        }
+      }
+    },
+    "reddit": {
+      "total": 66,
+      "distribution": {
+        "rebooked": {
+          "count": 4,
+          "pct": 6.06
+        },
+        "did_not_rebook": {
+          "count": 13,
+          "pct": 19.7
+        },
+        "unknown": {
+          "count": 49,
+          "pct": 74.24
+        }
+      }
+    }
+  },
+  "theme_x_booking_quality": {
+    "T1_limited_awareness": {
+      "theme_name": "Limited service awareness",
+      "metric_tree_node": "N2",
+      "total_tagged": 6,
+      "by_booking_quality": {
+        "fine": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "problem": {
+          "count": 5,
+          "pct": 83.33
+        },
+        "out_of_metric": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "unclear": {
+          "count": 1,
+          "pct": 16.67
+        }
+      }
+    },
+    "T2_geographic_unavailability": {
+      "theme_name": "Geographic or provider unavailability",
+      "metric_tree_node": "N2_N3",
+      "total_tagged": 45,
+      "by_booking_quality": {
+        "fine": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "problem": {
+          "count": 39,
+          "pct": 86.67
+        },
+        "out_of_metric": {
+          "count": 1,
+          "pct": 2.22
+        },
+        "unclear": {
+          "count": 5,
+          "pct": 11.11
+        }
+      }
+    },
+    "T3_pricing_perception": {
+      "theme_name": "Pricing and hidden-fee perception",
+      "metric_tree_node": "N3",
+      "total_tagged": 279,
+      "by_booking_quality": {
+        "fine": {
+          "count": 7,
+          "pct": 2.51
+        },
+        "problem": {
+          "count": 258,
+          "pct": 92.47
+        },
+        "out_of_metric": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "unclear": {
+          "count": 14,
+          "pct": 5.02
+        }
+      }
+    },
+    "T4_technician_trust": {
+      "theme_name": "Technician trust and quality concerns",
+      "metric_tree_node": "N3_N4",
+      "total_tagged": 471,
+      "by_booking_quality": {
+        "fine": {
+          "count": 1,
+          "pct": 0.21
+        },
+        "problem": {
+          "count": 467,
+          "pct": 99.15
+        },
+        "out_of_metric": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "unclear": {
+          "count": 3,
+          "pct": 0.64
+        }
+      }
+    },
+    "T5_turns_to_alternative": {
+      "theme_name": "Turns to a local or known alternative",
+      "metric_tree_node": "N3",
+      "total_tagged": 13,
+      "by_booking_quality": {
+        "fine": {
+          "count": 1,
+          "pct": 7.69
+        },
+        "problem": {
+          "count": 12,
+          "pct": 92.31
+        },
+        "out_of_metric": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "unclear": {
+          "count": 0,
+          "pct": 0.0
+        }
+      }
+    },
+    "T6_unresponsive_support": {
+      "theme_name": "Unresponsive or unhelpful post-service support",
+      "metric_tree_node": "N4",
+      "total_tagged": 268,
+      "by_booking_quality": {
+        "fine": {
+          "count": 1,
+          "pct": 0.37
+        },
+        "problem": {
+          "count": 262,
+          "pct": 97.76
+        },
+        "out_of_metric": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "unclear": {
+          "count": 5,
+          "pct": 1.87
+        }
+      }
+    },
+    "T7_app_booking_friction": {
+      "theme_name": "App or booking technical friction",
+      "metric_tree_node": "N4",
+      "total_tagged": 61,
+      "by_booking_quality": {
+        "fine": {
+          "count": 1,
+          "pct": 1.64
+        },
+        "problem": {
+          "count": 60,
+          "pct": 98.36
+        },
+        "out_of_metric": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "unclear": {
+          "count": 0,
+          "pct": 0.0
+        }
+      }
+    },
+    "T8_professional_noshow": {
+      "theme_name": "Professional no-show or last-minute cancellation",
+      "metric_tree_node": "N4",
+      "total_tagged": 158,
+      "by_booking_quality": {
+        "fine": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "problem": {
+          "count": 158,
+          "pct": 100.0
+        },
+        "out_of_metric": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "unclear": {
+          "count": 0,
+          "pct": 0.0
+        }
+      }
+    },
+    "T9_refund_warranty_clarity": {
+      "theme_name": "Refund or warranty process confusion",
+      "metric_tree_node": "N4_N2",
+      "total_tagged": 55,
+      "by_booking_quality": {
+        "fine": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "problem": {
+          "count": 54,
+          "pct": 98.18
+        },
+        "out_of_metric": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "unclear": {
+          "count": 1,
+          "pct": 1.82
+        }
+      }
+    }
+  },
+  "theme_coverage": {
+    "zero_themes_count": 1048,
+    "zero_themes_pct": 53.17,
+    "at_least_one_theme_count": 923,
+    "at_least_one_theme_pct": 46.83
+  }
+}

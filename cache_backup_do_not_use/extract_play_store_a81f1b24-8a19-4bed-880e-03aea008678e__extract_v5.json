@@ -1,0 +1,28 @@
+{
+  "id": "play_store_a81f1b24-8a19-4bed-880e-03aea008678e",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "refund",
+    "reason_stated": "refund not received after cancellation",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T9_refund_warranty_clarity"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Still not receive my refund amount"
+  }
+}

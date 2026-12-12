@@ -1,0 +1,28 @@
+{
+  "id": "play_store_e8067355-228e-47ad-b723-a470bfb6f10a",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "did_not_rebook",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "none",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "paint chipping and toiletware damage due to poor workmanship",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T4_technician_trust"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "paint started chipping off from top and bottom areas of all work before painting not been done properly within a month."
+  }
+}

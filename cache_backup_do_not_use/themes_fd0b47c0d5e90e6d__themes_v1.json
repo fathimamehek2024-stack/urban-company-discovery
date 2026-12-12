@@ -1,0 +1,73 @@
+{
+  "prompt_version": "themes_v1",
+  "model": "openai/gpt-oss-120b",
+  "themes": [
+    {
+      "theme_name": "High service quality drives repeat",
+      "one_line_definition": "Customers who experience punctual, professional, and satisfactory service are likely to book again.",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "app_store_14815119294",
+        "play_store_964590b7-ad25-4f35-8daf-e79cf782b01d",
+        "play_store_5e9da6ab-c196-4303-85e8-4b3e8a8b2bea"
+      ]
+    },
+    {
+      "theme_name": "Booking flow breakdown blocks repeat",
+      "one_line_definition": "Technical glitches, missing professionals, or inability to edit details cause users to abandon the booking process.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_dfd38673-41ce-45a8-90c4-0a1fa283a8bb",
+        "kaggle_KAG_0214",
+        "play_store_6b665755-3536-4bf7-865e-973ba7ceb83d"
+      ]
+    },
+    {
+      "theme_name": "Unskilled professionals erode trust",
+      "one_line_definition": "Assignments of untrained or unreliable service providers lead customers to seek alternatives.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "kaggle_KAG_0147",
+        "kaggle_KAG_0074",
+        "play_store_260ef1f8-7966-4891-bbfd-82da78ec16b1"
+      ]
+    },
+    {
+      "theme_name": "Poor post‑booking support discourages return",
+      "one_line_definition": "Inadequate or unreachable customer care after a booking creates frustration and reduces repeat intent.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_409f2038-443a-4e7a-9d5f-f06055a543a9",
+        "play_store_305a538c-d022-48db-8351-2826f4b2438a",
+        "play_store_b5c5d800-0cc7-48bd-9a13-48fbb2a04068"
+      ]
+    },
+    {
+      "theme_name": "Referral incentive confusion lowers loyalty",
+      "one_line_definition": "Misleading or restrictive referral rewards create disappointment and reduce the likelihood of repeat bookings.",
+      "metric_tree_node": "N2",
+      "example_record_ids": [
+        "kaggle_KAG_0193",
+        "play_store_49b18665-ba60-49e8-939b-eb9d39a3cc06"
+      ]
+    },
+    {
+      "theme_name": "Aggressive review prompts annoy users",
+      "one_line_definition": "Repeated push notifications demanding reviews, especially on DND numbers, generate negative sentiment toward the platform.",
+      "metric_tree_node": "unclear",
+      "example_record_ids": [
+        "play_store_49b18665-ba60-49e8-939b-eb9d39a3cc06",
+        "play_store_73ab113c-eb6d-49f0-bdc0-ba1a273eccb8"
+      ]
+    },
+    {
+      "theme_name": "Limited awareness of service range",
+      "one_line_definition": "Customers unaware of the full portfolio of services may not consider repeat bookings for needs they don’t know UC covers.",
+      "metric_tree_node": "N2",
+      "example_record_ids": [
+        "reddit_RED_063",
+        "play_store_0c57f9c8-2e60-40c7-bb09-4e88eca9b161"
+      ]
+    }
+  ]
+}

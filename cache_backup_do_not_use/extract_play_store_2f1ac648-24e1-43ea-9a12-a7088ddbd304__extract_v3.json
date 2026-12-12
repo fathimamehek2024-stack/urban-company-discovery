@@ -1,0 +1,29 @@
+{
+  "id": "play_store_2f1ac648-24e1-43ea-9a12-a7088ddbd304",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "warranty_support",
+    "reason_stated": "equipment damaged and warranty denied",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T4_technician_trust",
+      "T9_refund_warranty_clarity"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Technicians come for routine service but ruin your equipment. company refuses to get those fixed saying warranty only covers routine service."
+  }
+}

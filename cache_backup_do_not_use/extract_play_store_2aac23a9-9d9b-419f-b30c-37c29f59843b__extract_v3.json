@@ -1,0 +1,26 @@
+{
+  "id": "play_store_2aac23a9-9d9b-419f-b30c-37c29f59843b",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "fine",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "professional, quick service with skilled workers at affordable price",
+    "diversion_signal": "not_stated",
+    "theme_ids": [],
+    "severity": 1,
+    "confidence": "high",
+    "quote": "Urban Company provides a professional and quick service with skilled workers, at an affordable price."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "app_store_14812283629",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [
+    "CONTRADICTION: relevant='no' but theme_ids=['T4_technician_trust', 'T6_unresponsive_support'], booking_quality='problem'"
+  ],
+  "extraction": {
+    "relevant": "no",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "poor product performance and unhelpful customer support",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T4_technician_trust",
+      "T6_unresponsive_support"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "The worst part is the customer service. The technicians keep performing the same battery reset every time without actually identifying or fixing the issue."
+  }
+}

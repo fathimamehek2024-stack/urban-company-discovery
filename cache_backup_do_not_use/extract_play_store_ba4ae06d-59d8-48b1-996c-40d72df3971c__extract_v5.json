@@ -1,0 +1,30 @@
+{
+  "id": "play_store_ba4ae06d-59d8-48b1-996c-40d72df3971c",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [
+    "CONTRADICTION: relevant='no' but theme_ids=['T4_technician_trust']"
+  ],
+  "extraction": {
+    "relevant": "no",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "unprofessional service",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T4_technician_trust"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Worst ever very unprofessional. I will never recommend to any one"
+  }
+}

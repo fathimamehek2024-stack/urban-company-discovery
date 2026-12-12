@@ -1,0 +1,25 @@
+{
+  "id": "app_store_14831737457",
+  "prompt_version": "extract_v1",
+  "model": "openai/gpt-oss-120b",
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "positive",
+    "rebook_status": "not_stated",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "efficient service but wants more discount coupons",
+    "diversion_signal": "no",
+    "theme_ids": [],
+    "severity": "low",
+    "confidence": "high",
+    "quote": "Efficient services, thanks!"
+  }
+}

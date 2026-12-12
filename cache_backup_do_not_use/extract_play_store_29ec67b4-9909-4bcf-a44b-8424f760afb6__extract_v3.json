@@ -1,0 +1,29 @@
+{
+  "id": "play_store_29ec67b4-9909-4bcf-a44b-8424f760afb6",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "AC servicing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "technician no-show and unhelpful support",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T8_professional_noshow",
+      "T6_unresponsive_support"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "I booked an AC repair service, but even after two days, no technician has shown up."
+  }
+}

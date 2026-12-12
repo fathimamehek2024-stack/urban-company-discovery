@@ -1,0 +1,29 @@
+{
+  "id": "play_store_23a937c6-6cf1-43e2-bae8-67896d173dec",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "deep cleaning",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "refund",
+    "reason_stated": "acid damaged tiles and unfulfilled refund",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T4_technician_trust",
+      "T6_unresponsive_support"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Bad service and when contacted the helpdesk they assured to credit the amount in UC wallet within 24 hours but nothing happened. The bathroom cleaner used something as strong as Acid and completely spoiled the tiled."
+  }
+}

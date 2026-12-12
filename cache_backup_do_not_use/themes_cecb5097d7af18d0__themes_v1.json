@@ -1,0 +1,86 @@
+{
+  "prompt_version": "themes_v1",
+  "model": "openai/gpt-oss-120b",
+  "themes": [
+    {
+      "theme_name": "Auto-cancelled bookings & no follow‑up",
+      "one_line_definition": "Bookings are cancelled by the platform without explanation, leaving customers unable to complete the service.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_44299561-11a9-43f8-bbff-7e2ef35fe0b1",
+        "app_store_14818976405",
+        "play_store_2a0353de-168a-44b4-aaa5-655b3e309341"
+      ]
+    },
+    {
+      "theme_name": "Unreachable or slow customer support",
+      "one_line_definition": "Customers struggle to contact support or receive delayed responses, increasing frustration.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_f3d5ec21-c050-4b42-b770-fea8107ca0a6",
+        "play_store_becb119c-5f17-4b71-9db2-ee25c7edd864",
+        "play_store_2a0353de-168a-44b4-aaa5-655b3e309341"
+      ]
+    },
+    {
+      "theme_name": "Technician trust & quality concerns",
+      "one_line_definition": "Customers perceive technicians as untrustworthy or delivering sub‑standard work, prompting them to seek alternatives.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_76708951-a5b4-4836-a9c0-b96c4ff22e8a",
+        "play_store_c630da31-f75a-43a0-a584-ef691d880fd4",
+        "play_store_800a7349-eae3-4bb1-9ad7-1c8c4c8c5921"
+      ]
+    },
+    {
+      "theme_name": "Perceived high price or hidden fees",
+      "one_line_definition": "Customers feel the service is expensive or discover undisclosed charges, reducing repeat intent.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_c3d429c1-e490-4898-83e8-68fd029fd168",
+        "play_store_c630da31-f75a-43a0-a584-ef691d880fd4",
+        "play_store_800a7349-eae3-4bb1-9ad7-1c8c4c8c5921"
+      ]
+    },
+    {
+      "theme_name": "Positive professional service driving repeat intent",
+      "one_line_definition": "High‑quality, professional interactions encourage customers to book again.",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "play_store_18446e6e-fc44-493b-b068-3ec834fd4861",
+        "play_store_7ff97fd8-9a6b-4238-8075-49abf13377fc",
+        "play_store_8868718c-2502-4061-8bf3-d3cea4895f08"
+      ]
+    },
+    {
+      "theme_name": "Convenient, reliable, and on‑time delivery",
+      "one_line_definition": "Ease of use, punctuality, and reliability make customers likely to reuse the platform.",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "play_store_d8924d78-c714-48f2-a5ec-1039b835cdcf",
+        "play_store_18b27263-1a94-41fb-949e-f4843b5c1c04",
+        "play_store_425147e7-1539-4ac2-b271-0da6af073064"
+      ]
+    },
+    {
+      "theme_name": "Delayed issue resolution & poor after‑service",
+      "one_line_definition": "Long wait times for problem fixes and lack of post‑service follow‑up deter repeat bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0081",
+        "play_store_f3d5ec21-c050-4b42-b770-fea8107ca0a6",
+        "play_store_800a7349-eae3-4bb1-9ad7-1c8c4c8c5921"
+      ]
+    },
+    {
+      "theme_name": "Unclear platform rules or policy dissatisfaction",
+      "one_line_definition": "Confusing or unfavorable rules and policies create uncertainty that hampers repeat usage.",
+      "metric_tree_node": "unclear",
+      "example_record_ids": [
+        "play_store_0795adc5-00a4-49af-989a-81588e4b97f7",
+        "play_store_c630da31-f75a-43a0-a584-ef691d880fd4",
+        "play_store_c6aff9c4-612f-4797-8547-63165b4fef15"
+      ]
+    }
+  ]
+}

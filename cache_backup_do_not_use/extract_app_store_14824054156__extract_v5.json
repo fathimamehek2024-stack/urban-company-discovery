@@ -1,0 +1,28 @@
+{
+  "id": "app_store_14824054156",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "salon and beauty",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "butt waxing",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "high pricing",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T3_pricing_perception"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Higher rates. Rates are getting so high and company should include butt waxing in full body wax"
+  }
+}

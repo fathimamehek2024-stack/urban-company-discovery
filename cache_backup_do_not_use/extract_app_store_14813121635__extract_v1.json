@@ -1,0 +1,29 @@
+{
+  "id": "app_store_14813121635",
+  "prompt_version": "extract_v1",
+  "model": "openai/gpt-oss-120b",
+  "extraction": {
+    "relevant": "yes",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "negative",
+    "rebook_status": "not_stated",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "refund",
+    "reason_stated": "faulty product and poor support",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T4_technician_trust",
+      "T6_unresponsive_support",
+      "T9_refund_warranty_clarity"
+    ],
+    "severity": "high",
+    "confidence": "high",
+    "quote": "Highly disappointed and feel scammed."
+  }
+}

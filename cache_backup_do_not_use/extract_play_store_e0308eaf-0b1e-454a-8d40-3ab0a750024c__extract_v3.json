@@ -1,0 +1,29 @@
+{
+  "id": "play_store_e0308eaf-0b1e-454a-8d40-3ab0a750024c",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "AC servicing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "lack of billing transparency and inability to contact support",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T3_pricing_perception",
+      "T6_unresponsive_support"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "No transparent in bill Ac repairs expenses should appear in your bill"
+  }
+}

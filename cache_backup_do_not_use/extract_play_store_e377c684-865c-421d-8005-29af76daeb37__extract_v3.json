@@ -1,0 +1,28 @@
+{
+  "id": "play_store_e377c684-865c-421d-8005-29af76daeb37",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "professional no-show without intimation",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T8_professional_noshow"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "the professional does not turn up at my place without any intimation."
+  }
+}

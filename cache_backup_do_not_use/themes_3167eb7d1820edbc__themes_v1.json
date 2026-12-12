@@ -1,0 +1,75 @@
+{
+  "prompt_version": "themes_v1",
+  "model": "openai/gpt-oss-120b",
+  "themes": [
+    {
+      "theme_name": "Poor Customer Support Communication",
+      "one_line_definition": "Customers abandon repeat bookings due to unresponsive or rude support and unresolved issues.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_b6f95368-32de-4554-994f-3b1fb1b0de17",
+        "play_store_918b747d-3b2b-48b9-a457-cd0447399237",
+        "kaggle_KAG_0187"
+      ]
+    },
+    {
+      "theme_name": "Service Quality and Professionalism Issues",
+      "one_line_definition": "Sub‑standard or unskilled technicians lead customers to seek alternatives.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_33caedcf-21a4-4e3d-9b68-cb4299a886ea",
+        "play_store_61e1c87b-209b-4917-b8fb-02df865c048a"
+      ]
+    },
+    {
+      "theme_name": "Pricing Perception and Hidden Discounts",
+      "one_line_definition": "High perceived prices or invisible discounts push customers toward local or cheaper providers.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_29017fc0-a8ea-4414-bd1c-a7ddd44a7436",
+        "play_store_13d01e59-331f-4b57-8e60-65ea7283b43a",
+        "play_store_13d01e59-331f-4b57-8e60-65ea7283b43a"
+      ]
+    },
+    {
+      "theme_name": "App and Platform Usability Problems",
+      "one_line_definition": "Technical glitches (location fetch, UI) cause booking abandonment before completion.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_b286a779-d0c8-4aa1-81d8-4d01c7b5031c",
+        "play_store_5b82cce2-89ff-43ab-91f0-3cf12c8ad5b4",
+        "play_store_5b82cce2-89ff-43ab-91f0-3cf12c8ad5b4"
+      ]
+    },
+    {
+      "theme_name": "Service Availability Mismatch",
+      "one_line_definition": "Incorrect categorisation (e.g., commercial vs home) leads to cancellations and loss of trust.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_e59779f9-95ba-4c7a-b473-f856ace4a4af",
+        "play_store_e59779f9-95ba-4c7a-b473-f856ace4a4af",
+        "play_store_e59779f9-95ba-4c7a-b473-f856ace4a4af"
+      ]
+    },
+    {
+      "theme_name": "Perceived Scam and Ghosting Experiences",
+      "one_line_definition": "Instances where professionals do not show up or bookings are cancelled without explanation erode repeat intent.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0187",
+        "play_store_918b747d-3b2b-48b9-a457-cd0447399237",
+        "play_store_33caedcf-21a4-4e3d-9b68-cb4299a886ea"
+      ]
+    },
+    {
+      "theme_name": "Consistently Timely Professional Service",
+      "one_line_definition": "Positive experiences with on‑time, skilled service encourage customers to book again.",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "app_store_14812114432",
+        "play_store_6308df54-5557-40ad-ac41-532e13823e9e",
+        "play_store_2d5fb79f-2a80-4150-bbb6-0da1d30215cb"
+      ]
+    }
+  ]
+}

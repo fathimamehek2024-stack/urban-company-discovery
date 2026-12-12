@@ -1,0 +1,28 @@
+{
+  "id": "play_store_e2633b75-60b9-4429-8916-669bd1f97874",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "unable to contact human support; stuck in looping chatbot",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T6_unresponsive_support"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "one star review coz I am unable to contact and human support and stuck in a looping situation with your chat bot thank you for the stupid experience"
+  }
+}

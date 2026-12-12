@@ -1,0 +1,25 @@
+{
+  "id": "app_store_14823804690",
+  "prompt_version": "extract_v1",
+  "model": "openai/gpt-oss-120b",
+  "extraction": {
+    "relevant": "no",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "not_stated",
+    "rebook_status": "not_stated",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "saves time",
+    "diversion_signal": "not_stated",
+    "theme_ids": [],
+    "severity": "not_stated",
+    "confidence": "high",
+    "quote": "Value of time. It's really helpful and saves me from wasting time."
+  }
+}

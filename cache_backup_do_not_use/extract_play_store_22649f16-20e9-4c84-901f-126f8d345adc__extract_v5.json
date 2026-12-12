@@ -1,0 +1,28 @@
+{
+  "id": "play_store_22649f16-20e9-4c84-901f-126f8d345adc",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "high pricing",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T3_pricing_perception"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "very high charge"
+  }
+}

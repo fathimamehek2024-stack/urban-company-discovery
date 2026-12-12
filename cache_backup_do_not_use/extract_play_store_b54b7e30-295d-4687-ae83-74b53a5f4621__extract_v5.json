@@ -1,0 +1,28 @@
+{
+  "id": "play_store_b54b7e30-295d-4687-ae83-74b53a5f4621",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "fine",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "service perceived as slightly expensive",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T3_pricing_perception"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Good services but found it slight expensive."
+  }
+}

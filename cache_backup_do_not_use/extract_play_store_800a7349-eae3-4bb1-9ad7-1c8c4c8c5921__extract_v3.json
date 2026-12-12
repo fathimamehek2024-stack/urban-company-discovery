@@ -1,0 +1,28 @@
+{
+  "id": "play_store_800a7349-eae3-4bb1-9ad7-1c8c4c8c5921",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [
+    "booking_quality='not_stated'"
+  ],
+  "extraction": {
+    "relevant": "no",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "payment discrepancy and delayed deposit",
+    "diversion_signal": "not_stated",
+    "theme_ids": [],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Worst service I experienced, even after that they offer me aaround 1600+ for a pay of 6000+ but they need 7 working days to deposit."
+  }
+}

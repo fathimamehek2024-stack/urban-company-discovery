@@ -1,0 +1,86 @@
+{
+  "prompt_version": "themes_v1",
+  "model": "openai/gpt-oss-120b",
+  "themes": [
+    {
+      "theme_name": "Technician damage and incompetence",
+      "one_line_definition": "Service professionals cause equipment damage or perform tasks poorly, eroding trust.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0178",
+        "play_store_708523cd-f0ba-413f-a88b-52c1cb0bd529",
+        "play_store_f15e8e63-a59b-4607-9848-d4bcdd0b6a1e"
+      ]
+    },
+    {
+      "theme_name": "Hidden extra charges and cheating",
+      "one_line_definition": "Customers encounter unexpected fees or dishonest pricing, prompting them to look elsewhere.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "kaggle_KAG_0141",
+        "play_store_708523cd-f0ba-413f-a88b-52c1cb0bd529",
+        "play_store_20e4d541-2210-48a9-a210-2210926b75c4"
+      ]
+    },
+    {
+      "theme_name": "App and booking reliability failures",
+      "one_line_definition": "The platform experiences cancellations, delays, or technical glitches that prevent successful booking completion.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_a01ffdc0-f152-462d-a107-25f14beda170",
+        "play_store_c2f1845a-fc8b-47a9-8303-391e0e448ef3",
+        "play_store_1347400b-4ac7-4e5c-9466-6cef0d82ce6b"
+      ]
+    },
+    {
+      "theme_name": "Poor communication and support",
+      "one_line_definition": "Lack of timely responses from partners or customer care leaves issues unresolved.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "kaggle_KAG_0178",
+        "play_store_269fc2b5-d8d1-4ae8-a2d6-96e1c188e032",
+        "play_store_10a4acd9-91d4-4225-881d-1d8a1447c137"
+      ]
+    },
+    {
+      "theme_name": "Limited provider availability in area",
+      "one_line_definition": "Customers cannot find a partner for their location, driving them to alternative sources.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_1347400b-4ac7-4e5c-9466-6cef0d82ce6b",
+        "kaggle_KAG_0106",
+        "play_store_9fa599f2-c3ff-40fd-8f2a-5d3e35a6d983"
+      ]
+    },
+    {
+      "theme_name": "Positive quick and professional service",
+      "one_line_definition": "Efficient, courteous professionals meet expectations, encouraging repeat bookings.",
+      "metric_tree_node": "N1",
+      "example_record_ids": [
+        "play_store_01d2981d-81a4-434f-ac0d-ca45a13533b3",
+        "play_store_7ac77595-5550-4fdb-84e3-e7bc36f6871c",
+        "play_store_fdf5fe2d-7d11-47e6-a443-cc47c8c05eb9"
+      ]
+    },
+    {
+      "theme_name": "Forced rating and unethical partner behavior",
+      "one_line_definition": "Partners pressure customers for high ratings or act threateningly, damaging brand trust.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_269fc2b5-d8d1-4ae8-a2d6-96e1c188e032",
+        "kaggle_KAG_0141",
+        "play_store_10a4acd9-91d4-4225-881d-1d8a1447c137"
+      ]
+    },
+    {
+      "theme_name": "Aggressive marketing and spam communications",
+      "one_line_definition": "Excessive promotional emails and aggressive outreach create annoyance and reduce willingness to re‑engage.",
+      "metric_tree_node": "N2",
+      "example_record_ids": [
+        "play_store_9fa599f2-c3ff-40fd-8f2a-5d3e35a6d983",
+        "play_store_1347400b-4ac7-4e5c-9466-6cef0d82ce6b",
+        "play_store_38e5dfe9-4680-4664-b17a-c9b236cde734"
+      ]
+    }
+  ]
+}

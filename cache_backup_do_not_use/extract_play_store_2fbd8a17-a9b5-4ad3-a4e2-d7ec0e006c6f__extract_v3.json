@@ -1,0 +1,31 @@
+{
+  "id": "play_store_2fbd8a17-a9b5-4ad3-a4e2-d7ec0e006c6f",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "cancellation, rude behavior, increased charges and lack of alternative slots",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T8_professional_noshow",
+      "T3_pricing_perception",
+      "T4_technician_trust",
+      "T7_app_booking_friction"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "The professional deny to come and now they have increased the charges and booking slots are also not available."
+  }
+}

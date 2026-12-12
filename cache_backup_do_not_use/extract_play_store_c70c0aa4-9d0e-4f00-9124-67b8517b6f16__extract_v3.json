@@ -1,0 +1,26 @@
+{
+  "id": "play_store_c70c0aa4-9d0e-4f00-9124-67b8517b6f16",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "no",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "not_stated",
+    "diversion_signal": "not_stated",
+    "theme_ids": [],
+    "severity": 1,
+    "confidence": "high",
+    "quote": "Add categories pigeon Netting services Residential bird Netting Industrial Bird Netting Balcony Bird Netting Society Bird Netting Windows bird Netting Bird Spikes Installation"
+  }
+}

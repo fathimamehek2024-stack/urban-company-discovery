@@ -1,0 +1,68 @@
+{
+  "prompt_version": "themes_v1",
+  "model": "openai/gpt-oss-120b",
+  "themes": [
+    {
+      "theme_name": "App stability and payment glitches",
+      "one_line_definition": "Technical failures such as crashes, payment errors, and missing features prevent users from completing bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_96023abe-0d2a-42e0-a40a-d021104353f1",
+        "play_store_d9755c17-39ca-4845-8a79-9765c9231be6"
+      ]
+    },
+    {
+      "theme_name": "Refund delays and missing support",
+      "one_line_definition": "Late or absent refunds and inability to reach customer care erode trust and stop repeat bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_c2e63fa5-0e38-4cf2-8324-18181d247d0e",
+        "play_store_ab26e9f6-1242-4bee-9ec3-e9adc46e5b64"
+      ]
+    },
+    {
+      "theme_name": "Unreliable professional arrival or cancellations",
+      "one_line_definition": "Service providers frequently cancel or show up late, causing users to abandon future bookings.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_dfde65d0-a714-4849-9e50-eacdac416d28"
+      ]
+    },
+    {
+      "theme_name": "Perceived low quality or incomplete work",
+      "one_line_definition": "Customers receive sub‑par results or feel work is rushed, reducing confidence to re‑order.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "reddit_RED_031",
+        "play_store_ac74a986-ba0d-479c-a790-4a3979ed0a4f"
+      ]
+    },
+    {
+      "theme_name": "High pricing relative to alternatives",
+      "one_line_definition": "When service costs are noticeably higher than competitors, users switch to cheaper options.",
+      "metric_tree_node": "N3",
+      "example_record_ids": [
+        "play_store_76d977f4-ad0e-4932-aef5-7948ad41af5b",
+        "play_store_0256c8c4-fd2c-429a-8a8e-5ecae56d30a7"
+      ]
+    },
+    {
+      "theme_name": "Lack of reachable customer service",
+      "one_line_definition": "Absence of a phone number or responsive support channel leaves users frustrated and unlikely to return.",
+      "metric_tree_node": "N4",
+      "example_record_ids": [
+        "play_store_252082ca-76b8-4dc4-99cf-b1ccaf573392",
+        "play_store_5bfbbcc3-bdc7-45da-8e43-d1e69d67e200"
+      ]
+    },
+    {
+      "theme_name": "Positive experiences encouraging repeat",
+      "one_line_definition": "Highly satisfied customers cite professionalism, timeliness, and quality as reasons to book again.",
+      "metric_tree_node": "unclear",
+      "example_record_ids": [
+        "play_store_e5a76dc7-d882-47ae-b74f-1ad743114b0b",
+        "play_store_0016f6a7-32f6-4101-ae6d-45904ee5984f"
+      ]
+    }
+  ]
+}

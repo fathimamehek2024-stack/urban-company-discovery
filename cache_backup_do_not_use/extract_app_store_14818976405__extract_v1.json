@@ -1,0 +1,28 @@
+{
+  "id": "app_store_14818976405",
+  "prompt_version": "extract_v1",
+  "model": "openai/gpt-oss-120b",
+  "extraction": {
+    "relevant": "yes",
+    "category": "salon and beauty",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "negative",
+    "rebook_status": "not_stated",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "last minute cancellations and unhelpful customer service",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T8_professional_noshow",
+      "T6_unresponsive_support"
+    ],
+    "severity": "high",
+    "confidence": "high",
+    "quote": "Last 2 days beauty services cancelled twice at the last minute by them."
+  }
+}

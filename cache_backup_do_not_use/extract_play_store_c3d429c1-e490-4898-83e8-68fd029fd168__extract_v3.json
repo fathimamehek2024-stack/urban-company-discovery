@@ -1,0 +1,28 @@
+{
+  "id": "play_store_c3d429c1-e490-4898-83e8-68fd029fd168",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "deep cleaning",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "fine",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "slightly_expensive_but_quality",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T3_pricing_perception"
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "quote": "Slightly expensive but worth it for the quality of services provided."
+  }
+}

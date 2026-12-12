@@ -1,0 +1,784 @@
+{
+  "golden_path": "C:\\Users\\fathi\\Desktop\\Urban_Company\\data\\golden\\labelling_sheet.csv",
+  "extractions_path": "C:\\Users\\fathi\\Desktop\\Urban_Company\\data\\extractions\\extractions.csv",
+  "splits": {
+    "dev": {
+      "n": 19,
+      "fields": {
+        "relevant": {
+          "agree": 17,
+          "total": 19,
+          "pct": 89.5
+        },
+        "category": {
+          "agree": 17,
+          "total": 19,
+          "pct": 89.5
+        },
+        "booking_quality": {
+          "agree": 12,
+          "total": 19,
+          "pct": 63.2
+        },
+        "rebook_status": {
+          "agree": 13,
+          "total": 19,
+          "pct": 68.4
+        },
+        "theme_ids_exact": {
+          "agree": 11,
+          "total": 19,
+          "pct": 57.9
+        },
+        "theme_ids_partial_overlap": {
+          "agree_including_both_empty": 14,
+          "total": 19,
+          "pct_including_both_empty": 73.7,
+          "at_least_one_in_common_non_empty": 9,
+          "non_empty_total": 14,
+          "pct_non_empty": 64.3
+        },
+        "severity": {
+          "agree": 9,
+          "total": 19,
+          "pct": 47.4
+        }
+      }
+    },
+    "test": {
+      "n": 20,
+      "fields": {
+        "relevant": {
+          "agree": 18,
+          "total": 20,
+          "pct": 90.0
+        },
+        "category": {
+          "agree": 16,
+          "total": 20,
+          "pct": 80.0
+        },
+        "booking_quality": {
+          "agree": 13,
+          "total": 20,
+          "pct": 65.0
+        },
+        "rebook_status": {
+          "agree": 12,
+          "total": 20,
+          "pct": 60.0
+        },
+        "theme_ids_exact": {
+          "agree": 9,
+          "total": 20,
+          "pct": 45.0
+        },
+        "theme_ids_partial_overlap": {
+          "agree_including_both_empty": 16,
+          "total": 20,
+          "pct_including_both_empty": 80.0,
+          "at_least_one_in_common_non_empty": 10,
+          "non_empty_total": 14,
+          "pct_non_empty": 71.4
+        },
+        "severity": {
+          "agree": 15,
+          "total": 20,
+          "pct": 75.0
+        }
+      }
+    }
+  },
+  "disagreements": [
+    {
+      "split": "dev",
+      "id": "play_store_6c723537-0aef-4080-8d5e-159c628f8742",
+      "field": "relevant",
+      "human_label": "no",
+      "ai_label": "yes",
+      "text": "very good company partner ko kuch nahi samajhti ye abb jab ki parten ki vajah sehi upar aato hai ye👎👎👎👎."
+    },
+    {
+      "split": "dev",
+      "id": "kaggle_KAG_0016",
+      "field": "relevant",
+      "human_label": "no",
+      "ai_label": "yes",
+      "text": "Urban company M1 ro order not delivered no refund. My name Aditya Mishra. I ordered urban company M1 ro 21 oct. It's not delivered after 10 days & status is showing sheeping"
+    },
+    {
+      "split": "dev",
+      "id": "play_store_ddd5c1c7-ccb6-41ce-9c0a-22bb026459fc",
+      "field": "category",
+      "human_label": "other",
+      "ai_label": "not_stated",
+      "text": "Your wallpanel service page isn't loading. Tried in different phones. Same issue. Fix it. Screenshot sent in mail."
+    },
+    {
+      "split": "dev",
+      "id": "kaggle_KAG_0016",
+      "field": "category",
+      "human_label": "other",
+      "ai_label": "not_stated",
+      "text": "Urban company M1 ro order not delivered no refund. My name Aditya Mishra. I ordered urban company M1 ro 21 oct. It's not delivered after 10 days & status is showing sheeping"
+    },
+    {
+      "split": "dev",
+      "id": "reddit_RED_055",
+      "field": "booking_quality",
+      "human_label": "unclear",
+      "ai_label": "problem",
+      "text": "Urban Company AC booking and cancellation discussion. Probably...I guess since the demand for AC servicing is tooo high in the summer months, the technicians aren't upto the mark to cater to the demand. Rest my location being Kolkata might have also helped, not sure if same level of professionals are at Tier-2/3 locations"
+    },
+    {
+      "split": "dev",
+      "id": "play_store_6c723537-0aef-4080-8d5e-159c628f8742",
+      "field": "booking_quality",
+      "human_label": "unclear",
+      "ai_label": "problem",
+      "text": "very good company partner ko kuch nahi samajhti ye abb jab ki parten ki vajah sehi upar aato hai ye👎👎👎👎."
+    },
+    {
+      "split": "dev",
+      "id": "play_store_9b0e840a-fa88-4cb3-9bf9-2c3980ceeb99",
+      "field": "booking_quality",
+      "human_label": "out_of_metric",
+      "ai_label": "problem",
+      "text": "Booked Haircut and Got Cancelled from Urban Clap almost 4 months now didn't got refund. MY FIRST AND LAST BOOKING ON URBAN CLAP. KEEPING AAP JUST TO JUST TO GET REFUND OTHERWISE I MUST HAVE DELETED TILL NOW. Also unable to give star rating in minus"
+    },
+    {
+      "split": "dev",
+      "id": "app_store_14819013371",
+      "field": "booking_quality",
+      "human_label": "problem",
+      "ai_label": "unclear",
+      "text": "Price hikes. I have been regularly using UC for salon services for the past 6 years. Their prices have been steadily increasing, and they’ve removed basic category. The reason I had started using UC was because of their affordable price for a home service. But looks like UC is just interested in making money and not keeping their customers."
+    },
+    {
+      "split": "dev",
+      "id": "kaggle_KAG_0214",
+      "field": "booking_quality",
+      "human_label": "problem",
+      "ai_label": "out_of_metric",
+      "text": "account does link page goes blank. when i clink on link account next page shows blank"
+    },
+    {
+      "split": "dev",
+      "id": "kaggle_KAG_0016",
+      "field": "booking_quality",
+      "human_label": "out_of_metric",
+      "ai_label": "problem",
+      "text": "Urban company M1 ro order not delivered no refund. My name Aditya Mishra. I ordered urban company M1 ro 21 oct. It's not delivered after 10 days & status is showing sheeping"
+    },
+    {
+      "split": "dev",
+      "id": "play_store_ebf8bd96-9e34-49ea-8deb-13496a306543",
+      "field": "booking_quality",
+      "human_label": "out_of_metric",
+      "ai_label": "problem",
+      "text": "Pathetic service. They themselves cancelled my appointment and refunded the rest amount after deducting 100 rs. Had there been an option of negative star I would have given to them. Bogus claims.."
+    },
+    {
+      "split": "dev",
+      "id": "play_store_f15e8e63-a59b-4607-9848-d4bcdd0b6a1e",
+      "field": "rebook_status",
+      "human_label": "unknown",
+      "ai_label": "did_not_rebook",
+      "text": "Booked premium bathroom cleaning service, stains largely remained same. Cleaner seems untrained and never used any electrical brush as shown on ads. Regular prodeasional are far better."
+    },
+    {
+      "split": "dev",
+      "id": "play_store_d0fb3fbc-4e80-4280-b6c4-0b269ad64700",
+      "field": "rebook_status",
+      "human_label": "unknown",
+      "ai_label": "did_not_rebook",
+      "text": "earlier the service was good now their service is pathetic.When ever i want to book a cleaning service no slots otherwise evening slots with another 250 rupees extra.I am not satisfied now."
+    },
+    {
+      "split": "dev",
+      "id": "play_store_c26d00be-b00a-4f0e-9b17-7bf2b3b9dd74",
+      "field": "rebook_status",
+      "human_label": "unknown",
+      "ai_label": "did_not_rebook",
+      "text": "Got the ac service done and the guy damaged the ac as was not having any knowledge of servicing . Poor and pathetic service moreover no one is attending the complaint . Worst service provider."
+    },
+    {
+      "split": "dev",
+      "id": "play_store_9b0e840a-fa88-4cb3-9bf9-2c3980ceeb99",
+      "field": "rebook_status",
+      "human_label": "unknown",
+      "ai_label": "did_not_rebook",
+      "text": "Booked Haircut and Got Cancelled from Urban Clap almost 4 months now didn't got refund. MY FIRST AND LAST BOOKING ON URBAN CLAP. KEEPING AAP JUST TO JUST TO GET REFUND OTHERWISE I MUST HAVE DELETED TILL NOW. Also unable to give star rating in minus"
+    },
+    {
+      "split": "dev",
+      "id": "play_store_6bf34965-ce86-4e29-b4eb-232e386366fc",
+      "field": "rebook_status",
+      "human_label": "unknown",
+      "ai_label": "did_not_rebook",
+      "text": "They used to be great but now their maids waste time. They deliberately send new maids and if we complain they deduct from their salaries to blackmail the clients. Significant downfall in services"
+    },
+    {
+      "split": "dev",
+      "id": "play_store_04c7dd1a-b64e-4a91-99a0-f7fccf74a8e0",
+      "field": "rebook_status",
+      "human_label": "unknown",
+      "ai_label": "did_not_rebook",
+      "text": "Booked salon service at home for the first time and the beautician didn't show up.Not reliable.all the good reviews and testimonials are by them only and not from the genuine customers"
+    },
+    {
+      "split": "dev",
+      "id": "play_store_fcff5abb-4841-4d7d-b294-6b81f7091764",
+      "field": "theme_ids",
+      "human_label": [
+        "T4_technician_trust",
+        "T7_app_booking_friction",
+        "T8_professional_noshow"
+      ],
+      "ai_label": [
+        "T4_technician_trust"
+      ],
+      "partial_overlap": true,
+      "text": "I am having multiple unsatisfactory services for last couple of times. sometimes they don't reach on time. sometimes google maps do not show them correct address and today worst of all, inexperience. Did you even trained them properly? We are paying for service and your membership. we are not availing premium service doesn't mean that you will take us granted. Keep you inexperienced and unprofessional people to your self. If you gonna provide service, do it properly. you are not doing charity"
+    },
+    {
+      "split": "dev",
+      "id": "play_store_d0fb3fbc-4e80-4280-b6c4-0b269ad64700",
+      "field": "theme_ids",
+      "human_label": [
+        "T7_app_booking_friction"
+      ],
+      "ai_label": [
+        "T3_pricing_perception"
+      ],
+      "partial_overlap": false,
+      "text": "earlier the service was good now their service is pathetic.When ever i want to book a cleaning service no slots otherwise evening slots with another 250 rupees extra.I am not satisfied now."
+    },
+    {
+      "split": "dev",
+      "id": "play_store_9b0e840a-fa88-4cb3-9bf9-2c3980ceeb99",
+      "field": "theme_ids",
+      "human_label": [
+        "T8_professional_noshow",
+        "T9_refund_warranty_clarity"
+      ],
+      "ai_label": [
+        "T4_technician_trust",
+        "T9_refund_warranty_clarity"
+      ],
+      "partial_overlap": true,
+      "text": "Booked Haircut and Got Cancelled from Urban Clap almost 4 months now didn't got refund. MY FIRST AND LAST BOOKING ON URBAN CLAP. KEEPING AAP JUST TO JUST TO GET REFUND OTHERWISE I MUST HAVE DELETED TILL NOW. Also unable to give star rating in minus"
+    },
+    {
+      "split": "dev",
+      "id": "play_store_ddd5c1c7-ccb6-41ce-9c0a-22bb026459fc",
+      "field": "theme_ids",
+      "human_label": [
+        "T7_app_booking_friction"
+      ],
+      "ai_label": [],
+      "partial_overlap": false,
+      "text": "Your wallpanel service page isn't loading. Tried in different phones. Same issue. Fix it. Screenshot sent in mail."
+    },
+    {
+      "split": "dev",
+      "id": "kaggle_KAG_0214",
+      "field": "theme_ids",
+      "human_label": [
+        "T7_app_booking_friction"
+      ],
+      "ai_label": [],
+      "partial_overlap": false,
+      "text": "account does link page goes blank. when i clink on link account next page shows blank"
+    },
+    {
+      "split": "dev",
+      "id": "play_store_04c7dd1a-b64e-4a91-99a0-f7fccf74a8e0",
+      "field": "theme_ids",
+      "human_label": [
+        "T8_professional_noshow"
+      ],
+      "ai_label": [
+        "T4_technician_trust"
+      ],
+      "partial_overlap": false,
+      "text": "Booked salon service at home for the first time and the beautician didn't show up.Not reliable.all the good reviews and testimonials are by them only and not from the genuine customers"
+    },
+    {
+      "split": "dev",
+      "id": "play_store_7f9a0db2-0bee-45fc-ab98-8881ad423927",
+      "field": "theme_ids",
+      "human_label": [
+        "T4_technician_trust",
+        "T5_turns_to_alternative",
+        "T6_unresponsive_support"
+      ],
+      "ai_label": [
+        "T4_technician_trust",
+        "T6_unresponsive_support"
+      ],
+      "partial_overlap": true,
+      "text": "Plz dont use this app for services like ac repair or anything.They dont have any professional at all. I have asked for ac service thow this app.But now ac is not working.I already have paid 10, 000 rs for repair ac.Still my ac is not working.I have been trying to contact these people.. For past few days. But i have no response. Plz close this app.If i could i would give negative rating.This app dont have any professional. And professionally working with them.call company people instead ofthem"
+    },
+    {
+      "split": "dev",
+      "id": "play_store_ebf8bd96-9e34-49ea-8deb-13496a306543",
+      "field": "theme_ids",
+      "human_label": [
+        "T9_refund_warranty_clarity"
+      ],
+      "ai_label": [
+        "T3_pricing_perception",
+        "T8_professional_noshow"
+      ],
+      "partial_overlap": false,
+      "text": "Pathetic service. They themselves cancelled my appointment and refunded the rest amount after deducting 100 rs. Had there been an option of negative star I would have given to them. Bogus claims.."
+    },
+    {
+      "split": "dev",
+      "id": "reddit_RED_055",
+      "field": "severity",
+      "human_label": "1",
+      "ai_label": "2",
+      "text": "Urban Company AC booking and cancellation discussion. Probably...I guess since the demand for AC servicing is tooo high in the summer months, the technicians aren't upto the mark to cater to the demand. Rest my location being Kolkata might have also helped, not sure if same level of professionals are at Tier-2/3 locations"
+    },
+    {
+      "split": "dev",
+      "id": "play_store_f15e8e63-a59b-4607-9848-d4bcdd0b6a1e",
+      "field": "severity",
+      "human_label": "2",
+      "ai_label": "3",
+      "text": "Booked premium bathroom cleaning service, stains largely remained same. Cleaner seems untrained and never used any electrical brush as shown on ads. Regular prodeasional are far better."
+    },
+    {
+      "split": "dev",
+      "id": "play_store_d0fb3fbc-4e80-4280-b6c4-0b269ad64700",
+      "field": "severity",
+      "human_label": "2",
+      "ai_label": "3",
+      "text": "earlier the service was good now their service is pathetic.When ever i want to book a cleaning service no slots otherwise evening slots with another 250 rupees extra.I am not satisfied now."
+    },
+    {
+      "split": "dev",
+      "id": "play_store_6c723537-0aef-4080-8d5e-159c628f8742",
+      "field": "severity",
+      "human_label": "1",
+      "ai_label": "3",
+      "text": "very good company partner ko kuch nahi samajhti ye abb jab ki parten ki vajah sehi upar aato hai ye👎👎👎👎."
+    },
+    {
+      "split": "dev",
+      "id": "play_store_96241b3e-73f3-423d-8cef-246a3b05f9e3",
+      "field": "severity",
+      "human_label": "2",
+      "ai_label": "3",
+      "text": "This not good , on tv this company saying ( AC service ) is under 499/- only , but it's showing 1099 /- , Stop manipulative people 🙏"
+    },
+    {
+      "split": "dev",
+      "id": "play_store_6bf34965-ce86-4e29-b4eb-232e386366fc",
+      "field": "severity",
+      "human_label": "2",
+      "ai_label": "3",
+      "text": "They used to be great but now their maids waste time. They deliberately send new maids and if we complain they deduct from their salaries to blackmail the clients. Significant downfall in services"
+    },
+    {
+      "split": "dev",
+      "id": "play_store_ddd5c1c7-ccb6-41ce-9c0a-22bb026459fc",
+      "field": "severity",
+      "human_label": "2",
+      "ai_label": "3",
+      "text": "Your wallpanel service page isn't loading. Tried in different phones. Same issue. Fix it. Screenshot sent in mail."
+    },
+    {
+      "split": "dev",
+      "id": "kaggle_KAG_0016",
+      "field": "severity",
+      "human_label": "1",
+      "ai_label": "3",
+      "text": "Urban company M1 ro order not delivered no refund. My name Aditya Mishra. I ordered urban company M1 ro 21 oct. It's not delivered after 10 days & status is showing sheeping"
+    },
+    {
+      "split": "dev",
+      "id": "play_store_04c7dd1a-b64e-4a91-99a0-f7fccf74a8e0",
+      "field": "severity",
+      "human_label": "2",
+      "ai_label": "3",
+      "text": "Booked salon service at home for the first time and the beautician didn't show up.Not reliable.all the good reviews and testimonials are by them only and not from the genuine customers"
+    },
+    {
+      "split": "dev",
+      "id": "play_store_ebf8bd96-9e34-49ea-8deb-13496a306543",
+      "field": "severity",
+      "human_label": "2",
+      "ai_label": "3",
+      "text": "Pathetic service. They themselves cancelled my appointment and refunded the rest amount after deducting 100 rs. Had there been an option of negative star I would have given to them. Bogus claims.."
+    },
+    {
+      "split": "test",
+      "id": "play_store_daf6a092-6d2d-4b7d-a9e6-ff06e40684a0",
+      "field": "relevant",
+      "human_label": "no",
+      "ai_label": "yes",
+      "text": "Hello sir, Aap urban company ko gandhidham( gujrat) suru krdo taki hum loko ko bhi online kaam mil jaye"
+    },
+    {
+      "split": "test",
+      "id": "play_store_bbbc643d-5fde-42d6-bd29-c4bcaaa996ae",
+      "field": "relevant",
+      "human_label": "no",
+      "ai_label": "yes",
+      "text": "I am trying from last 15 days but it is not available at allahabad so faltu app"
+    },
+    {
+      "split": "test",
+      "id": "reddit_RED_001",
+      "field": "category",
+      "human_label": "other",
+      "ai_label": "not_stated",
+      "text": "Bathroom cleaning discussion. I totally get what you are saying, op. And I'm surprised at so many positive comments here about UC. I booked them for a fridge cleaning service after much hesitation. It was my first time booking with them. I really thought the guy did a great job and even complimented him. Avan thiru thiru nu muzhichitu poitan. Only after an hour or so i noticed he broke the freezer panel. Now the whole fridge is full of mists and when I complained they just gave me a refund of 100/- 😓 they said I can book another free visit from them for repair inspection but I get this message that all the professionals are busy and I can't book any. Now I feel like this whole process is such a scam. And you're right. No accountability."
+    },
+    {
+      "split": "test",
+      "id": "play_store_597e7864-5866-4e42-84b7-e3036aa37477",
+      "field": "category",
+      "human_label": "deep cleaning",
+      "ai_label": "not_stated",
+      "text": "The worst, I recommend all my friends in property business to remove this app asap. They change/cancel cleaners at the last moment and put our business in trouble. Never recommended. I still.need to get my money back. I was a premium customer for urban company and this is my condition. They call you at the last moment and cancel booking. Don't waste your time and energy."
+    },
+    {
+      "split": "test",
+      "id": "play_store_8d65b2d3-c28c-4b85-8851-48ebce33b8d5",
+      "field": "category",
+      "human_label": "other",
+      "ai_label": "not_stated",
+      "text": "I am un happy with the service it is not worth at all . Seats not cleaned from shampoo it is only wiped from cloth ,roofing is not done ,doors have still dust . U people are looting consumers"
+    },
+    {
+      "split": "test",
+      "id": "kaggle_KAG_0202",
+      "field": "category",
+      "human_label": "other",
+      "ai_label": "house painting services",
+      "text": "House painting services. Please dont take their services, no one will visit. They take money and vanish. Get the work done from local guys, you will save money! They charged me over and above other vendors, still gave the contract thinking will get the services as promised but in vain I paid for fresh paint, the contractor was trying to do the repaint and wrap up. No masking done, my furniture was kept in open when putty work was done. They took money for Royale matt but painted by entire room with Emulsion when we caught this they raised the voice. We selected the color on day 1 and gave the confirmation but on day 8, after common color was put on 3 walls he coming up and saying \"dark color ka shade nahi hai market mai, sara selection change karna hoga\" What the hell! Please change the name from Urban company to Lootera Company! Beware guys.!"
+    },
+    {
+      "split": "test",
+      "id": "play_store_44299561-11a9-43f8-bbff-7e2ef35fe0b1",
+      "field": "booking_quality",
+      "human_label": "out_of_metric",
+      "ai_label": "problem",
+      "text": "My booking cancelled automatically. No reply to me. UC just cancelled my booking on the app page. No reply from UC. No contact with UC. Need to Improve the same by UC"
+    },
+    {
+      "split": "test",
+      "id": "play_store_e716dbb5-be72-4357-9488-a6ede26c3f2f",
+      "field": "booking_quality",
+      "human_label": "fine",
+      "ai_label": "unclear",
+      "text": "Blessing ... Urban company services are really blessing specially in these covid19 times"
+    },
+    {
+      "split": "test",
+      "id": "play_store_daf6a092-6d2d-4b7d-a9e6-ff06e40684a0",
+      "field": "booking_quality",
+      "human_label": "out_of_metric",
+      "ai_label": "unclear",
+      "text": "Hello sir, Aap urban company ko gandhidham( gujrat) suru krdo taki hum loko ko bhi online kaam mil jaye"
+    },
+    {
+      "split": "test",
+      "id": "play_store_bbbc643d-5fde-42d6-bd29-c4bcaaa996ae",
+      "field": "booking_quality",
+      "human_label": "out_of_metric",
+      "ai_label": "problem",
+      "text": "I am trying from last 15 days but it is not available at allahabad so faltu app"
+    },
+    {
+      "split": "test",
+      "id": "play_store_87fa7bcf-a134-4ce7-b8a8-3895c89a7c12",
+      "field": "booking_quality",
+      "human_label": "out_of_metric",
+      "ai_label": "problem",
+      "text": "Horrible experience. I made a booking for today at 4pm.Cancelled all my appointments and stayed at home.I kept tracking the app till 4.30pm and couldn't see any information.After that I received a message saying that booking has been cancelled.There is no number or email to contact regarding this.& now im receiving a msg that it was cancelled as i no longer need the service and mentioned u guyes tried to contact me and wasnt responsible which isnt true.pls contact me as i would like to inquire"
+    },
+    {
+      "split": "test",
+      "id": "play_store_7efc89e8-a429-48c0-b0e8-7a504cebab9f",
+      "field": "booking_quality",
+      "human_label": "fine",
+      "ai_label": "unclear",
+      "text": "Urbanclap is better desire, it really works pretty decently for me. One of the great."
+    },
+    {
+      "split": "test",
+      "id": "reddit_RED_063",
+      "field": "booking_quality",
+      "human_label": "unclear",
+      "ai_label": "fine",
+      "text": "Urban Company AC booking and cancellation discussion. because LG has their own service centres & a very efficient one. but if you have other brands like carrier or daikin( good ACs) they rely on 3rd party service. so after warranty is over it is best to book from urban."
+    },
+    {
+      "split": "test",
+      "id": "reddit_RED_001",
+      "field": "rebook_status",
+      "human_label": "unknown",
+      "ai_label": "did_not_rebook",
+      "text": "Bathroom cleaning discussion. I totally get what you are saying, op. And I'm surprised at so many positive comments here about UC. I booked them for a fridge cleaning service after much hesitation. It was my first time booking with them. I really thought the guy did a great job and even complimented him. Avan thiru thiru nu muzhichitu poitan. Only after an hour or so i noticed he broke the freezer panel. Now the whole fridge is full of mists and when I complained they just gave me a refund of 100/- 😓 they said I can book another free visit from them for repair inspection but I get this message that all the professionals are busy and I can't book any. Now I feel like this whole process is such a scam. And you're right. No accountability."
+    },
+    {
+      "split": "test",
+      "id": "kaggle_KAG_0140",
+      "field": "rebook_status",
+      "human_label": "unknown",
+      "ai_label": "did_not_rebook",
+      "text": "Don't fall into the trap!!!. I decided to try them out despite being warned . They simply send people who come .claim they did some custom work . Mention a completely different estimate from what is is mention on their site . And then there is no customer support or protection of any type. Overhead water tank installation is supposed to cost 1100 for a 1500 ltr tank . The plumber who turned up said . it costs 6000 and charged 250 and went away . Gave me his private number to contact for installation."
+    },
+    {
+      "split": "test",
+      "id": "play_store_c4e28e88-77b2-4d46-9d67-63c3af4456d0",
+      "field": "rebook_status",
+      "human_label": "unknown",
+      "ai_label": "did_not_rebook",
+      "text": "Took a home deep cleaning services lately from them. It was a nightmare. They broke the glass panel and no switch board was cleaned, all cubboard were dirty. The doors were also not cleaned . Total waste of 5000"
+    },
+    {
+      "split": "test",
+      "id": "play_store_8d65b2d3-c28c-4b85-8851-48ebce33b8d5",
+      "field": "rebook_status",
+      "human_label": "unknown",
+      "ai_label": "did_not_rebook",
+      "text": "I am un happy with the service it is not worth at all . Seats not cleaned from shampoo it is only wiped from cloth ,roofing is not done ,doors have still dust . U people are looting consumers"
+    },
+    {
+      "split": "test",
+      "id": "play_store_10a4acd9-91d4-4225-881d-1d8a1447c137",
+      "field": "rebook_status",
+      "human_label": "unknown",
+      "ai_label": "did_not_rebook",
+      "text": "Worst experience... Niether they are picking calls nor their \"partner\" is on time ... waited for more than an hour ... bad experience... I think they should work on it .."
+    },
+    {
+      "split": "test",
+      "id": "kaggle_KAG_0178",
+      "field": "rebook_status",
+      "human_label": "unknown",
+      "ai_label": "did_not_rebook",
+      "text": "HORRIBLE AC SERVICE. I called urban company for a regular summer service for my DAIKIN R32 AC 1.5 Tonne. The technician came and even without checking for the source of a possible gas leak, took out aflame device using a can and heated the ac coils in the indoor unit and then scrapped it. Then he said the coils are damaged and refused to fix it. The ac is completely damaged . Their customer care refuses to acknowledge, refuses to refund or compensate!"
+    },
+    {
+      "split": "test",
+      "id": "kaggle_KAG_0202",
+      "field": "rebook_status",
+      "human_label": "unknown",
+      "ai_label": "did_not_rebook",
+      "text": "House painting services. Please dont take their services, no one will visit. They take money and vanish. Get the work done from local guys, you will save money! They charged me over and above other vendors, still gave the contract thinking will get the services as promised but in vain I paid for fresh paint, the contractor was trying to do the repaint and wrap up. No masking done, my furniture was kept in open when putty work was done. They took money for Royale matt but painted by entire room with Emulsion when we caught this they raised the voice. We selected the color on day 1 and gave the confirmation but on day 8, after common color was put on 3 walls he coming up and saying \"dark color ka shade nahi hai market mai, sara selection change karna hoga\" What the hell! Please change the name from Urban company to Lootera Company! Beware guys.!"
+    },
+    {
+      "split": "test",
+      "id": "play_store_260ef1f8-7966-4891-bbfd-82da78ec16b1",
+      "field": "rebook_status",
+      "human_label": "unknown",
+      "ai_label": "did_not_rebook",
+      "text": "Very Bad Company First have some good employees and technicians then start your company. Your company hiring goons who are professionalise. Great work urban company. I waste my money my appliance and time. They all are just fooling people and a big fraud."
+    },
+    {
+      "split": "test",
+      "id": "reddit_RED_001",
+      "field": "theme_ids",
+      "human_label": [
+        "T4_technician_trust",
+        "T7_app_booking_friction",
+        "T9_refund_warranty_clarity"
+      ],
+      "ai_label": [
+        "T4_technician_trust",
+        "T9_refund_warranty_clarity"
+      ],
+      "partial_overlap": true,
+      "text": "Bathroom cleaning discussion. I totally get what you are saying, op. And I'm surprised at so many positive comments here about UC. I booked them for a fridge cleaning service after much hesitation. It was my first time booking with them. I really thought the guy did a great job and even complimented him. Avan thiru thiru nu muzhichitu poitan. Only after an hour or so i noticed he broke the freezer panel. Now the whole fridge is full of mists and when I complained they just gave me a refund of 100/- 😓 they said I can book another free visit from them for repair inspection but I get this message that all the professionals are busy and I can't book any. Now I feel like this whole process is such a scam. And you're right. No accountability."
+    },
+    {
+      "split": "test",
+      "id": "play_store_597e7864-5866-4e42-84b7-e3036aa37477",
+      "field": "theme_ids",
+      "human_label": [
+        "T8_professional_noshow"
+      ],
+      "ai_label": [
+        "T4_technician_trust"
+      ],
+      "partial_overlap": false,
+      "text": "The worst, I recommend all my friends in property business to remove this app asap. They change/cancel cleaners at the last moment and put our business in trouble. Never recommended. I still.need to get my money back. I was a premium customer for urban company and this is my condition. They call you at the last moment and cancel booking. Don't waste your time and energy."
+    },
+    {
+      "split": "test",
+      "id": "play_store_ab26e9f6-1242-4bee-9ec3-e9adc46e5b64",
+      "field": "theme_ids",
+      "human_label": [
+        "T6_unresponsive_support",
+        "T8_professional_noshow"
+      ],
+      "ai_label": [
+        "T8_professional_noshow"
+      ],
+      "partial_overlap": true,
+      "text": "Worst experience. Professional didn't come,even he hadn't informed about the reason. Worst part is you can't contact customer support."
+    },
+    {
+      "split": "test",
+      "id": "play_store_87fa7bcf-a134-4ce7-b8a8-3895c89a7c12",
+      "field": "theme_ids",
+      "human_label": [
+        "T6_unresponsive_support",
+        "T8_professional_noshow"
+      ],
+      "ai_label": [
+        "T7_app_booking_friction"
+      ],
+      "partial_overlap": false,
+      "text": "Horrible experience. I made a booking for today at 4pm.Cancelled all my appointments and stayed at home.I kept tracking the app till 4.30pm and couldn't see any information.After that I received a message saying that booking has been cancelled.There is no number or email to contact regarding this.& now im receiving a msg that it was cancelled as i no longer need the service and mentioned u guyes tried to contact me and wasnt responsible which isnt true.pls contact me as i would like to inquire"
+    },
+    {
+      "split": "test",
+      "id": "play_store_c4e28e88-77b2-4d46-9d67-63c3af4456d0",
+      "field": "theme_ids",
+      "human_label": [
+        "T4_technician_trust"
+      ],
+      "ai_label": [
+        "T3_pricing_perception",
+        "T4_technician_trust"
+      ],
+      "partial_overlap": true,
+      "text": "Took a home deep cleaning services lately from them. It was a nightmare. They broke the glass panel and no switch board was cleaned, all cubboard were dirty. The doors were also not cleaned . Total waste of 5000"
+    },
+    {
+      "split": "test",
+      "id": "play_store_8d65b2d3-c28c-4b85-8851-48ebce33b8d5",
+      "field": "theme_ids",
+      "human_label": [],
+      "ai_label": [
+        "T4_technician_trust"
+      ],
+      "partial_overlap": false,
+      "text": "I am un happy with the service it is not worth at all . Seats not cleaned from shampoo it is only wiped from cloth ,roofing is not done ,doors have still dust . U people are looting consumers"
+    },
+    {
+      "split": "test",
+      "id": "play_store_10a4acd9-91d4-4225-881d-1d8a1447c137",
+      "field": "theme_ids",
+      "human_label": [
+        "T6_unresponsive_support",
+        "T8_professional_noshow"
+      ],
+      "ai_label": [],
+      "partial_overlap": false,
+      "text": "Worst experience... Niether they are picking calls nor their \"partner\" is on time ... waited for more than an hour ... bad experience... I think they should work on it .."
+    },
+    {
+      "split": "test",
+      "id": "kaggle_KAG_0178",
+      "field": "theme_ids",
+      "human_label": [
+        "T4_technician_trust",
+        "T6_unresponsive_support",
+        "T9_refund_warranty_clarity"
+      ],
+      "ai_label": [
+        "T4_technician_trust",
+        "T6_unresponsive_support"
+      ],
+      "partial_overlap": true,
+      "text": "HORRIBLE AC SERVICE. I called urban company for a regular summer service for my DAIKIN R32 AC 1.5 Tonne. The technician came and even without checking for the source of a possible gas leak, took out aflame device using a can and heated the ac coils in the indoor unit and then scrapped it. Then he said the coils are damaged and refused to fix it. The ac is completely damaged . Their customer care refuses to acknowledge, refuses to refund or compensate!"
+    },
+    {
+      "split": "test",
+      "id": "kaggle_KAG_0202",
+      "field": "theme_ids",
+      "human_label": [
+        "T3_pricing_perception",
+        "T4_technician_trust",
+        "T5_turns_to_alternative",
+        "T8_professional_noshow"
+      ],
+      "ai_label": [
+        "T3_pricing_perception",
+        "T4_technician_trust",
+        "T8_professional_noshow"
+      ],
+      "partial_overlap": true,
+      "text": "House painting services. Please dont take their services, no one will visit. They take money and vanish. Get the work done from local guys, you will save money! They charged me over and above other vendors, still gave the contract thinking will get the services as promised but in vain I paid for fresh paint, the contractor was trying to do the repaint and wrap up. No masking done, my furniture was kept in open when putty work was done. They took money for Royale matt but painted by entire room with Emulsion when we caught this they raised the voice. We selected the color on day 1 and gave the confirmation but on day 8, after common color was put on 3 walls he coming up and saying \"dark color ka shade nahi hai market mai, sara selection change karna hoga\" What the hell! Please change the name from Urban company to Lootera Company! Beware guys.!"
+    },
+    {
+      "split": "test",
+      "id": "app_store_14818976405",
+      "field": "theme_ids",
+      "human_label": [
+        "T6_unresponsive_support",
+        "T8_professional_noshow"
+      ],
+      "ai_label": [
+        "T3_pricing_perception",
+        "T6_unresponsive_support",
+        "T8_professional_noshow"
+      ],
+      "partial_overlap": true,
+      "text": "Not reliable. They will cancel anytime and if you cancel they charge. The bots will keep giving standard customer service response on loop to frustrate you. Last 2 days beauty services cancelled twice at the last minute by them."
+    },
+    {
+      "split": "test",
+      "id": "play_store_260ef1f8-7966-4891-bbfd-82da78ec16b1",
+      "field": "theme_ids",
+      "human_label": [
+        "T4_technician_trust"
+      ],
+      "ai_label": [
+        "T3_pricing_perception",
+        "T4_technician_trust"
+      ],
+      "partial_overlap": true,
+      "text": "Very Bad Company First have some good employees and technicians then start your company. Your company hiring goons who are professionalise. Great work urban company. I waste my money my appliance and time. They all are just fooling people and a big fraud."
+    },
+    {
+      "split": "test",
+      "id": "play_store_44299561-11a9-43f8-bbff-7e2ef35fe0b1",
+      "field": "severity",
+      "human_label": "2",
+      "ai_label": "3",
+      "text": "My booking cancelled automatically. No reply to me. UC just cancelled my booking on the app page. No reply from UC. No contact with UC. Need to Improve the same by UC"
+    },
+    {
+      "split": "test",
+      "id": "play_store_bbbc643d-5fde-42d6-bd29-c4bcaaa996ae",
+      "field": "severity",
+      "human_label": "1",
+      "ai_label": "2",
+      "text": "I am trying from last 15 days but it is not available at allahabad so faltu app"
+    },
+    {
+      "split": "test",
+      "id": "play_store_8d65b2d3-c28c-4b85-8851-48ebce33b8d5",
+      "field": "severity",
+      "human_label": "2",
+      "ai_label": "3",
+      "text": "I am un happy with the service it is not worth at all . Seats not cleaned from shampoo it is only wiped from cloth ,roofing is not done ,doors have still dust . U people are looting consumers"
+    },
+    {
+      "split": "test",
+      "id": "play_store_10a4acd9-91d4-4225-881d-1d8a1447c137",
+      "field": "severity",
+      "human_label": "2",
+      "ai_label": "3",
+      "text": "Worst experience... Niether they are picking calls nor their \"partner\" is on time ... waited for more than an hour ... bad experience... I think they should work on it .."
+    },
+    {
+      "split": "test",
+      "id": "app_store_14818976405",
+      "field": "severity",
+      "human_label": "3",
+      "ai_label": "2",
+      "text": "Not reliable. They will cancel anytime and if you cancel they charge. The bots will keep giving standard customer service response on loop to frustrate you. Last 2 days beauty services cancelled twice at the last minute by them."
+    }
+  ]
+}

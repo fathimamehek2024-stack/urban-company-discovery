@@ -1,0 +1,28 @@
+{
+  "id": "play_store_d7c9d607-9b16-43c6-b4b5-5182d1c607c5",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "electrical",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "price higher than expected",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T3_pricing_perception"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "I feel it's a bit expensive for small electrician work. Initially showing one amount , after fixing, it's showing another amount."
+  }
+}

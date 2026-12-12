@@ -1,0 +1,30 @@
+{
+  "id": "play_store_636de681-e62f-4efc-99bd-ffbf992680e7",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [
+    "CONTRADICTION: relevant='no' but theme_ids=['T6_unresponsive_support']"
+  ],
+  "extraction": {
+    "relevant": "no",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "unresponsive support",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T6_unresponsive_support"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "The worst service provider app that I have ever seen even after writing mail to the concerned department they do not have a courtesy even down to reply on the mail"
+  }
+}

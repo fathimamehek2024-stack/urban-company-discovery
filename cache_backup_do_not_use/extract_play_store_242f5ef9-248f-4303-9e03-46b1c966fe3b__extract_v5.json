@@ -1,0 +1,31 @@
+{
+  "id": "play_store_242f5ef9-248f-4303-9e03-46b1c966fe3b",
+  "prompt_version": "extract_v5",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "unreliable app, late professional, overcharging, no support",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T7_app_booking_friction",
+      "T8_professional_noshow",
+      "T4_technician_trust",
+      "T6_unresponsive_support"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "no support system at all on urban"
+  }
+}

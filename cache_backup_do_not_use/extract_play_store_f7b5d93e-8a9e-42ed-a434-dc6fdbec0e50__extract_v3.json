@@ -1,0 +1,29 @@
+{
+  "id": "play_store_f7b5d93e-8a9e-42ed-a434-dc6fdbec0e50",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "refund",
+    "reason_stated": "no response on refunds and poor ticket handling",
+    "diversion_signal": "yes",
+    "theme_ids": [
+      "T6_unresponsive_support",
+      "T9_refund_warranty_clarity"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "No response on refunds to bank there is just no proper ticket handling disappointed."
+  }
+}

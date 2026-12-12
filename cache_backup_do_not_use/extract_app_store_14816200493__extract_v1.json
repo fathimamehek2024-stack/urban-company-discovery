@@ -1,0 +1,29 @@
+{
+  "id": "app_store_14816200493",
+  "prompt_version": "extract_v1",
+  "model": "openai/gpt-oss-120b",
+  "extraction": {
+    "relevant": "yes",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "negative",
+    "rebook_status": "churned_or_refuses",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "local_provider",
+    "expectation_after_service": "refund",
+    "reason_stated": "misleading diagnosis, overcharging, and unresponsive customer support",
+    "diversion_signal": "yes",
+    "theme_ids": [
+      "T4_technician_trust",
+      "T6_unresponsive_support",
+      "T3_pricing_perception"
+    ],
+    "severity": "high",
+    "confidence": "high",
+    "quote": "He claimed that a rat bite had damaged the motherboard and quoted ₹2,500, but a local technician fixed it for ₹300; Urban Company’s customer support refused to refund."
+  }
+}

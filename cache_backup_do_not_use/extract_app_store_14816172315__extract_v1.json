@@ -1,0 +1,28 @@
+{
+  "id": "app_store_14816172315",
+  "prompt_version": "extract_v1",
+  "model": "openai/gpt-oss-120b",
+  "extraction": {
+    "relevant": "yes",
+    "category": "deep cleaning",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "mixed",
+    "rebook_status": "not_stated",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "staff untrained and unprofessional, last minute changes",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T4_technician_trust",
+      "T8_professional_noshow"
+    ],
+    "severity": "medium",
+    "confidence": "high",
+    "quote": "they don’t know bed making. They are not trained in using the dishwasher and washing machine."
+  }
+}

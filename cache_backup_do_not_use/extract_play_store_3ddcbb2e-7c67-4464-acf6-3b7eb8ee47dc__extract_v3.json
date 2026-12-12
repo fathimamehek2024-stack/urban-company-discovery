@@ -1,0 +1,29 @@
+{
+  "id": "play_store_3ddcbb2e-7c67-4464-acf6-3b7eb8ee47dc",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "high cost and inexperienced providers causing delays",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T3_pricing_perception",
+      "T4_technician_trust"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Too costly services considering qll their so called \"partners\" (service providers) are newly passed ITI holders and those who cannot get independent work and are actually inexperienced. It charges hourly so they intentionally delay things."
+  }
+}

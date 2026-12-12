@@ -1,0 +1,944 @@
+{
+  "extractions_path": "C:\\Users\\fathi\\Desktop\\Urban_Company\\data\\extractions\\extractions.csv",
+  "total_relevant_records": 1971,
+  "min_category_n": 15,
+  "category_distribution": [
+    {
+      "category": "not_stated",
+      "count": 1453,
+      "pct": 73.72
+    },
+    {
+      "category": "AC servicing",
+      "count": 158,
+      "pct": 8.02
+    },
+    {
+      "category": "deep cleaning",
+      "count": 125,
+      "pct": 6.34
+    },
+    {
+      "category": "salon and beauty",
+      "count": 109,
+      "pct": 5.53
+    },
+    {
+      "category": "other",
+      "count": 36,
+      "pct": 1.83
+    },
+    {
+      "category": "plumbing",
+      "count": 33,
+      "pct": 1.67
+    },
+    {
+      "category": "electrical",
+      "count": 29,
+      "pct": 1.47
+    },
+    {
+      "category": "pest control",
+      "count": 17,
+      "pct": 0.86
+    },
+    {
+      "category": "painting",
+      "count": 6,
+      "pct": 0.3
+    },
+    {
+      "category": "waterproofing",
+      "count": 1,
+      "pct": 0.05
+    },
+    {
+      "category": "ac_servicing",
+      "count": 1,
+      "pct": 0.05
+    },
+    {
+      "category": "ac servicing",
+      "count": 1,
+      "pct": 0.05
+    },
+    {
+      "category": "airconditioner_service",
+      "count": 1,
+      "pct": 0.05
+    },
+    {
+      "category": "house painting services",
+      "count": 1,
+      "pct": 0.05
+    }
+  ],
+  "categories": [
+    {
+      "category": "AC servicing",
+      "count": 158,
+      "share_of_relevant_pct": 8.02,
+      "booking_quality": {
+        "fine": {
+          "count": 24,
+          "pct": 15.19
+        },
+        "problem": {
+          "count": 134,
+          "pct": 84.81
+        },
+        "out_of_metric": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "unclear": {
+          "count": 0,
+          "pct": 0.0
+        }
+      },
+      "rebook_status_known": {
+        "known_n": 76,
+        "did_not_rebook": 71,
+        "rebooked": 5,
+        "pct_did_not_rebook": 93.4,
+        "reliable": true
+      },
+      "theme_shares": {
+        "T1_limited_awareness": {
+          "theme_name": "Limited service awareness",
+          "count": 0,
+          "pct": 0.0
+        },
+        "T2_geographic_unavailability": {
+          "theme_name": "Geographic or provider unavailability",
+          "count": 2,
+          "pct": 1.27
+        },
+        "T3_pricing_perception": {
+          "theme_name": "Pricing and hidden-fee perception",
+          "count": 43,
+          "pct": 27.22
+        },
+        "T4_technician_trust": {
+          "theme_name": "Technician trust and quality concerns",
+          "count": 103,
+          "pct": 65.19
+        },
+        "T5_turns_to_alternative": {
+          "theme_name": "Turns to a local or known alternative",
+          "count": 2,
+          "pct": 1.27
+        },
+        "T6_unresponsive_support": {
+          "theme_name": "Unresponsive or unhelpful post-service support",
+          "count": 42,
+          "pct": 26.58
+        },
+        "T7_app_booking_friction": {
+          "theme_name": "App or booking technical friction",
+          "count": 5,
+          "pct": 3.16
+        },
+        "T8_professional_noshow": {
+          "theme_name": "Professional no-show or last-minute cancellation",
+          "count": 13,
+          "pct": 8.23
+        },
+        "T9_refund_warranty_clarity": {
+          "theme_name": "Refund or warranty process confusion",
+          "count": 11,
+          "pct": 6.96
+        }
+      },
+      "top_themes": [
+        {
+          "theme_id": "T4_technician_trust",
+          "theme_name": "Technician trust and quality concerns",
+          "count": 103,
+          "pct": 65.19
+        },
+        {
+          "theme_id": "T3_pricing_perception",
+          "theme_name": "Pricing and hidden-fee perception",
+          "count": 43,
+          "pct": 27.22
+        },
+        {
+          "theme_id": "T6_unresponsive_support",
+          "theme_name": "Unresponsive or unhelpful post-service support",
+          "count": 42,
+          "pct": 26.58
+        },
+        {
+          "theme_id": "T8_professional_noshow",
+          "theme_name": "Professional no-show or last-minute cancellation",
+          "count": 13,
+          "pct": 8.23
+        },
+        {
+          "theme_id": "T9_refund_warranty_clarity",
+          "theme_name": "Refund or warranty process confusion",
+          "count": 11,
+          "pct": 6.96
+        },
+        {
+          "theme_id": "T7_app_booking_friction",
+          "theme_name": "App or booking technical friction",
+          "count": 5,
+          "pct": 3.16
+        },
+        {
+          "theme_id": "T2_geographic_unavailability",
+          "theme_name": "Geographic or provider unavailability",
+          "count": 2,
+          "pct": 1.27
+        },
+        {
+          "theme_id": "T5_turns_to_alternative",
+          "theme_name": "Turns to a local or known alternative",
+          "count": 2,
+          "pct": 1.27
+        }
+      ]
+    },
+    {
+      "category": "deep cleaning",
+      "count": 125,
+      "share_of_relevant_pct": 6.34,
+      "booking_quality": {
+        "fine": {
+          "count": 25,
+          "pct": 20.0
+        },
+        "problem": {
+          "count": 100,
+          "pct": 80.0
+        },
+        "out_of_metric": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "unclear": {
+          "count": 0,
+          "pct": 0.0
+        }
+      },
+      "rebook_status_known": {
+        "known_n": 68,
+        "did_not_rebook": 65,
+        "rebooked": 3,
+        "pct_did_not_rebook": 95.6,
+        "reliable": true
+      },
+      "theme_shares": {
+        "T1_limited_awareness": {
+          "theme_name": "Limited service awareness",
+          "count": 2,
+          "pct": 1.6
+        },
+        "T2_geographic_unavailability": {
+          "theme_name": "Geographic or provider unavailability",
+          "count": 1,
+          "pct": 0.8
+        },
+        "T3_pricing_perception": {
+          "theme_name": "Pricing and hidden-fee perception",
+          "count": 25,
+          "pct": 20.0
+        },
+        "T4_technician_trust": {
+          "theme_name": "Technician trust and quality concerns",
+          "count": 75,
+          "pct": 60.0
+        },
+        "T5_turns_to_alternative": {
+          "theme_name": "Turns to a local or known alternative",
+          "count": 1,
+          "pct": 0.8
+        },
+        "T6_unresponsive_support": {
+          "theme_name": "Unresponsive or unhelpful post-service support",
+          "count": 30,
+          "pct": 24.0
+        },
+        "T7_app_booking_friction": {
+          "theme_name": "App or booking technical friction",
+          "count": 2,
+          "pct": 1.6
+        },
+        "T8_professional_noshow": {
+          "theme_name": "Professional no-show or last-minute cancellation",
+          "count": 20,
+          "pct": 16.0
+        },
+        "T9_refund_warranty_clarity": {
+          "theme_name": "Refund or warranty process confusion",
+          "count": 7,
+          "pct": 5.6
+        }
+      },
+      "top_themes": [
+        {
+          "theme_id": "T4_technician_trust",
+          "theme_name": "Technician trust and quality concerns",
+          "count": 75,
+          "pct": 60.0
+        },
+        {
+          "theme_id": "T6_unresponsive_support",
+          "theme_name": "Unresponsive or unhelpful post-service support",
+          "count": 30,
+          "pct": 24.0
+        },
+        {
+          "theme_id": "T3_pricing_perception",
+          "theme_name": "Pricing and hidden-fee perception",
+          "count": 25,
+          "pct": 20.0
+        },
+        {
+          "theme_id": "T8_professional_noshow",
+          "theme_name": "Professional no-show or last-minute cancellation",
+          "count": 20,
+          "pct": 16.0
+        },
+        {
+          "theme_id": "T9_refund_warranty_clarity",
+          "theme_name": "Refund or warranty process confusion",
+          "count": 7,
+          "pct": 5.6
+        },
+        {
+          "theme_id": "T1_limited_awareness",
+          "theme_name": "Limited service awareness",
+          "count": 2,
+          "pct": 1.6
+        },
+        {
+          "theme_id": "T7_app_booking_friction",
+          "theme_name": "App or booking technical friction",
+          "count": 2,
+          "pct": 1.6
+        },
+        {
+          "theme_id": "T2_geographic_unavailability",
+          "theme_name": "Geographic or provider unavailability",
+          "count": 1,
+          "pct": 0.8
+        },
+        {
+          "theme_id": "T5_turns_to_alternative",
+          "theme_name": "Turns to a local or known alternative",
+          "count": 1,
+          "pct": 0.8
+        }
+      ]
+    },
+    {
+      "category": "salon and beauty",
+      "count": 109,
+      "share_of_relevant_pct": 5.53,
+      "booking_quality": {
+        "fine": {
+          "count": 40,
+          "pct": 36.7
+        },
+        "problem": {
+          "count": 63,
+          "pct": 57.8
+        },
+        "out_of_metric": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "unclear": {
+          "count": 6,
+          "pct": 5.5
+        }
+      },
+      "rebook_status_known": {
+        "known_n": 30,
+        "did_not_rebook": 29,
+        "rebooked": 1,
+        "pct_did_not_rebook": 96.7,
+        "reliable": true
+      },
+      "theme_shares": {
+        "T1_limited_awareness": {
+          "theme_name": "Limited service awareness",
+          "count": 0,
+          "pct": 0.0
+        },
+        "T2_geographic_unavailability": {
+          "theme_name": "Geographic or provider unavailability",
+          "count": 3,
+          "pct": 2.75
+        },
+        "T3_pricing_perception": {
+          "theme_name": "Pricing and hidden-fee perception",
+          "count": 11,
+          "pct": 10.09
+        },
+        "T4_technician_trust": {
+          "theme_name": "Technician trust and quality concerns",
+          "count": 36,
+          "pct": 33.03
+        },
+        "T5_turns_to_alternative": {
+          "theme_name": "Turns to a local or known alternative",
+          "count": 0,
+          "pct": 0.0
+        },
+        "T6_unresponsive_support": {
+          "theme_name": "Unresponsive or unhelpful post-service support",
+          "count": 12,
+          "pct": 11.01
+        },
+        "T7_app_booking_friction": {
+          "theme_name": "App or booking technical friction",
+          "count": 6,
+          "pct": 5.5
+        },
+        "T8_professional_noshow": {
+          "theme_name": "Professional no-show or last-minute cancellation",
+          "count": 10,
+          "pct": 9.17
+        },
+        "T9_refund_warranty_clarity": {
+          "theme_name": "Refund or warranty process confusion",
+          "count": 1,
+          "pct": 0.92
+        }
+      },
+      "top_themes": [
+        {
+          "theme_id": "T4_technician_trust",
+          "theme_name": "Technician trust and quality concerns",
+          "count": 36,
+          "pct": 33.03
+        },
+        {
+          "theme_id": "T6_unresponsive_support",
+          "theme_name": "Unresponsive or unhelpful post-service support",
+          "count": 12,
+          "pct": 11.01
+        },
+        {
+          "theme_id": "T3_pricing_perception",
+          "theme_name": "Pricing and hidden-fee perception",
+          "count": 11,
+          "pct": 10.09
+        },
+        {
+          "theme_id": "T8_professional_noshow",
+          "theme_name": "Professional no-show or last-minute cancellation",
+          "count": 10,
+          "pct": 9.17
+        },
+        {
+          "theme_id": "T7_app_booking_friction",
+          "theme_name": "App or booking technical friction",
+          "count": 6,
+          "pct": 5.5
+        },
+        {
+          "theme_id": "T2_geographic_unavailability",
+          "theme_name": "Geographic or provider unavailability",
+          "count": 3,
+          "pct": 2.75
+        },
+        {
+          "theme_id": "T9_refund_warranty_clarity",
+          "theme_name": "Refund or warranty process confusion",
+          "count": 1,
+          "pct": 0.92
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "count": 36,
+      "share_of_relevant_pct": 1.83,
+      "booking_quality": {
+        "fine": {
+          "count": 12,
+          "pct": 33.33
+        },
+        "problem": {
+          "count": 22,
+          "pct": 61.11
+        },
+        "out_of_metric": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "unclear": {
+          "count": 2,
+          "pct": 5.56
+        }
+      },
+      "rebook_status_known": {
+        "known_n": 3,
+        "did_not_rebook": 3,
+        "rebooked": 0,
+        "pct_did_not_rebook": 100.0,
+        "reliable": false
+      },
+      "theme_shares": {
+        "T1_limited_awareness": {
+          "theme_name": "Limited service awareness",
+          "count": 0,
+          "pct": 0.0
+        },
+        "T2_geographic_unavailability": {
+          "theme_name": "Geographic or provider unavailability",
+          "count": 1,
+          "pct": 2.78
+        },
+        "T3_pricing_perception": {
+          "theme_name": "Pricing and hidden-fee perception",
+          "count": 8,
+          "pct": 22.22
+        },
+        "T4_technician_trust": {
+          "theme_name": "Technician trust and quality concerns",
+          "count": 11,
+          "pct": 30.56
+        },
+        "T5_turns_to_alternative": {
+          "theme_name": "Turns to a local or known alternative",
+          "count": 1,
+          "pct": 2.78
+        },
+        "T6_unresponsive_support": {
+          "theme_name": "Unresponsive or unhelpful post-service support",
+          "count": 7,
+          "pct": 19.44
+        },
+        "T7_app_booking_friction": {
+          "theme_name": "App or booking technical friction",
+          "count": 4,
+          "pct": 11.11
+        },
+        "T8_professional_noshow": {
+          "theme_name": "Professional no-show or last-minute cancellation",
+          "count": 3,
+          "pct": 8.33
+        },
+        "T9_refund_warranty_clarity": {
+          "theme_name": "Refund or warranty process confusion",
+          "count": 3,
+          "pct": 8.33
+        }
+      },
+      "top_themes": [
+        {
+          "theme_id": "T4_technician_trust",
+          "theme_name": "Technician trust and quality concerns",
+          "count": 11,
+          "pct": 30.56
+        },
+        {
+          "theme_id": "T3_pricing_perception",
+          "theme_name": "Pricing and hidden-fee perception",
+          "count": 8,
+          "pct": 22.22
+        },
+        {
+          "theme_id": "T6_unresponsive_support",
+          "theme_name": "Unresponsive or unhelpful post-service support",
+          "count": 7,
+          "pct": 19.44
+        },
+        {
+          "theme_id": "T7_app_booking_friction",
+          "theme_name": "App or booking technical friction",
+          "count": 4,
+          "pct": 11.11
+        },
+        {
+          "theme_id": "T8_professional_noshow",
+          "theme_name": "Professional no-show or last-minute cancellation",
+          "count": 3,
+          "pct": 8.33
+        },
+        {
+          "theme_id": "T9_refund_warranty_clarity",
+          "theme_name": "Refund or warranty process confusion",
+          "count": 3,
+          "pct": 8.33
+        },
+        {
+          "theme_id": "T2_geographic_unavailability",
+          "theme_name": "Geographic or provider unavailability",
+          "count": 1,
+          "pct": 2.78
+        },
+        {
+          "theme_id": "T5_turns_to_alternative",
+          "theme_name": "Turns to a local or known alternative",
+          "count": 1,
+          "pct": 2.78
+        }
+      ]
+    },
+    {
+      "category": "plumbing",
+      "count": 33,
+      "share_of_relevant_pct": 1.67,
+      "booking_quality": {
+        "fine": {
+          "count": 5,
+          "pct": 15.15
+        },
+        "problem": {
+          "count": 27,
+          "pct": 81.82
+        },
+        "out_of_metric": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "unclear": {
+          "count": 1,
+          "pct": 3.03
+        }
+      },
+      "rebook_status_known": {
+        "known_n": 19,
+        "did_not_rebook": 19,
+        "rebooked": 0,
+        "pct_did_not_rebook": 100.0,
+        "reliable": true
+      },
+      "theme_shares": {
+        "T1_limited_awareness": {
+          "theme_name": "Limited service awareness",
+          "count": 0,
+          "pct": 0.0
+        },
+        "T2_geographic_unavailability": {
+          "theme_name": "Geographic or provider unavailability",
+          "count": 1,
+          "pct": 3.03
+        },
+        "T3_pricing_perception": {
+          "theme_name": "Pricing and hidden-fee perception",
+          "count": 17,
+          "pct": 51.52
+        },
+        "T4_technician_trust": {
+          "theme_name": "Technician trust and quality concerns",
+          "count": 20,
+          "pct": 60.61
+        },
+        "T5_turns_to_alternative": {
+          "theme_name": "Turns to a local or known alternative",
+          "count": 1,
+          "pct": 3.03
+        },
+        "T6_unresponsive_support": {
+          "theme_name": "Unresponsive or unhelpful post-service support",
+          "count": 9,
+          "pct": 27.27
+        },
+        "T7_app_booking_friction": {
+          "theme_name": "App or booking technical friction",
+          "count": 1,
+          "pct": 3.03
+        },
+        "T8_professional_noshow": {
+          "theme_name": "Professional no-show or last-minute cancellation",
+          "count": 3,
+          "pct": 9.09
+        },
+        "T9_refund_warranty_clarity": {
+          "theme_name": "Refund or warranty process confusion",
+          "count": 2,
+          "pct": 6.06
+        }
+      },
+      "top_themes": [
+        {
+          "theme_id": "T4_technician_trust",
+          "theme_name": "Technician trust and quality concerns",
+          "count": 20,
+          "pct": 60.61
+        },
+        {
+          "theme_id": "T3_pricing_perception",
+          "theme_name": "Pricing and hidden-fee perception",
+          "count": 17,
+          "pct": 51.52
+        },
+        {
+          "theme_id": "T6_unresponsive_support",
+          "theme_name": "Unresponsive or unhelpful post-service support",
+          "count": 9,
+          "pct": 27.27
+        },
+        {
+          "theme_id": "T8_professional_noshow",
+          "theme_name": "Professional no-show or last-minute cancellation",
+          "count": 3,
+          "pct": 9.09
+        },
+        {
+          "theme_id": "T9_refund_warranty_clarity",
+          "theme_name": "Refund or warranty process confusion",
+          "count": 2,
+          "pct": 6.06
+        },
+        {
+          "theme_id": "T2_geographic_unavailability",
+          "theme_name": "Geographic or provider unavailability",
+          "count": 1,
+          "pct": 3.03
+        },
+        {
+          "theme_id": "T5_turns_to_alternative",
+          "theme_name": "Turns to a local or known alternative",
+          "count": 1,
+          "pct": 3.03
+        },
+        {
+          "theme_id": "T7_app_booking_friction",
+          "theme_name": "App or booking technical friction",
+          "count": 1,
+          "pct": 3.03
+        }
+      ]
+    },
+    {
+      "category": "electrical",
+      "count": 29,
+      "share_of_relevant_pct": 1.47,
+      "booking_quality": {
+        "fine": {
+          "count": 6,
+          "pct": 20.69
+        },
+        "problem": {
+          "count": 22,
+          "pct": 75.86
+        },
+        "out_of_metric": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "unclear": {
+          "count": 1,
+          "pct": 3.45
+        }
+      },
+      "rebook_status_known": {
+        "known_n": 11,
+        "did_not_rebook": 11,
+        "rebooked": 0,
+        "pct_did_not_rebook": 100.0,
+        "reliable": false
+      },
+      "theme_shares": {
+        "T1_limited_awareness": {
+          "theme_name": "Limited service awareness",
+          "count": 1,
+          "pct": 3.45
+        },
+        "T2_geographic_unavailability": {
+          "theme_name": "Geographic or provider unavailability",
+          "count": 2,
+          "pct": 6.9
+        },
+        "T3_pricing_perception": {
+          "theme_name": "Pricing and hidden-fee perception",
+          "count": 14,
+          "pct": 48.28
+        },
+        "T4_technician_trust": {
+          "theme_name": "Technician trust and quality concerns",
+          "count": 11,
+          "pct": 37.93
+        },
+        "T5_turns_to_alternative": {
+          "theme_name": "Turns to a local or known alternative",
+          "count": 1,
+          "pct": 3.45
+        },
+        "T6_unresponsive_support": {
+          "theme_name": "Unresponsive or unhelpful post-service support",
+          "count": 4,
+          "pct": 13.79
+        },
+        "T7_app_booking_friction": {
+          "theme_name": "App or booking technical friction",
+          "count": 1,
+          "pct": 3.45
+        },
+        "T8_professional_noshow": {
+          "theme_name": "Professional no-show or last-minute cancellation",
+          "count": 0,
+          "pct": 0.0
+        },
+        "T9_refund_warranty_clarity": {
+          "theme_name": "Refund or warranty process confusion",
+          "count": 0,
+          "pct": 0.0
+        }
+      },
+      "top_themes": [
+        {
+          "theme_id": "T3_pricing_perception",
+          "theme_name": "Pricing and hidden-fee perception",
+          "count": 14,
+          "pct": 48.28
+        },
+        {
+          "theme_id": "T4_technician_trust",
+          "theme_name": "Technician trust and quality concerns",
+          "count": 11,
+          "pct": 37.93
+        },
+        {
+          "theme_id": "T6_unresponsive_support",
+          "theme_name": "Unresponsive or unhelpful post-service support",
+          "count": 4,
+          "pct": 13.79
+        },
+        {
+          "theme_id": "T2_geographic_unavailability",
+          "theme_name": "Geographic or provider unavailability",
+          "count": 2,
+          "pct": 6.9
+        },
+        {
+          "theme_id": "T1_limited_awareness",
+          "theme_name": "Limited service awareness",
+          "count": 1,
+          "pct": 3.45
+        },
+        {
+          "theme_id": "T5_turns_to_alternative",
+          "theme_name": "Turns to a local or known alternative",
+          "count": 1,
+          "pct": 3.45
+        },
+        {
+          "theme_id": "T7_app_booking_friction",
+          "theme_name": "App or booking technical friction",
+          "count": 1,
+          "pct": 3.45
+        }
+      ]
+    },
+    {
+      "category": "pest control",
+      "count": 17,
+      "share_of_relevant_pct": 0.86,
+      "booking_quality": {
+        "fine": {
+          "count": 2,
+          "pct": 11.76
+        },
+        "problem": {
+          "count": 15,
+          "pct": 88.24
+        },
+        "out_of_metric": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "unclear": {
+          "count": 0,
+          "pct": 0.0
+        }
+      },
+      "rebook_status_known": {
+        "known_n": 6,
+        "did_not_rebook": 6,
+        "rebooked": 0,
+        "pct_did_not_rebook": 100.0,
+        "reliable": false
+      },
+      "theme_shares": {
+        "T1_limited_awareness": {
+          "theme_name": "Limited service awareness",
+          "count": 0,
+          "pct": 0.0
+        },
+        "T2_geographic_unavailability": {
+          "theme_name": "Geographic or provider unavailability",
+          "count": 0,
+          "pct": 0.0
+        },
+        "T3_pricing_perception": {
+          "theme_name": "Pricing and hidden-fee perception",
+          "count": 3,
+          "pct": 17.65
+        },
+        "T4_technician_trust": {
+          "theme_name": "Technician trust and quality concerns",
+          "count": 11,
+          "pct": 64.71
+        },
+        "T5_turns_to_alternative": {
+          "theme_name": "Turns to a local or known alternative",
+          "count": 0,
+          "pct": 0.0
+        },
+        "T6_unresponsive_support": {
+          "theme_name": "Unresponsive or unhelpful post-service support",
+          "count": 6,
+          "pct": 35.29
+        },
+        "T7_app_booking_friction": {
+          "theme_name": "App or booking technical friction",
+          "count": 0,
+          "pct": 0.0
+        },
+        "T8_professional_noshow": {
+          "theme_name": "Professional no-show or last-minute cancellation",
+          "count": 1,
+          "pct": 5.88
+        },
+        "T9_refund_warranty_clarity": {
+          "theme_name": "Refund or warranty process confusion",
+          "count": 2,
+          "pct": 11.76
+        }
+      },
+      "top_themes": [
+        {
+          "theme_id": "T4_technician_trust",
+          "theme_name": "Technician trust and quality concerns",
+          "count": 11,
+          "pct": 64.71
+        },
+        {
+          "theme_id": "T6_unresponsive_support",
+          "theme_name": "Unresponsive or unhelpful post-service support",
+          "count": 6,
+          "pct": 35.29
+        },
+        {
+          "theme_id": "T3_pricing_perception",
+          "theme_name": "Pricing and hidden-fee perception",
+          "count": 3,
+          "pct": 17.65
+        },
+        {
+          "theme_id": "T9_refund_warranty_clarity",
+          "theme_name": "Refund or warranty process confusion",
+          "count": 2,
+          "pct": 11.76
+        },
+        {
+          "theme_id": "T8_professional_noshow",
+          "theme_name": "Professional no-show or last-minute cancellation",
+          "count": 1,
+          "pct": 5.88
+        }
+      ]
+    }
+  ]
+}

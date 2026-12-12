@@ -1,0 +1,25 @@
+{
+  "id": "app_store_14820622092",
+  "prompt_version": "extract_v1",
+  "model": "openai/gpt-oss-120b",
+  "extraction": {
+    "relevant": "yes",
+    "category": "salon and beauty",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "positive",
+    "rebook_status": "not_stated",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "skilled therapist, attentive to pain points, strict hygiene, instant relief",
+    "diversion_signal": "no",
+    "theme_ids": [],
+    "severity": "none",
+    "confidence": "high",
+    "quote": "super skilled, attentive to my specific pain points, and maintained strict hygiene standards"
+  }
+}

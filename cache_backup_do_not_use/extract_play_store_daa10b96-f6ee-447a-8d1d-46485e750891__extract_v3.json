@@ -1,0 +1,29 @@
+{
+  "id": "play_store_daa10b96-f6ee-447a-8d1d-46485e750891",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "plumbing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "fine",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "local_provider",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "high cost compared to regular technician",
+    "diversion_signal": "yes",
+    "theme_ids": [
+      "T3_pricing_perception",
+      "T5_turns_to_alternative"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Too costly then regular technician . I wanted to fix flush tank which I got it done for 200 the same with app was 600"
+  }
+}

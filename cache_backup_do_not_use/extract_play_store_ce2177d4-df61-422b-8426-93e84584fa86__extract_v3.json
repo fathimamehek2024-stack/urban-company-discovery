@@ -1,0 +1,30 @@
+{
+  "id": "play_store_ce2177d4-df61-422b-8426-93e84584fa86",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "local_provider",
+    "expectation_after_service": "warranty_support",
+    "reason_stated": "high price and short warranty leading to faulty equipment",
+    "diversion_signal": "yes",
+    "theme_ids": [
+      "T3_pricing_perception",
+      "T5_turns_to_alternative",
+      "T9_refund_warranty_clarity"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "I don't want to give even one star, they charge you more and their warranty expires in 1-2 months and after that the equipment becomes faulty."
+  }
+}

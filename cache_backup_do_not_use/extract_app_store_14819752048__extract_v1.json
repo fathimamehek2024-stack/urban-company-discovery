@@ -1,0 +1,27 @@
+{
+  "id": "app_store_14819752048",
+  "prompt_version": "extract_v1",
+  "model": "openai/gpt-oss-120b",
+  "extraction": {
+    "relevant": "yes",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "negative",
+    "rebook_status": "not_stated",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "professional no-show and unprofessional behavior",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T8_professional_noshow"
+    ],
+    "severity": "high",
+    "confidence": "high",
+    "quote": "professional refused to come also abruptly they have cut the call"
+  }
+}

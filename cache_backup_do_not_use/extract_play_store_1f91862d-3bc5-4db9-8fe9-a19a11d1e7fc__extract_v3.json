@@ -1,0 +1,28 @@
+{
+  "id": "play_store_1f91862d-3bc5-4db9-8fe9-a19a11d1e7fc",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "AC servicing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "warranty_support",
+    "reason_stated": "lack of post-service support",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T6_unresponsive_support"
+    ],
+    "severity": 2,
+    "confidence": "high",
+    "quote": "Post Service the AC unit started leaking, and no support from the Team."
+  }
+}

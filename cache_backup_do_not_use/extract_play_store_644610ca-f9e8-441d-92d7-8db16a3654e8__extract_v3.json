@@ -1,0 +1,29 @@
+{
+  "id": "play_store_644610ca-f9e8-441d-92d7-8db16a3654e8",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "AC servicing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "did_not_rebook",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "professional damaged AC deliberately and no-show",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T4_technician_trust",
+      "T8_professional_noshow"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "He damaged our Ac deliberately,and when called him again to repair he didn't show up"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "extractions_path": "C:\\Users\\fathi\\Desktop\\Urban_Company\\data\\extractions\\extractions.csv",
+  "total_records": 1972,
+  "quote_verified_overall": {
+    "total": 1972,
+    "true_count": 1947,
+    "false_count": 25,
+    "true_pct": 98.73,
+    "false_pct": 1.27
+  },
+  "quote_verified_by_source": {
+    "app_store": {
+      "total": 45,
+      "true_count": 44,
+      "false_count": 1,
+      "true_pct": 97.78,
+      "false_pct": 2.22
+    },
+    "kaggle_reviews": {
+      "total": 215,
+      "true_count": 210,
+      "false_count": 5,
+      "true_pct": 97.67,
+      "false_pct": 2.33
+    },
+    "play_store": {
+      "total": 1646,
+      "true_count": 1628,
+      "false_count": 18,
+      "true_pct": 98.91,
+      "false_pct": 1.09
+    },
+    "reddit": {
+      "total": 66,
+      "true_count": 65,
+      "false_count": 1,
+      "true_pct": 98.48,
+      "false_pct": 1.52
+    }
+  },
+  "quote_verified_false_breakdown": {
+    "total_false": 25,
+    "quote_not_stated": 4,
+    "actual_quote_failed": 21,
+    "actual_quote_examples": [
+      {
+        "id": "play_store_20c49603-fbfd-49a0-a9fa-8875599ad703",
+        "source": "play_store",
+        "quote": "Despite making the payment the person did not turn up"
+      },
+      {
+        "id": "play_store_ffdfb263-df61-47cc-aa29-af0d7809542e",
+        "source": "play_store",
+        "quote": "this app don't have any chat or call option if i need to talk to customer service where should i look ?"
+      },
+      {
+        "id": "play_store_0f12c5ad-0c3f-4dfd-aa3a-200621840241",
+        "source": "play_store",
+        "quote": "Problem in rates. Book karo toh kuch aur pay karo after service toh rates badh jaate hai. Really disappointed."
+      },
+      {
+        "id": "play_store_10a4acd9-91d4-4225-881d-1d8a1447c137",
+        "source": "play_store",
+        "quote": "Worst experience. Neither they are picking calls nor their 'partner' is on time. Waited for more than an hour. Bad experience. I think they should work on it."
+      },
+      {
+        "id": "play_store_cc3590a6-c863-42a5-8f90-30a3f5e20a5f",
+        "source": "play_store",
+        "quote": "False Promises for Plus membership Too much Taxes and elevated prices even for Plus Membership! No way to contact to customer services!"
+      }
+    ]
+  },
+  "validation_failures": {
+    "rows_with_failures": 81,
+    "total_failures_fired": 97,
+    "by_category": {
+      "RELEVANT OVERRIDE": 78,
+      "CONTRADICTION": 9,
+      "null-field defaults": 10,
+      "other": 0
+    }
+  },
+  "metadata_completeness": {
+    "all_rows_complete": true,
+    "missing_prompt_version_count": 0,
+    "missing_model_count": 0,
+    "prompt_versions": {
+      "extract_v1": 1972
+    },
+    "models": {
+      "openai/gpt-oss-120b": 1972
+    }
+  }
+}

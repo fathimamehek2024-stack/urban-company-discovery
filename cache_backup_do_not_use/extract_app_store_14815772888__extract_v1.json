@@ -1,0 +1,27 @@
+{
+  "id": "app_store_14815772888",
+  "prompt_version": "extract_v1",
+  "model": "openai/gpt-oss-120b",
+  "extraction": {
+    "relevant": "yes",
+    "category": "not_stated",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "not_stated",
+    "rebook_status": "churned_or_refuses",
+    "rebook_window": "never",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "AI customer service not understanding emotions",
+    "diversion_signal": "yes",
+    "theme_ids": [
+      "T6_unresponsive_support"
+    ],
+    "severity": "high",
+    "confidence": "high",
+    "quote": "Need human customer care instead of Ai. I hate AI customer service who can’t understand human emotions but just words."
+  }
+}

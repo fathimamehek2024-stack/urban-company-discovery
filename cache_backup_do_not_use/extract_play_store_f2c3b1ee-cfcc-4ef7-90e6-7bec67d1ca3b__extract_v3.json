@@ -1,0 +1,28 @@
+{
+  "id": "play_store_f2c3b1ee-cfcc-4ef7-90e6-7bec67d1ca3b",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [
+    "CONTRADICTION: relevant='no' but booking_quality='problem'"
+  ],
+  "extraction": {
+    "relevant": "no",
+    "category": "AC servicing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "warranty_support",
+    "reason_stated": "worst service, warranty expired after 60 days",
+    "diversion_signal": "not_stated",
+    "theme_ids": [],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "worst service 60days warranty ac got issue on 61 day"
+  }
+}

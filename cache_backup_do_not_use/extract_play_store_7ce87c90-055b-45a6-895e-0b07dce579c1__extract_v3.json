@@ -1,0 +1,28 @@
+{
+  "id": "play_store_7ce87c90-055b-45a6-895e-0b07dce579c1",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "AC servicing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "local_provider",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "technician damaged cooling coil causing AC failure",
+    "diversion_signal": "yes",
+    "theme_ids": [
+      "T4_technician_trust"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Their technician pulled the Ac out and scratched the cooling coil , After service my AC stopped cooling , when I called other technician from out side he told that your coil is leaking and gas leaked."
+  }
+}

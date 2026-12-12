@@ -1,0 +1,28 @@
+{
+  "id": "play_store_fb7cd045-aadf-49f4-a386-e06fed53b38d",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "other",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "unclear",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "cook service",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "not_stated",
+    "reason_stated": "nice app",
+    "diversion_signal": "no",
+    "theme_ids": [
+      "T1_limited_awareness"
+    ],
+    "severity": 1,
+    "confidence": "high",
+    "quote": "nice app, please add cook service also"
+  }
+}

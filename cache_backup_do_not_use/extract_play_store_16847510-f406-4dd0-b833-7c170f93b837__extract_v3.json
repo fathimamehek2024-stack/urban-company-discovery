@@ -1,0 +1,28 @@
+{
+  "id": "play_store_16847510-f406-4dd0-b833-7c170f93b837",
+  "prompt_version": "extract_v3",
+  "model": "openai/gpt-oss-120b",
+  "validation_failures": [],
+  "extraction": {
+    "relevant": "yes",
+    "category": "plumbing",
+    "city": "not_stated",
+    "household_composition": "not_stated",
+    "housing_status": "not_stated",
+    "discovery_channel": "not_stated",
+    "booking_quality": "problem",
+    "rebook_status": "unknown",
+    "rebook_window": "not_stated",
+    "next_need_mentioned": "not_stated",
+    "who_turned_to": "not_stated",
+    "expectation_after_service": "refund",
+    "reason_stated": "rude plumber took unofficial payment and failed to resolve problem",
+    "diversion_signal": "not_stated",
+    "theme_ids": [
+      "T4_technician_trust"
+    ],
+    "severity": 3,
+    "confidence": "high",
+    "quote": "Your plumber is very rude and non cooperative and taken onfficialy payment from me and my problem still not resolve"
+  }
+}
